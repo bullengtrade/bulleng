@@ -61933,5 +61933,351 @@
 }
 ],
 "stocks": []
+},
+"c9c99ba3ba6a": {
+"relevant": false
+},
+"10bc9b306ddf": {
+"relevant": true,
+"why": "Discusses M&G's high dividend yield and financial performance which directly impacts its share price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MNG",
+"dir": "pos"
+}
+]
+},
+"ffdf6811ee69": {
+"relevant": false
+},
+"0e13b6205fd6": {
+"relevant": false
+},
+"93ce240dce1f": {
+"relevant": true,
+"why": "Movement in sterling driven by Bank of England policy expectations affects UK financial markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"a832a1d1e95c": {
+"relevant": false
+},
+"8753ebdee3fd": {
+"relevant": false
+},
+"48b477b2161c": {
+"relevant": false
+},
+"791b862e0d3a": {
+"relevant": true,
+"why": "Foreign exchange forecasts for the British pound directly impact UK trade and currency markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"2748505f699a": {
+"relevant": false
+},
+"4498cc1002e8": {
+"relevant": false
+},
+"9dde6264a88b": {
+"relevant": false
+},
+"e14ea7daa8fe": {
+"relevant": false
+},
+"cb45797b9ddb": {
+"relevant": false
+},
+"110374434ea2": {
+"relevant": false
+},
+"00901b373ef0": {
+"relevant": false
+},
+"06471a0d71e3": {
+"relevant": false
+},
+"84355beb2d91": {
+"relevant": true,
+"why": "Analysis of the Bank of England's monetary policy path impacts UK interest rates and market sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0b2e172adbb5": {
+"relevant": false
+},
+"cdf48e090e90": {
+"relevant": false
+},
+"c6ab731397e8": {
+"relevant": false
+},
+"f8ae18686775": {
+"relevant": true,
+"why": "The Bank of England warns that AI financing connections could potentially amplify financial stress across the banking sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ffd8c5431eba": {
+"relevant": false
+},
+"147fddf5536c": {
+"relevant": false
+},
+"e21342b6528f": {
+"relevant": true,
+"why": "Concerns over London stock market listings and foreign takeover bids directly impact UK market confidence and specific firms.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+},
+{
+"code": "CS",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "IMB",
+"dir": "pos"
+}
+]
+},
+"85a97808d7b9": {
+"relevant": true,
+"why": "Imperial Brands considering an exit from the London market highlights ongoing concerns regarding the health of the UK exchange.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CS",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "IMB",
+"dir": "pos"
+}
+]
+},
+"7791b9afb974": {
+"relevant": false
+},
+"7f8462a12d30": {
+"relevant": false
+},
+"13f3ab9ddf13": {
+"relevant": false
+},
+"79dd8a42c350": {
+"relevant": false
+},
+"62ceb43376e5": {
+"relevant": true,
+"why": "The Bank of England's directive on quantum security affects major financial institutions and their technology spending.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+},
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"47a0228a28d8": {
+"relevant": false
+},
+"e84b619f7683": {
+"relevant": true,
+"why": "Bank of England warnings on post-quantum migration require UK financial firms to adapt technology systems.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"86c74027f1e6": {
+"relevant": false
+},
+"7d3193f22128": {
+"relevant": false
+},
+"39492cd98c29": {
+"relevant": true,
+"why": "A significant rise in mortgage payments affects consumer finances and discretionary spending power in the UK economy.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+},
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"d17211a69ae4": {
+"relevant": true,
+"why": "Proposed cuts to UK bank capital rules by the Bank of England could alter lending capacities and bank valuations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"a08154fa769e": {
+"relevant": false
+},
+"833a9c130cd0": {
+"relevant": false
+},
+"53430a1c80d8": {
+"relevant": false
+},
+"97f7dfc9ca9e": {
+"relevant": false
+},
+"d493d0bb143c": {
+"relevant": true,
+"why": "Rising energy prices directly impact UK household costs and property values.",
+"impact": "neg",
+"sectors": [
+{
+"code": "ENER",
+"dir": "neg"
+},
+{
+"code": "RE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"3571992f924c": {
+"relevant": true,
+"why": "Bank of England governor comments on tax impacts and banking sector behavior directly affect UK financial institutions.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BARC",
+"dir": "pos"
+},
+{
+"sym": "HSBA",
+"dir": "pos"
+},
+{
+"sym": "LLOY",
+"dir": "pos"
+},
+{
+"sym": "NWG",
+"dir": "pos"
+}
+]
+},
+"70183fc0591d": {
+"relevant": false
+},
+"225ffc5a6f65": {
+"relevant": false
+},
+"58dc9c27f58a": {
+"relevant": false
+},
+"41b3a080c528": {
+"relevant": false
+},
+"89985461e3ff": {
+"relevant": true,
+"why": "Expectations of Bank of England rate hikes directly influence the British pound and UK currency markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"737d25d9e1fc": {
+"relevant": false
+},
+"be71f606397a": {
+"relevant": true,
+"why": "Higher mortgage payments affect UK homeowners' disposable income and sentiment toward UK real estate and banking stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RE",
+"dir": "neg"
+},
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "LLOY",
+"dir": "neg"
+},
+{
+"sym": "NWG",
+"dir": "neg"
+}
+]
 }
 }

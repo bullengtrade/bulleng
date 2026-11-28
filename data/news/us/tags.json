@@ -80269,5 +80269,486 @@
 },
 "d1b5f776dff6": {
 "relevant": false
+},
+"adeae0bbc7a0": {
+"relevant": false
+},
+"20c46de0bd4b": {
+"relevant": true,
+"why": "This headline directly evaluates JPMorgan Chase & Company's stock performance relative to the S&P 500, impacting market sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "JPM",
+"dir": "pos"
+}
+]
+},
+"5421c3905186": {
+"relevant": true,
+"why": "Nvidia's rally directly impacts major US equity funds and investor portfolios, influencing broader market performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"ed6a3288dfaa": {
+"relevant": true,
+"why": "Proposed tariffs by political figures can significantly impact US trade policy, corporate costs, and Wall Street share prices.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLI",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"6d9971328b26": {
+"relevant": true,
+"why": "The Federal Reserve highlighting large capital commitments by Big Tech firms in AI has direct macroeconomic and sector-wide market implications.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"a5fa109bcb3b": {
+"relevant": true,
+"why": "China's suspension of critical-material export curbs to the US directly affects US supply chains, trade, and manufacturing sectors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLB",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"02ee60ffdb2e": {
+"relevant": true,
+"why": "Historical analysis of major US market indices like the Nasdaq and S&P 500 can influence investor sentiment and share prices.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"208db1756641": {
+"relevant": true,
+"why": "Comparative stock performance and investment analysis of major US retailers like Walmart and Costco directly affect market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLP",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "WMT",
+"dir": "pos"
+},
+{
+"sym": "COST",
+"dir": "pos"
+}
+]
+},
+"24c8ebf7290a": {
+"relevant": false
+},
+"f23684aa178e": {
+"relevant": true,
+"why": "General US market commentary and investor sentiment updates directly influence trading behavior and share prices.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"0b23a7846340": {
+"relevant": false
+},
+"afee0ffebad1": {
+"relevant": true,
+"why": "Macroeconomic factors such as Federal Reserve rate hikes and historical S&P 500 seasonal trends directly impact US market pricing.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"91c4c74110b3": {
+"relevant": false
+},
+"cedaa441be3c": {
+"relevant": true,
+"why": "Discussion of cybersecurity investment trends on Wall Street impacts valuations and sentiment across the technology sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"88e5c22472f7": {
+"relevant": false
+},
+"d7c91e912161": {
+"relevant": true,
+"why": "Market analysis regarding the S&P 500's performance expectations in December can influence investor positioning and trading.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"f3ceb2d93443": {
+"relevant": true,
+"why": "Statistical analysis of S&P 500 historical December gains impacts market expectations and trading strategies.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"9671ce894106": {
+"relevant": true,
+"why": "Major selloffs in the S&P 500 ahead of key US economic data like NFP directly indicate shifting market valuations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"5fa883405ef9": {
+"relevant": true,
+"why": "Rising costs of insuring debt for prominent companies like Oracle signal credit risk that can move their share prices.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ORCL",
+"dir": "neg"
+}
+]
+},
+"bb08657d2924": {
+"relevant": false
+},
+"8c9d2434d3fe": {
+"relevant": true,
+"why": "The U.S. market outlook provides broad sentiment on US stock markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"7944366fcfec": {
+"relevant": true,
+"why": "Wall Street market movement directly impacts equity valuations and investor sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"70dd55626383": {
+"relevant": true,
+"why": "Concerns over an AI risk bubble on Wall Street could affect technology and broader stock prices.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"d7c55277e734": {
+"relevant": false
+},
+"fc61b3f5e161": {
+"relevant": false
+},
+"84cf83089abc": {
+"relevant": true,
+"why": "Analysis of potential S&P 500 catalysts influences overall US market expectations and stock valuations.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"12e3ae4bd331": {
+"relevant": true,
+"why": "Discussion of major market bubbles bursting directly impacts investor confidence and share prices.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"784af872d56e": {
+"relevant": true,
+"why": "Geopolitical conflict affecting oil supply impacts energy markets and inflation expectations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"571fedeecd3f": {
+"relevant": false
+},
+"ce4a8326a08d": {
+"relevant": true,
+"why": "Major bank macroeconomic outlooks for the U.S. economy can shift market expectations and asset prices.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"19407b428fc9": {
+"relevant": true,
+"why": "Analyst commentary on Micron's market cycle affects its share price and the broader semiconductor sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "pos"
+}
+]
+},
+"239271537b0d": {
+"relevant": true,
+"why": "Labor constraints in AI data center construction affect capital expenditures and industrial sector costs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLI",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"7281014174df": {
+"relevant": true,
+"why": "Legal review of wildfire claims poses substantial financial risks for Berkshire Hathaway's utility division.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLU",
+"dir": "neg"
+},
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BRK-B",
+"dir": "neg"
+}
+]
+},
+"3d52aeb85fbc": {
+"relevant": false
+},
+"f7b84ce6f36d": {
+"relevant": false
+},
+"b5abe77c1f5f": {
+"relevant": true,
+"why": "S&P 500 performance metrics directly dictate market momentum and trader sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"46313ab3a8fd": {
+"relevant": true,
+"why": "S&P 500 monthly performance tracking influences investor positioning and equity valuations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"af182a79a242": {
+"relevant": true,
+"why": "Strong seasonal market performance metrics can trigger buying signals across US equities.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"da21e317d4a3": {
+"relevant": true,
+"why": "Monetary policy relationships and Federal Reserve leadership impacts macroeconomic conditions and financial markets.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"e287ecb5e9a4": {
+"relevant": true,
+"why": "Market corrections and forward-looking AI and interest rate drivers directly influence equity valuations.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"2777ce6638e6": {
+"relevant": true,
+"why": "US stock markets closed higher as artificial intelligence stocks rebounded, signaling positive momentum for the technology sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"3381a4b2bb6c": {
+"relevant": true,
+"why": "The S&P 500 faces a correction but analysts project significant gains driven by technology optimism despite interest rate fears.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"aa77fbf19e13": {
+"relevant": true,
+"why": "Wall Street maintains a positive price target for Salesforce, highlighting market expectations for the tracked US tech stock.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CRM",
+"dir": "pos"
+}
+]
+},
+"db40c6240db4": {
+"relevant": true,
+"why": "US President Trump's AI strategy impacts Wall Street trading activity and market sentiment during Thanksgiving week.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6ec88144422d": {
+"relevant": false
+},
+"f18d32d93da5": {
+"relevant": true,
+"why": "The US stock market drop into a correction sparks analysis on historical market behavior and subsequent performance.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"c7e1d69b99f2": {
+"relevant": false
+},
+"9c149cd91626": {
+"relevant": true,
+"why": "An S&P 500 correction prompts investment advice on safe stocks to buy for US market participants.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"021b72bbcb31": {
+"relevant": true,
+"why": "Consumer spending trends continue to drive the broader US economy, influencing macroeconomic forecasts.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"416fcbdcb082": {
+"relevant": true,
+"why": "Recent S&P 500 losses prompt historical performance analysis for investors buying after a market drop.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"fb3cb6dd508f": {
+"relevant": false
+},
+"4d31ddb04523": {
+"relevant": false
+},
+"c547c026ba5b": {
+"relevant": false
+},
+"de98baf8d3f9": {
+"relevant": false
+},
+"d9fdb0fff00b": {
+"relevant": false
+},
+"8fde9dcfbafb": {
+"relevant": true,
+"why": "Wall Street closed higher following a rebound in artificial intelligence stocks, boosting US market indices.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"53e3a8d324c4": {
+"relevant": true,
+"why": "High corporate profits relative to US GDP raise questions about the risks of Wall Street's aggressive profit expectations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"a0f58c26b775": {
+"relevant": true,
+"why": "The S&P 500 achieved its best Thanksgiving week performance since 2008 with a significant surge.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"3e32c2b1d66c": {
+"relevant": true,
+"why": "Major US indexes jumped as the S&P 500 logged its strongest weekly performance in months.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"cec177a8a0ac": {
+"relevant": true,
+"why": "Upcoming US employment data and consumer sentiment surveys will heavily influence market direction and economic outlooks.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
 }
 }
