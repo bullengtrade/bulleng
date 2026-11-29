@@ -62502,5 +62502,379 @@
 },
 "3de6de1242d0": {
 "relevant": false
+},
+"282710c4ee18": {
+"relevant": true,
+"why": "NatWest appointing a new chief financial officer is a major corporate change for a tracked UK bank.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NWG",
+"dir": "pos"
+}
+]
+},
+"dffa1b8f28bb": {
+"relevant": false
+},
+"f04446d3df9b": {
+"relevant": false
+},
+"71f1e98aa9a2": {
+"relevant": false
+},
+"66b00a131eaf": {
+"relevant": false
+},
+"4c3acffb4836": {
+"relevant": false
+},
+"3c2acd84bc1b": {
+"relevant": false
+},
+"dcf3a90e13c3": {
+"relevant": false
+},
+"db13f93ce3d5": {
+"relevant": false
+},
+"5e893f937c6e": {
+"relevant": false
+},
+"08b3d379341f": {
+"relevant": false
+},
+"da8f75c1d061": {
+"relevant": false
+},
+"09f12b466f81": {
+"relevant": false
+},
+"7daf3a500d49": {
+"relevant": false
+},
+"fa81cd20b1ea": {
+"relevant": false
+},
+"1755775b3937": {
+"relevant": false
+},
+"426352597b01": {
+"relevant": false
+},
+"f0d3997c3aab": {
+"relevant": false
+},
+"249203ef7d57": {
+"relevant": false
+},
+"db9ab244acff": {
+"relevant": false
+},
+"3c9e98273cfa": {
+"relevant": false
+},
+"7e0f572f925a": {
+"relevant": false
+},
+"8e1c97fc7842": {
+"relevant": true,
+"why": "Concerns over the UK electricity grid stability can impact utility providers and market confidence.",
+"impact": "neg",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NG",
+"dir": "neg"
+}
+]
+},
+"8e0843fa4235": {
+"relevant": false
+},
+"fe52199fb8b5": {
+"relevant": false
+},
+"e35f37d7bf94": {
+"relevant": true,
+"why": "Significant mortgage payment increases threaten consumer spending and housing market stability in the UK.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+},
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"dc95597c7edd": {
+"relevant": false
+},
+"fb7b4cfb13b3": {
+"relevant": true,
+"why": "Proposed structural reforms to UK electricity pricing could materially impact the energy sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NG",
+"dir": "pos"
+},
+{
+"sym": "SSE",
+"dir": "pos"
+}
+]
+},
+"641a3d1fb622": {
+"relevant": false
+},
+"641618d2f75a": {
+"relevant": true,
+"why": "Early Christmas shopping trends provide an economic indicator for UK retail sector performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+},
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "TSCO",
+"dir": "pos"
+},
+{
+"sym": "SBRY",
+"dir": "pos"
+},
+{
+"sym": "MKS",
+"dir": "pos"
+}
+]
+},
+"0f25b1bc2b32": {
+"relevant": true,
+"why": "Deutsche Bank analysts suggest the economic boost from UK-EU trade resets will be lower than expected.",
+"impact": "neg",
+"sectors": [
+{
+"code": "INDU",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"be8c44456617": {
+"relevant": false
+},
+"c6b0275803e1": {
+"relevant": false
+},
+"d97b8279daad": {
+"relevant": true,
+"why": "Disputes over the economic claims of a UK-EU policy reset affect macroeconomic sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"42936ef4179d": {
+"relevant": false
+},
+"5fa986e5261b": {
+"relevant": false
+},
+"8b889dccc604": {
+"relevant": false
+},
+"61ecc915d5a7": {
+"relevant": false
+},
+"131b95517fb0": {
+"relevant": true,
+"why": "Bank of England updates directly influence UK interest rate expectations, mortgages, and financial markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b005fc8d40e7": {
+"relevant": true,
+"why": "Treasury decisions on financial regulation and the FRC directly impact UK corporate governance and financial services.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0dd9a422f175": {
+"relevant": true,
+"why": "Deteriorating UK labour market conditions pose broad economic risks affecting employment and consumer spending.",
+"impact": "neg",
+"sectors": [
+{
+"code": "INDU",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"94771dd45693": {
+"relevant": false
+},
+"5f7b4da652c8": {
+"relevant": true,
+"why": "A shift in investor sentiment toward FTSE 100 stocks impacts UK market valuations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7ce41eb755c1": {
+"relevant": true,
+"why": "Tax warning and potential housing market crash risk affect UK property and consumer confidence.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"80d4b8623e43": {
+"relevant": false
+},
+"c297db0dfcd7": {
+"relevant": false
+},
+"88701b55181f": {
+"relevant": true,
+"why": "Strong weekly gains for the FTSE 100 reflect positive momentum in UK equities.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8c27bed6d9dd": {
+"relevant": false
+},
+"b6fdde66ef35": {
+"relevant": true,
+"why": "Stock price and market news update for a major UK listed bank.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LLOY",
+"dir": "pos"
+}
+]
+},
+"b3d6ac2170d9": {
+"relevant": false
+},
+"063726ee1409": {
+"relevant": false
+},
+"0f25abaa1d5c": {
+"relevant": true,
+"why": "Funding cuts resulting in the closure of a national supercomputer impact UK tech infrastructure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "TECH",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"26c929ba76f4": {
+"relevant": true,
+"why": "Stock price and market data updates for a prominent UK listed retailer.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "JD",
+"dir": "pos"
+}
+]
+},
+"553954e9d658": {
+"relevant": false
+},
+"979c32aabd91": {
+"relevant": false
+},
+"7dcb388880ab": {
+"relevant": false
+},
+"e86201d44ed0": {
+"relevant": false
+},
+"5c77374bf41e": {
+"relevant": false
+},
+"dafc561ee941": {
+"relevant": false
+},
+"8b26444a58c9": {
+"relevant": false
 }
 }
