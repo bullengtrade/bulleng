@@ -112258,5 +112258,738 @@
 "dir": "neg"
 }
 ]
+},
+"8b6b4b088ca7": {
+"relevant": true,
+"why": "Bitcoin and Ether face weekly weakness while World Liberty Financial plunges significantly.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+},
+{
+"sym": "WLFI",
+"dir": "neg"
+}
+]
+},
+"8f413aafbf30": {
+"relevant": false
+},
+"8b759d05d72c": {
+"relevant": true,
+"why": "Arthur Hayes suggests government moves could act as a bailout signal and trigger a major crypto bull market.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"4fa3aa5cd6c9": {
+"relevant": false
+},
+"9591a06b20c5": {
+"relevant": true,
+"why": "Ethereum's stablecoin market share drops to a record low amid discussions on network upgrades.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+},
+{
+"code": "stablecoins",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"2df7304070de": {
+"relevant": false
+},
+"8e00663ef190": {
+"relevant": true,
+"why": "Record ETF outflows raise questions about whether Bitcoin has reached a market bottom.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"f860932e5aae": {
+"relevant": true,
+"why": "Changes in Bitcoin exchange net outflows indicate shifting exchange supply dynamics.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"72e874887fde": {
+"relevant": false
+},
+"2dacefded68e": {
+"relevant": true,
+"why": "US spot Bitcoin and Ether ETFs record massive weekly outflows, signaling institutional capital withdrawal.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"8f9fdd8083d8": {
+"relevant": true,
+"why": "Industry figures discuss Bitcoin network security robustness in relation to theoretical computer science problems.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"75e7cf10d82e": {
+"relevant": true,
+"why": "A large portion of the Bitcoin supply is held at a loss, reflecting prevailing market stress.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"47cfe00626e7": {
+"relevant": false
+},
+"4b327714bf51": {
+"relevant": true,
+"why": "Discussions on Bitcoin quantum security enter regulatory and legislative arenas in Washington.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"fc706d6bef9c": {
+"relevant": true,
+"why": "Cosmos drops alongside a broader risk-off sentiment across cryptocurrency markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ATOM",
+"dir": "neg"
+}
+]
+},
+"c5a47fbddce8": {
+"relevant": true,
+"why": "Ethereum price drops below key psychological levels on spot exchange trading.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"a93bea82a652": {
+"relevant": false
+},
+"484bf6a39793": {
+"relevant": true,
+"why": "Research figures raise transparency questions regarding a major crypto exchange's reserves.",
+"impact": "neg",
+"sectors": [
+{
+"code": "exchange-based-tokens",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"57c4853559d9": {
+"relevant": true,
+"why": "Binance expands its platform offerings to include traditional Hong Kong stocks and ETFs.",
+"impact": "pos",
+"sectors": [
+{
+"code": "exchange-based-tokens",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"fc03be23d9c3": {
+"relevant": true,
+"why": "Analysts view recent Bitcoin market crashes as buying opportunities ahead of potential price recoveries.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"251ed17f7f09": {
+"relevant": true,
+"why": "The steep drop in World Liberty Financial's token value directly impacts market sentiment for political crypto projects.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "WLFI",
+"dir": "neg"
+}
+]
+},
+"1c5a41afdbf4": {
+"relevant": true,
+"why": "A major price plunge in a prominent Trump-backed token can negatively sway investor sentiment across crypto markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "WLFI",
+"dir": "neg"
+}
+]
+},
+"19f18e66a241": {
+"relevant": true,
+"why": "Disclosures regarding large ownership stakes in Tether are material for stablecoin market confidence.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "USDT",
+"dir": "pos"
+}
+]
+},
+"634dce69bf1b": {
+"relevant": true,
+"why": "Bitcoin price movements and investor loss analysis directly influence broader crypto market direction.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0b001b5f2cf1": {
+"relevant": true,
+"why": "Withdrawal delays and reserve scrutiny at a major exchange threaten exchange stability and market trust.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"80b4b4eb8a68": {
+"relevant": true,
+"why": "Technical support levels for Ethereum drive short-term trading behavior in crypto markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"2058de46d2a2": {
+"relevant": true,
+"why": "Bitcoin consolidation near key support levels impacts traders' tactical positioning.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8f8565d5e103": {
+"relevant": true,
+"why": "Binance expanding into traditional stocks and ETFs changes its competitive positioning as a crypto exchange.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"bc6a7b5f3b3e": {
+"relevant": true,
+"why": "Analyzing consumer basket costs denominated in Bitcoin highlights its volatility and purchasing power trends.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"22c474d78b3e": {
+"relevant": true,
+"why": "Record outflows from Bitcoin ETFs signal shifting institutional demand that can heavily impact prices.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"c3e6b12e08e7": {
+"relevant": true,
+"why": "Tracking a Bitcoin-based consumer price index offers unique insight into crypto purchasing power trends.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"74d2d8b1b6a5": {
+"relevant": true,
+"why": "Macroeconomic forecasts linking AI-driven deflation to Bitcoin opportunities influence long-term investment sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"ac59b7ea8652": {
+"relevant": true,
+"why": "Large single buy orders indicate strong institutional or whale interest at specific price points.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"b5892e794a3f": {
+"relevant": true,
+"why": "High-profile bearish commentary on Bitcoin's long-term viability from prominent figures can impact market confidence.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"3fc15f1a5ab9": {
+"relevant": true,
+"why": "Data measuring consumer prices in Bitcoin terms provides alternative metrics for crypto adoption and purchasing power.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"4874d1ecf8c0": {
+"relevant": true,
+"why": "Regional Bitcoin CPI data illustrates fluctuations in the asset's real-world purchasing power.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"895ce2f1e28f": {
+"relevant": true,
+"why": "Growth in registered crypto accounts indicates rising retail adoption in a key Asian market.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"cf5434c69754": {
+"relevant": true,
+"why": "Long-term supply issuance estimates reinforce Bitcoin's capped supply narrative for investors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"208c83e452ce": {
+"relevant": false
+},
+"3daf7d183463": {
+"relevant": true,
+"why": "Changes in accumulation behavior by large Bitcoin wallet holders provide signals on market direction.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"d9163ecd40b0": {
+"relevant": false
+},
+"0c4d2fc32791": {
+"relevant": false
+},
+"5b662264b184": {
+"relevant": true,
+"why": "Growth in South Korea's crypto user accounts indicates rising retail adoption.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"5696af253db8": {
+"relevant": false
+},
+"131c804eeded": {
+"relevant": false
+},
+"c0c8999f405b": {
+"relevant": false
+},
+"4d6defa4858e": {
+"relevant": true,
+"why": "Expansion of stablecoin rails by financial institutions highlights blockchain adoption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c86bf5277f56": {
+"relevant": true,
+"why": "Japanese financial stocks adopting stablecoin rails signal broader institutional blockchain integration.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"24e55f75c26b": {
+"relevant": true,
+"why": "Substantial cumulative net inflows into Bitcoin ETFs reflect strong institutional capital demand.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"28a48f59e8d8": {
+"relevant": true,
+"why": "High levels of demographic participation show sustained mainstream growth for Bitcoin.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"9fd6e780bcd8": {
+"relevant": true,
+"why": "A large Zcash exchange withdrawal can indicate decreasing liquid supply on trading platforms.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "ZEC",
+"dir": "pos"
+}
+]
+},
+"d5a74d3fc341": {
+"relevant": true,
+"why": "A massive volume of Bitcoin held at an unrealized loss can influence holder behavior and market sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"4a74ebe9b3e1": {
+"relevant": true,
+"why": "Significant token devaluation and de-pegging issues for project assets affect protocol credibility.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "WLFI",
+"dir": "neg"
+},
+{
+"sym": "USD1",
+"dir": "neg"
+}
+]
+},
+"c319e7383f87": {
+"relevant": true,
+"why": "Record amounts of Bitcoin supply sitting at a loss highlight current market stress.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"578b3d545d6d": {
+"relevant": true,
+"why": "Large inflows of Bitcoin to centralized exchanges often precede potential selling pressure.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"678669f13193": {
+"relevant": false
+},
+"5461c5bdcebe": {
+"relevant": true,
+"why": "Mixed flows across centralized exchanges provide insight into shifting spot market dynamics.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8e9bcf571029": {
+"relevant": true,
+"why": "Heavy ETF outflows and extreme fear sentiment coincide with Bitcoin testing lower price supports.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"d36479feab1a": {
+"relevant": true,
+"why": "Major cryptocurrencies dip amidst market fear despite broader macroeconomic gains.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"0b4315586f24": {
+"relevant": false
 }
 }

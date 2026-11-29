@@ -80750,5 +80750,328 @@
 "impact": "mixed",
 "sectors": [],
 "stocks": []
+},
+"a83a23f8da2d": {
+"relevant": false
+},
+"b2f26785407e": {
+"relevant": false
+},
+"56c065eebb34": {
+"relevant": true,
+"why": "Analyst rating upgrades for Emerson Electric can influence investor sentiment and share prices.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLI",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "EMR",
+"dir": "pos"
+}
+]
+},
+"2f0d90e9ae7c": {
+"relevant": true,
+"why": "Macroeconomic jobs data influences Federal Reserve monetary policy expectations and broader stock market movements.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"8c8c832c5609": {
+"relevant": false
+},
+"fc5191269158": {
+"relevant": false
+},
+"f626e98ca50f": {
+"relevant": false
+},
+"7bee857bcaaa": {
+"relevant": false
+},
+"4d9a9b2c40a3": {
+"relevant": false
+},
+"6ccea230b9a0": {
+"relevant": true,
+"why": "Analyst downgrades for Deere & Company can negatively impact its share price.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLI",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "DE",
+"dir": "neg"
+}
+]
+},
+"c61c6b674c00": {
+"relevant": false
+},
+"21e2fc958d4b": {
+"relevant": false
+},
+"c6f893ca3ed2": {
+"relevant": false
+},
+"9f6cac1a28df": {
+"relevant": false
+},
+"9dcc3685b8d4": {
+"relevant": true,
+"why": "Broader market commentary on the S&P 500 affects overall investor sentiment and U.S. stock prices.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"d7b56ed1d765": {
+"relevant": true,
+"why": "Analyst rating changes for General Dynamics can impact its share price performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLI",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GD",
+"dir": "pos"
+}
+]
+},
+"9e30bd98858e": {
+"relevant": false
+},
+"4f48977a2e92": {
+"relevant": false
+},
+"c1bb39306c8c": {
+"relevant": false
+},
+"d2edae43348a": {
+"relevant": false
+},
+"1511216c011c": {
+"relevant": false
+},
+"899f9c41957f": {
+"relevant": false
+},
+"240a4abee4e6": {
+"relevant": false
+},
+"243c2961353d": {
+"relevant": false
+},
+"97e8f10fcf74": {
+"relevant": false
+},
+"c14d33129ede": {
+"relevant": false
+},
+"7c559cacd95d": {
+"relevant": false
+},
+"4351992392c1": {
+"relevant": false
+},
+"dbba703b7f28": {
+"relevant": false
+},
+"f23155dcf535": {
+"relevant": false
+},
+"e15c4c1500b5": {
+"relevant": false
+},
+"5e82a4288ed9": {
+"relevant": false
+},
+"b5aa57228472": {
+"relevant": false
+},
+"e555f275cb84": {
+"relevant": false
+},
+"830f68163cf7": {
+"relevant": false
+},
+"f16d1dcb9fab": {
+"relevant": true,
+"why": "The headline reports on the strong weekly performance of U.S. stock markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"25bd9758ba08": {
+"relevant": false
+},
+"c82614743f4e": {
+"relevant": false
+},
+"679d65833363": {
+"relevant": true,
+"why": "Geopolitical threats to shipping lanes can disrupt global trade and increase energy costs, impacting the U.S. economy.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+},
+{
+"code": "XLI",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"e7289073b888": {
+"relevant": true,
+"why": "Nvidia is a major U.S. company, and supply chain restrictions can significantly impact its revenue and market valuation.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"70734233da7e": {
+"relevant": true,
+"why": "The headline discusses the S&P 500 market recovery and investor sentiment, which directly impacts U.S. equity markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"c9df685fc6af": {
+"relevant": false
+},
+"4946495f7b0e": {
+"relevant": false
+},
+"9be4c935463c": {
+"relevant": false
+},
+"38cc473b0da6": {
+"relevant": true,
+"why": "The headline addresses systemic risks to the U.S. economy and potential financial instability, which are relevant to market participants.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"bf9b4fc1cd46": {
+"relevant": true,
+"why": "The headline highlights U.S. market trends in the AI sector influencing global equity market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"3005b12075c2": {
+"relevant": true,
+"why": "The headline discusses S&P 500 performance and investment strategy, which is directly relevant to U.S. market participants.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"58f950523beb": {
+"relevant": false
+},
+"5dcc3ae88aa9": {
+"relevant": false
+},
+"325ac2f44296": {
+"relevant": true,
+"why": "The headline reports on a significant weekly rally in the S&P 500 driven by AI stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ffb9d71c02bc": {
+"relevant": true,
+"why": "The headline previews key U.S. economic events including jobs data, Fed policy, and a major tech company's performance.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"e0612aa50898": {
+"relevant": true,
+"why": "The headline discusses a rare market signal that historically impacts U.S. stock market performance.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"5492f07138a0": {
+"relevant": true,
+"why": "The headline discusses factors driving the recovery of the U.S. equity market.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"53bee5475af8": {
+"relevant": false
+},
+"efb796916f6d": {
+"relevant": true,
+"why": "The headline reports on the rebound of major U.S. stock indices after a period of volatility.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"cde0b7046e3f": {
+"relevant": false
+},
+"7d3195497f80": {
+"relevant": false
+},
+"a6d33103d9ff": {
+"relevant": true,
+"why": "The headline links consumer spending trends during Black Friday to U.S. equity market investment opportunities.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"95fd68fafb50": {
+"relevant": false
 }
 }

@@ -62279,5 +62279,228 @@
 "dir": "neg"
 }
 ]
+},
+"ca9b026b4b21": {
+"relevant": true,
+"why": "Retail performance during the Christmas period is a key indicator for the UK consumer discretionary sector and broader economic health.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"2ff55ea4e33d": {
+"relevant": false
+},
+"055fd263a503": {
+"relevant": true,
+"why": "Government trade policy and EU relations significantly impact UK economic growth and market sentiment.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"aa99049e87dd": {
+"relevant": true,
+"why": "The competitiveness of the London Stock Exchange and capital raising environment is critical for UK financial markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LSEG",
+"dir": "pos"
+}
+]
+},
+"4bf068a5c44a": {
+"relevant": false
+},
+"58674255c93e": {
+"relevant": false
+},
+"881a1e806da5": {
+"relevant": true,
+"why": "Rising energy costs directly impact UK inflation, household disposable income, and the profitability of energy-intensive companies.",
+"impact": "neg",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+},
+{
+"code": "UTIL",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BP",
+"dir": "pos"
+},
+{
+"sym": "SHEL",
+"dir": "pos"
+},
+{
+"sym": "CNA",
+"dir": "neg"
+}
+]
+},
+"1d1692744f85": {
+"relevant": false
+},
+"f70ea22ff68c": {
+"relevant": false
+},
+"a712b4a9ebcb": {
+"relevant": false
+},
+"9d5f3f48c5ca": {
+"relevant": true,
+"why": "Labor market participation and demographic trends are fundamental drivers of long-term UK economic productivity and fiscal sustainability.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"0c9f13e15910": {
+"relevant": false
+},
+"723de39f5068": {
+"relevant": false
+},
+"50697ac62e4f": {
+"relevant": false
+},
+"54435a4c113b": {
+"relevant": false
+},
+"f4fa13910361": {
+"relevant": false
+},
+"6e2612201731": {
+"relevant": true,
+"why": "Regulatory commentary from the Bank of England regarding AI impacts the technology sector and broader financial stability in the UK.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "TECH",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"dfae40fcf330": {
+"relevant": false
+},
+"33dce8a6737f": {
+"relevant": true,
+"why": "Macroeconomic outlook assessments directly influence investor sentiment and share price valuations across the UK market.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"6b410d710577": {
+"relevant": true,
+"why": "Operational failures in government departments can impact public service delivery and have wider economic implications for the UK.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"93068bc3c795": {
+"relevant": false
+},
+"ffdb497bc908": {
+"relevant": false
+},
+"56de735b01cb": {
+"relevant": false
+},
+"ac3c1686befc": {
+"relevant": false
+},
+"7aa3e3b9e064": {
+"relevant": true,
+"why": "The headline discusses the performance of the British Pound in relation to Bank of England interest rate expectations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"920d648d846e": {
+"relevant": true,
+"why": "Compass Group is considering a move of its primary listing to New York, which would significantly impact its UK market presence.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "CPG",
+"dir": "neg"
+}
+]
+},
+"29d2096ed726": {
+"relevant": false
+},
+"3519e2cf4bae": {
+"relevant": false
+},
+"573d26df7329": {
+"relevant": false
+},
+"586a4ca3e1cc": {
+"relevant": false
+},
+"3ebbc3505d24": {
+"relevant": false
+},
+"d0065839c601": {
+"relevant": false
+},
+"1e407515a951": {
+"relevant": false
+},
+"bb0480d51ca5": {
+"relevant": true,
+"why": "ONS data on London's economic productivity is a key indicator of the UK's overall economic health and growth trajectory.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"2ede9a657c56": {
+"relevant": false
+},
+"42a9a0b41f5b": {
+"relevant": true,
+"why": "Morgan Stanley's forecast for the Pound Sterling as a key underperformer directly impacts UK currency markets and economic outlook.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"9c2874695f26": {
+"relevant": false
+},
+"be15a8b0fbd4": {
+"relevant": false
+},
+"3b5d2dd5e285": {
+"relevant": false
+},
+"6f287014a6db": {
+"relevant": false
+},
+"3de6de1242d0": {
+"relevant": false
 }
 }
