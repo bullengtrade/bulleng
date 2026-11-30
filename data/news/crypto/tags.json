@@ -113609,5 +113609,677 @@
 "dir": "pos"
 }
 ]
+},
+"87f26637d1a1": {
+"relevant": true,
+"why": "High loss supply and an unconfirmed bottom signal potential further downside risk for Bitcoin.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"350b53f9ca8c": {
+"relevant": true,
+"why": "Massive monthly spot ETF outflows indicate sustained selling pressure on Bitcoin.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"adc05718316d": {
+"relevant": true,
+"why": "A whale committed $75 million to Bitcoin despite accumulating paper losses, reflecting aggressive speculative positioning.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"2d8619ad4701": {
+"relevant": true,
+"why": "Ripple prepares to launch Ledger lending features while XRP price action remains constrained by Bitcoin correlation.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0d27063a1fae": {
+"relevant": false
+},
+"e176f280e275": {
+"relevant": true,
+"why": "Persistent market weakness prevents major cryptocurrencies from establishing a firm price floor.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+},
+{
+"sym": "XRP",
+"dir": "neg"
+}
+]
+},
+"ed5f9f4255a8": {
+"relevant": true,
+"why": "Capital B purchases additional Bitcoin to average down despite its existing corporate treasury holding significant unrealized losses.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"b51321c691db": {
+"relevant": false
+},
+"03ad25b97bc9": {
+"relevant": true,
+"why": "Bitcoin trades cautiously at $60,000 ahead of key US economic data and central bank policy decisions.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"6fe32ea4329c": {
+"relevant": true,
+"why": "New York regulators seek Federal Reserve approval to return certain stablecoin issuers to state-level oversight.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"74ce72caa5c2": {
+"relevant": true,
+"why": "Declining Bitcoin miner revenues indicate growing financial stress on network validators, prolonging market correction risks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"3197eaf22159": {
+"relevant": true,
+"why": "A targeted exploit drained $310,000 from DeFi protocol Krystal, underscoring security risks in decentralized finance.",
+"impact": "neg",
+"sectors": [
+{
+"code": "decentralized-finance-defi",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"f2cee683362a": {
+"relevant": true,
+"why": "Bitcoin's steep price decline highlights broader selling pressure across non-sovereign macro assets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"64076a4e20f5": {
+"relevant": true,
+"why": "Unverified rumors regarding AI encryption vulnerabilities caused temporary disruption across crypto asset markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"39f74694cd42": {
+"relevant": true,
+"why": "Tether and Binance Pay plan to expand USDT adoption in Bhutan, promoting sovereign stablecoin usage.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "USDT",
+"dir": "pos"
+}
+]
+},
+"6d46129f2924": {
+"relevant": true,
+"why": "Bitcoin faces an eight-week decline as negative price momentum continues to depress market valuations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"7a95f9f6433c": {
+"relevant": true,
+"why": "HSBC's stablecoin reached 100,000 users, demonstrating strong commercial growth for institutional digital assets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"69cab0dbc6fd": {
+"relevant": true,
+"why": "Brazil's major exchange B3 plans to issue a fiat-backed stablecoin, accelerating institutional adoption in Latin America.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f0446ea1533b": {
+"relevant": true,
+"why": "Technical overhead resistance caps recovery attempts for Ethereum Classic, keeping the trend bearish.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETC",
+"dir": "neg"
+}
+]
+},
+"f4676228a0fb": {
+"relevant": true,
+"why": "Record ETF outflows and a monthly 22% drop signal persistent bearish momentum despite Bitcoin holding $60,000.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"2190ef6412df": {
+"relevant": false
+},
+"b089bda44c9d": {
+"relevant": false
+},
+"24051cc28012": {
+"relevant": true,
+"why": "Bitcoin recovered to $60,000 despite massive capital outflows from spot ETFs.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"60f091e4c8eb": {
+"relevant": false
+},
+"f2bbebbe9113": {
+"relevant": true,
+"why": "Bitcoin ended its eighth consecutive week in decline as Binance trading volume dropped by nearly 30%.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"a9f13351ee62": {
+"relevant": true,
+"why": "Treasury firm Capital B purchased additional Bitcoin despite holding significant unrealized losses.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"7cd26d001ddd": {
+"relevant": true,
+"why": "Bitcoin traders brace for potential volatility ahead of major macroeconomic events and Federal Reserve updates.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5cf24ac99e26": {
+"relevant": false
+},
+"9ae959df399c": {
+"relevant": true,
+"why": "Investor Steve Eisman revealed holding a small amount of Bitcoin while questioning crypto's underlying investment thesis.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"f155babbc0f7": {
+"relevant": true,
+"why": "Bitcoin surged back above $60,000 in tandem with a broader recovery in equity markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"02e98abdebd3": {
+"relevant": true,
+"why": "Crypto project World Liberty suffered severe losses, leaving lenders with almost nothing in its liquidity pool.",
+"impact": "neg",
+"sectors": [
+{
+"code": "decentralized-finance-defi",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"a02952d4584d": {
+"relevant": true,
+"why": "Brazil's national stock exchange and partner institutions are building an open BRL stablecoin.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f2995b605a7a": {
+"relevant": false
+},
+"d4def254f0ab": {
+"relevant": true,
+"why": "XRP spot ETFs recorded net capital inflows while Bitcoin, Ethereum, and Solana investment funds saw outflows.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+},
+{
+"sym": "SOL",
+"dir": "neg"
+}
+]
+},
+"7ddc70f3599a": {
+"relevant": false
+},
+"9ddecf877456": {
+"relevant": true,
+"why": "Bitcoin rebounded above $60,000, boosting sentiment across major cryptoassets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "SOL",
+"dir": "pos"
+}
+]
+},
+"804e9a45cccd": {
+"relevant": true,
+"why": "Russian banking institutions have officially entered the country's regulated crypto market.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"265862e6b0e0": {
+"relevant": false
+},
+"9de0d6dd21f6": {
+"relevant": false
+},
+"e4fe6b4cb1c4": {
+"relevant": true,
+"why": "Bitcoin stabilized above $60,000 but remains on track for steep monthly losses.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"eaeb3a5565d8": {
+"relevant": true,
+"why": "World Liberty Financial's token plunged over 50% during a broader cryptocurrency market selloff.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"49f999de56a8": {
+"relevant": false
+},
+"0aefc99e6b48": {
+"relevant": true,
+"why": "Bitcoin recovered to $60,000 despite record ETF outflows and over half of its supply sitting underwater.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5d63f54041e5": {
+"relevant": false
+},
+"084ec3330c99": {
+"relevant": true,
+"why": "Cryptocurrency exchange Buda reported a data breach impacting 190,000 client accounts.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"5f13bc7e385c": {
+"relevant": true,
+"why": "A Trump-linked crypto token plunged 50% amid recent market weakness.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"c4dd81533099": {
+"relevant": true,
+"why": "Reports identified a former Kaspersky executive as an investor in stablecoin issuer Tether.",
+"impact": "neg",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "USDT",
+"dir": "neg"
+}
+]
+},
+"481ca5d32bce": {
+"relevant": true,
+"why": "Binance Pay and Tether partnered with DK Bank to expand stablecoin merchant payments in Bhutan.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "USDT",
+"dir": "pos"
+}
+]
+},
+"cbcacf723f11": {
+"relevant": true,
+"why": "Global Advisory Experts detailed compliance planning for Europe's upcoming MiCA regulatory deadline.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"7439167ba453": {
+"relevant": true,
+"why": "A crypto whale placed a massive $50 million long position on Ethereum.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"51e42a0b9cbd": {
+"relevant": false
+},
+"ef05aa582742": {
+"relevant": true,
+"why": "Franklin Templeton added Hyperliquid's HYPE token to its crypto ETF product.",
+"impact": "pos",
+"sectors": [
+{
+"code": "decentralized-exchange",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HYPE",
+"dir": "pos"
+}
+]
+},
+"fc156bc32ae5": {
+"relevant": false
+},
+"6ed59f14ba45": {
+"relevant": true,
+"why": "Switzerland designated 57 global partners for automated crypto tax data sharing beginning in 2028.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"72bbb0588c87": {
+"relevant": true,
+"why": "TBV secured the first close for its $30 million fund dedicated to crypto equity and tokens.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"e0ac39e0e9f3": {
+"relevant": false
+},
+"927e0e54643a": {
+"relevant": false
+},
+"856b9045704e": {
+"relevant": true,
+"why": "Hashi's Bitcoin lending protocol surpassed 1,000 BTC in total value locked within its first week on Sui.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+},
+{
+"code": "decentralized-finance-defi",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SUI",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0a2ff07b31f1": {
+"relevant": false
+},
+"c6e0a0042457": {
+"relevant": true,
+"why": "US Bitcoin spot ETFs experienced $1.64 billion in weekly net outflows, capping a record monthly decline.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
 }
 }

@@ -81416,5 +81416,394 @@
 },
 "539c791a6126": {
 "relevant": false
+},
+"074019669c58": {
+"relevant": false
+},
+"14dbe83bf157": {
+"relevant": true,
+"why": "US stocks logged a strong weekly rally, though Nvidia faces ongoing pressures from its business in China.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"3daf2bdbf1b0": {
+"relevant": true,
+"why": "Ongoing debates at the Federal Reserve regarding interest rates highlight central bank strategy against inflation.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"08c8019f0a0d": {
+"relevant": true,
+"why": "Prominent investor Steve Eisman warned that the S&P 500 is heavily concentrated in vulnerable artificial intelligence stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"177184fd4752": {
+"relevant": false
+},
+"283303a17eca": {
+"relevant": false
+},
+"2ad98341b5a9": {
+"relevant": false
+},
+"125d145a1f94": {
+"relevant": false
+},
+"8dba60615c48": {
+"relevant": false
+},
+"02e98abdebd3": {
+"relevant": false
+},
+"7f1b8b9adb1b": {
+"relevant": true,
+"why": "US Treasury yields climbed alongside rising crude oil prices as broader financial market risk sentiment improved.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"56988d59ee01": {
+"relevant": false
+},
+"7a840869518e": {
+"relevant": false
+},
+"aa17f4941cfc": {
+"relevant": false
+},
+"15092ead1da0": {
+"relevant": true,
+"why": "S&P 500 futures moved higher following a major weekly gain driven by a rebound in tech and AI shares.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"50a695cb0f90": {
+"relevant": false
+},
+"0d7af2c60938": {
+"relevant": false
+},
+"0dbefa70f1e8": {
+"relevant": false
+},
+"9c165d2bb76c": {
+"relevant": false
+},
+"d551ae413223": {
+"relevant": false
+},
+"05680cca44e3": {
+"relevant": true,
+"why": "US tech and AI stocks surged as market strategists monitor key technical indicators for the S&P 500 index.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0a8f747d2f61": {
+"relevant": false
+},
+"ab73fda5b0e9": {
+"relevant": true,
+"why": "US biotech stocks are significantly outperforming the broader market ahead of key clinical data and industry deal payouts.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLV",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"14aa1d710a22": {
+"relevant": false
+},
+"055368f2cd90": {
+"relevant": false
+},
+"ccbfca9af31d": {
+"relevant": false
+},
+"b4a138780412": {
+"relevant": true,
+"why": "Reports of a potential merger between SpaceX and Tesla could significantly impact Tesla's market valuation.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "TSLA",
+"dir": "pos"
+}
+]
+},
+"a49b0f185dda": {
+"relevant": false
+},
+"6f07b830e227": {
+"relevant": true,
+"why": "The US dollar reached near multi-month highs driven by an AI rally and expectations of hawkish Federal Reserve monetary policy.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"858d387a8ace": {
+"relevant": false
+},
+"906cdf4c1b9a": {
+"relevant": false
+},
+"2d20b5353781": {
+"relevant": false
+},
+"69e57f5e8f3b": {
+"relevant": false
+},
+"ed42d3bcb9bc": {
+"relevant": false
+},
+"d304573827bf": {
+"relevant": true,
+"why": "JPMorgan recommended purchasing beaten-down AI stocks while warning investors to watch credit market conditions.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "JPM",
+"dir": "pos"
+}
+]
+},
+"89a86f75292d": {
+"relevant": false
+},
+"d032138e7601": {
+"relevant": true,
+"why": "The equal-weight S&P 500 index has risen 13.7% year-to-date, pacing toward its second-best annual performance since 2021.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"7a0bf24d473a": {
+"relevant": false
+},
+"0b35d7e15385": {
+"relevant": true,
+"why": "The Federal Reserve enters its blackout period while rising bets on additional interest rate hikes test the US stock rally.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"831ca069ce08": {
+"relevant": false
+},
+"e968544d4900": {
+"relevant": false
+},
+"0ea2d430d3de": {
+"relevant": false
+},
+"e1df2d377464": {
+"relevant": false
+},
+"9922e8bf9aa0": {
+"relevant": true,
+"why": "The US Federal Reserve enters its blackout period as policymakers observe broadening inflation, influencing interest rate expectations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"50ef17fdfa12": {
+"relevant": false
+},
+"58239ce40c9c": {
+"relevant": false
+},
+"d29ac4a6ed5a": {
+"relevant": true,
+"why": "The Federal Reserve blackout period shifts market focus to upcoming US non-farm payroll reports for interest rate outlooks.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9ea54a85363e": {
+"relevant": true,
+"why": "US stock index futures advance following Thanksgiving as investors evaluate key upcoming economic data and major equity movers.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLV",
+"dir": "pos"
+},
+{
+"code": "XLY",
+"dir": "pos"
+},
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+},
+{
+"sym": "TSLA",
+"dir": "pos"
+},
+{
+"sym": "MRK",
+"dir": "pos"
+},
+{
+"sym": "JNJ",
+"dir": "pos"
+},
+{
+"sym": "ABBV",
+"dir": "pos"
+}
+]
+},
+"b87bd58a3bad": {
+"relevant": true,
+"why": "Potential US government regulatory tightening on artificial intelligence could impact technology sector growth and policy expectations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"6d0574202049": {
+"relevant": false
+},
+"8846730f0f44": {
+"relevant": false
+},
+"68b360240e0e": {
+"relevant": true,
+"why": "Prominent investor criticism of Nvidia management and market concentration concerns weigh on sentiment for US technology stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"f00d8bb542b6": {
+"relevant": false
+},
+"738d71fbbd5b": {
+"relevant": false
+},
+"0d73ea68a4b6": {
+"relevant": true,
+"why": "White House push regarding Nvidia leadership highlights political involvement in major US technology companies.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"f95f980a0d13": {
+"relevant": false
+},
+"8984725cd7d9": {
+"relevant": false
+},
+"6cb783014024": {
+"relevant": true,
+"why": "US trade restrictions on semiconductor exports affect growth outlooks and global trade conditions for American chipmakers.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"888249909766": {
+"relevant": false
+},
+"e2417143db03": {
+"relevant": false
 }
 }

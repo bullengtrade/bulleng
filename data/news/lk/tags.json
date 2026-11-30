@@ -20804,5 +20804,207 @@
 "dir": "pos"
 }
 ]
+},
+"f9a14f68ce38": {
+"relevant": true,
+"v": 2,
+"why": "Emergency welfare top-ups increase government expenditure, potentially straining public finances while boosting short-term consumer spending.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "RET",
+"dir": "pos"
+},
+{
+"code": "FSR",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"31598e59ec11": {
+"relevant": false,
+"v": 2
+},
+"fe9f8655cf82": {
+"relevant": false,
+"v": 2
+},
+"c51cd12ed92b": {
+"relevant": true,
+"v": 2,
+"why": "ADB partnership with Seylan Bank expands trade finance access for Sri Lankan businesses, supporting credit growth and trade activities.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SEYB.N0000",
+"dir": "pos"
+}
+]
+},
+"dca9799237c5": {
+"relevant": true,
+"v": 2,
+"why": "S&P raising Sri Lanka's sovereign rating lowers foreign borrowing costs, improves country risk profile, and boosts market confidence.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1373cb43b3c8": {
+"relevant": true,
+"v": 2,
+"why": "An investment-grade Fitch rating for CBC Finance's debenture issue facilitates capital raising and reflects stable credit quality.",
+"impact": "pos",
+"sectors": [
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "COMB.N0000",
+"dir": "pos"
+}
+]
+},
+"13072dea4320": {
+"relevant": false,
+"v": 2
+},
+"f2db972d9dc7": {
+"relevant": true,
+"v": 2,
+"why": "Higher stock prices and turnover led by healthcare reflect positive investor trading activity on the Colombo Stock Exchange.",
+"impact": "pos",
+"sectors": [
+{
+"code": "HES",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ebe57d16eb19": {
+"relevant": true,
+"v": 2,
+"why": "LAUGFS Gas reporting a widening FY26 net loss of Rs4.99bn severely impacts company financial performance and investor sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "EGY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "LGL.N0000",
+"dir": "neg"
+}
+]
+},
+"1c8ea8d7c3b1": {
+"relevant": true,
+"v": 2,
+"why": "Rejecting expensive market loans underscores fiscal discipline by the Treasury, helping manage public debt costs and interest rate pressures.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"e6f332062bc8": {
+"relevant": true,
+"v": 2,
+"why": "Maintaining fuel prices while competitor CPC reduces rates could impact Lanka IOC's sales volume and market share.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "EGY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LIOC.N0000",
+"dir": "pos"
+}
+]
+},
+"17e25f6abb84": {
+"relevant": false,
+"v": 2
+},
+"7b7760c22fa9": {
+"relevant": true,
+"v": 2,
+"why": "A steady spot rupee and stable treasury bond yields signal macroeconomic stability and predictable interest rate conditions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ceee6cddcd70": {
+"relevant": false,
+"v": 2
+},
+"3f4dfec0c7f8": {
+"relevant": false,
+"v": 2
+},
+"23d703e9a316": {
+"relevant": true,
+"v": 2,
+"why": "Central Bank warnings to protect macroeconomic stability signal potential policy tightening if inflation or fiscal risks emerge.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"02d071ce48eb": {
+"relevant": false,
+"v": 2
+},
+"cdabdc22cbaf": {
+"relevant": true,
+"v": 2,
+"why": "Rising inflation driven by energy costs erodes consumer purchasing power and increases pressure for tighter monetary policy.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RET",
+"dir": "neg"
+},
+{
+"code": "FBT",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ca9b947455cd": {
+"relevant": false,
+"v": 2
 }
 }
