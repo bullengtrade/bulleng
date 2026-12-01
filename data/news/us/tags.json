@@ -81805,5 +81805,491 @@
 },
 "e2417143db03": {
 "relevant": false
+},
+"5aa765b28d51": {
+"relevant": false
+},
+"3e037789c63f": {
+"relevant": true,
+"why": "December seasonal data shows mixed market performance, with health care outperforming while technology lags.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLV",
+"dir": "pos"
+},
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"512c7901140a": {
+"relevant": false
+},
+"2f5deed1ffc7": {
+"relevant": true,
+"why": "Strengthening technology stocks helped Wall Street secure its first back-to-back daily gain in three weeks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"faeaf0cb3d05": {
+"relevant": false
+},
+"4aa8e5a7800b": {
+"relevant": true,
+"why": "The S&P 500 rebound faces technical resistance at key chart levels as buyers encounter a momentum test.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"e7e3bf56b2ea": {
+"relevant": true,
+"why": "Wall Street artificial intelligence stocks rebounded, boosting broader market sentiment alongside crypto gains.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6a30066773d0": {
+"relevant": true,
+"why": "Nvidia appointed a new chief compliance officer reporting directly to chief executive officer Jensen Huang.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"a0c269de34e3": {
+"relevant": false
+},
+"c07a7bd4ccf5": {
+"relevant": true,
+"why": "The S&P 500 index recorded its largest single-day gain since April 2025.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"583d7eed610c": {
+"relevant": true,
+"why": "Goldman Sachs set an 8,700 year-ahead target for the S&P 500 while recommending overweight positions in stocks and bonds.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"b176ac68a9b0": {
+"relevant": true,
+"why": "The Federal Reserve is finalizing Basel III rules that are expected to ease capital requirements for large banks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"dd2c3b230bfc": {
+"relevant": false
+},
+"b6467b2ae880": {
+"relevant": false
+},
+"ed5991cb9307": {
+"relevant": true,
+"why": "The S&P 500 entered a correction as a sell-off in artificial intelligence stocks wiped out recent market gains.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"574f2a0706c8": {
+"relevant": true,
+"why": "A strong rally in the S&P 500 sparked talk of a market bottom, though analysts caution a quick recovery is uncertain.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"932205c7b55d": {
+"relevant": false
+},
+"f7d14a64bfae": {
+"relevant": false
+},
+"c01753838ca1": {
+"relevant": false
+},
+"6211e5e0eba7": {
+"relevant": true,
+"why": "Technical indicators turned bullish for tech stocks, though the S&P 500 stalled near its 200-day moving average.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"db64b63eec2a": {
+"relevant": false
+},
+"00e6ea30cf81": {
+"relevant": false
+},
+"05c7e2e66cb1": {
+"relevant": false
+},
+"3c14d6aea786": {
+"relevant": false
+},
+"714c7ca87d99": {
+"relevant": true,
+"why": "S&P 500 futures posted a strong 7% rebound from recent November lows.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"60a8b242206b": {
+"relevant": true,
+"why": "U.S. equity markets closed higher led by a recovery in Alphabet and broader artificial intelligence shares.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+},
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GOOGL",
+"dir": "pos"
+},
+{
+"sym": "GOOG",
+"dir": "pos"
+}
+]
+},
+"8621705b9213": {
+"relevant": true,
+"why": "Wall Street finished higher as gains in Alphabet sparked a broader rebound across tech stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+},
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GOOGL",
+"dir": "pos"
+},
+{
+"sym": "GOOG",
+"dir": "pos"
+}
+]
+},
+"bd4c5e1afc09": {
+"relevant": true,
+"why": "An AI stock rally boosted Wall Street, though major indexes still closed out November with monthly losses.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8e169cbdf1eb": {
+"relevant": true,
+"why": "Major U.S. indexes advanced on artificial intelligence momentum despite finishing the month lower overall.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+},
+{
+"sym": "HOOD",
+"dir": "pos"
+},
+{
+"sym": "BE",
+"dir": "pos"
+}
+]
+},
+"bf5ca7b47cb5": {
+"relevant": true,
+"why": "Amazon introduced AI productivity applications to compete directly with Microsoft's Office platform.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+},
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "AMZN",
+"dir": "pos"
+},
+{
+"sym": "MSFT",
+"dir": "neg"
+}
+]
+},
+"224decbc8323": {
+"relevant": true,
+"why": "Analysts express conflicting opinions regarding the potential financial impact of a merger between Tesla and SpaceX.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "TSLA",
+"dir": "pos"
+}
+]
+},
+"1ad282784ef5": {
+"relevant": false
+},
+"0d3d9e05e605": {
+"relevant": false
+},
+"02dd7706b5b7": {
+"relevant": false
+},
+"7d3a97bd3b00": {
+"relevant": false
+},
+"ceb1e3a4af76": {
+"relevant": false
+},
+"13a7e726f86f": {
+"relevant": true,
+"why": "U.S. financial institutions borrowed $65 billion from the Federal Reserve's repo facility to relieve month-end liquidity stress.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"e28d7337036d": {
+"relevant": true,
+"why": "Third-quarter U.S. economic growth reached a strong 4.3% rate, surpassing longer-term forecasts.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"71929a9116d2": {
+"relevant": true,
+"why": "U.S. stock markets ended November lower overall despite Monday gains in the Nasdaq index.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"620ac8ec5f55": {
+"relevant": false
+},
+"dfaa4b951398": {
+"relevant": false
+},
+"a66337d9c96f": {
+"relevant": true,
+"why": "U.S. stocks closed higher driven by a recovery in Alphabet and other artificial intelligence shares.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+},
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GOOGL",
+"dir": "pos"
+}
+]
+},
+"a1a63a203e72": {
+"relevant": false
+},
+"fbeab1d0baf0": {
+"relevant": true,
+"why": "Speculation about potential additions to the S&P 500 index can drive increased investor demand for candidate stocks.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"8e347772cd14": {
+"relevant": true,
+"why": "The Federal Reserve finalizing a bank capital framework provides regulatory clarity and relief for major U.S. financial institutions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c1ef1686cfc9": {
+"relevant": true,
+"why": "The S&P 500 index surged during midday trading as technology stocks led a broad market advance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"2943f7982291": {
+"relevant": true,
+"why": "The U.S. government warned that new Chinese regulations present heightened operational and regulatory risks for American corporations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"d81b5fc870c7": {
+"relevant": true,
+"why": "Potential legal action against proposed U.S. import tariffs creates economic uncertainty surrounding international trade policy.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"4aa2dcb2f7bd": {
+"relevant": true,
+"why": "Wall Street experienced an exceptionally strong Black Friday rally, marking one of its best holiday trading sessions historically.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"6c5bd139a659": {
+"relevant": true,
+"why": "U.S. equity markets managed small daily gains, but still closed out a difficult overall month for stocks.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"d22450f46453": {
+"relevant": true,
+"why": "U.S. stock indexes advanced as shares of artificial intelligence technology companies continued to rebound.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"873bed2178f3": {
+"relevant": false
+},
+"d8479ea0295e": {
+"relevant": false
+},
+"3a94fa4db429": {
+"relevant": true,
+"why": "An artificial intelligence stock rebound boosted markets, but major U.S. indexes still suffered their worst November since 2008.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"830690248714": {
+"relevant": true,
+"why": "Wall Street stock benchmarks moved higher as artificial intelligence equities recovered from prior steep losses.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"fca77be23d2a": {
+"relevant": false
+},
+"ab06486f8bd0": {
+"relevant": false
+},
+"00485be51ea7": {
+"relevant": true,
+"why": "The Nasdaq jumped 1.5% as a bounce in artificial intelligence trades lifted broader U.S. equity markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
 }
 }

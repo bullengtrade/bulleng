@@ -114281,5 +114281,685 @@
 "dir": "neg"
 }
 ]
+},
+"79f79864b507": {
+"relevant": true,
+"why": "This monthly outlook discusses Bitcoin trends alongside traditional markets, which directly impacts crypto market sentiment.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"e0d6de018b7f": {
+"relevant": true,
+"why": "The opening of crypto trading by Russian exchanges affects market access and liquidity in the region.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"63d63311ad27": {
+"relevant": true,
+"why": "Stricter crypto rules in Brazil and exchange departures impact regional market structure and adoption.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"e7e3bf56b2ea": {
+"relevant": true,
+"why": "Bitcoin's price movement alongside Wall Street AI stocks provides direct market direction insights.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8a4007abe5d2": {
+"relevant": true,
+"why": "Corporate treasury strategies involving large-scale Bitcoin holdings and potential sales directly impact BTC markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"228616ca583c": {
+"relevant": true,
+"why": "Regulatory bans on crypto purchases by foreign nationals restrict market participation in Russia.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"00c108972519": {
+"relevant": true,
+"why": "Public market commentary from a major exchange CEO can heavily influence retail and institutional sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"caff88cab176": {
+"relevant": true,
+"why": "Significant monthly price crashes reflect severe negative market momentum and liquidity outflows.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"4b90823227aa": {
+"relevant": true,
+"why": "Corporate accumulation and price drops signal active market volatility and treasury positioning.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"3ad1db77df53": {
+"relevant": false
+},
+"b4d72596a76c": {
+"relevant": true,
+"why": "High volumes of digital dollar adoption in economically strained regions demonstrate real-world stablecoin utility.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "USDT",
+"dir": "pos"
+}
+]
+},
+"a933845d3c0f": {
+"relevant": true,
+"why": "Technical analysis regarding AI threats to cryptographic security directly concerns major asset valuations.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"e9c30b4853f6": {
+"relevant": true,
+"why": "Using Bitcoin-backed collateral for major corporate debt repayments ties traditional finance directly to crypto assets.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"d7f923078fae": {
+"relevant": true,
+"why": "Security assessments of AI research relative to blockchain infrastructure address foundational asset risks.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"19327e8f88bc": {
+"relevant": false
+},
+"9cfea6b52ba8": {
+"relevant": true,
+"why": "Debunking security threats to Bitcoin signatures protects market confidence in the asset's cryptographic integrity.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"4284bffffad4": {
+"relevant": true,
+"why": "Technical analysis warning of potential breakdown risks directly impacts trader positioning for Ethereum.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"41c27dfb9b1d": {
+"relevant": false
+},
+"513a69d059ac": {
+"relevant": true,
+"why": "Massive ETF outflows and plummeting market valuations outline severe bearish capital flight from crypto products.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"c537ec20f976": {
+"relevant": true,
+"why": "An exchange reopening API trading following a substantial hack impacts platform liquidity and user trust.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"636b49e0310c": {
+"relevant": true,
+"why": "Bitcoin recorded a significant 24% monthly decline, impacting overall market sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"614a65f67391": {
+"relevant": false
+},
+"c778d5139a68": {
+"relevant": true,
+"why": "Bitcoin continues to struggle below key price levels following a severe monthly drop.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"b449fa2529cc": {
+"relevant": true,
+"why": "Researchers proposed quantum-proof signatures to secure Bitcoin wallets against future threats.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"3e7292706154": {
+"relevant": true,
+"why": "Cosmos Hub validators temporarily halted the blockchain to patch a critical security flaw.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ATOM",
+"dir": "neg"
+}
+]
+},
+"fb373319b4ac": {
+"relevant": true,
+"why": "Trump Media utilized Bitcoin-backed financing to retire debt notes.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8f402784ae31": {
+"relevant": true,
+"why": "Bitfinex reports indicate that ongoing losses and an eight-week losing streak cast doubt on a December Bitcoin recovery.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"2f32b7a99a6b": {
+"relevant": true,
+"why": "Analysis explores the underlying economic and market factors driving Bitcoin's worst monthly performance in years.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"6b1e57840416": {
+"relevant": true,
+"why": "Financial institutions successfully completed a cross-border stablecoin transfer proof of concept.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e0a83add2379": {
+"relevant": true,
+"why": "Market update evaluates whether demand for Bitcoin is continuing to disappear.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"441d1f3ab191": {
+"relevant": false
+},
+"c70d7f687df2": {
+"relevant": true,
+"why": "New research introduces quantum-resistant signature methods to maintain Bitcoin wallet features safely.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"cef5f8b81a3e": {
+"relevant": true,
+"why": "A sharp plunge in a Trump-linked crypto token resulted in massive investor losses.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"0bff4dc5e1df": {
+"relevant": true,
+"why": "The U.S. Senate committee advanced CFTC nominees, impacting potential crypto regulatory oversight.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"eaf4e565be8e": {
+"relevant": true,
+"why": "Trump Media paid off substantial debt using Bitcoin financing and cash prior to a merger.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"663bad119dfe": {
+"relevant": true,
+"why": "A significant price crash in a Trump-backed crypto token highlights liquidity locks and high investor losses.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"ba0df0b54517": {
+"relevant": true,
+"why": "Bitfinex analysts highlight that Bitcoin's prolonged losing streak threatens any potential December market rebound.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"efc410321149": {
+"relevant": true,
+"why": "USD1 regained its peg, but concerns remain regarding customer token withdrawals on Gate.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "USD1",
+"dir": "pos"
+},
+{
+"sym": "GT",
+"dir": "neg"
+}
+]
+},
+"a7cede866ad0": {
+"relevant": false
+},
+"0a3db29f5fa0": {
+"relevant": true,
+"why": "Mercado Bitcoin resumed trading services following a major security hack.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"82b9193d4bf3": {
+"relevant": true,
+"why": "Corporate borrowing backed by bitcoin affects market sentiment and large holder balance sheets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"3a49310fbc8e": {
+"relevant": true,
+"why": "Significant monthly losses and market sell-offs directly impact Bitcoin price action.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"5557825e3051": {
+"relevant": true,
+"why": "New regulatory frameworks and licensing in Thailand can impact local adoption and market flows.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"4c7e6386f0ff": {
+"relevant": true,
+"why": "Large token acquisitions to resolve liquidity crunches directly influence token valuation and DeFi stability.",
+"impact": "pos",
+"sectors": [
+{
+"code": "decentralized-finance-defi",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SKY",
+"dir": "pos"
+}
+]
+},
+"e24393962dd4": {
+"relevant": true,
+"why": "Financial issues involving a prominent political crypto project can affect market confidence and sector tokens.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"a1f3260c3aee": {
+"relevant": true,
+"why": "Institutional adoption and crypto custody solutions by major banks signal increased market maturation.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"91bd5e2ea8a2": {
+"relevant": true,
+"why": "On-chain metrics showing high supply in loss reflect prevailing market stress for Bitcoin.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"b7cf3b6a1bb8": {
+"relevant": true,
+"why": "Large corporate debt restructuring using bitcoin and sliding token prices influence market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"08b06a65e0ab": {
+"relevant": false
+},
+"6229893122b2": {
+"relevant": true,
+"why": "Macro technology news tied to potential market crashes can drive broad crypto selling.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"c8a50a3db8c8": {
+"relevant": true,
+"why": "Central bank restrictions on crypto transactions restrict market access for non-residents.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"cc3f6a8ad7f3": {
+"relevant": true,
+"why": "Record ETF outflows and massive realized losses indicate heavy institutional selling pressure on Bitcoin.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"b186a7459205": {
+"relevant": true,
+"why": "Significant ETF outflows and corporate losses negatively impact Ethereum market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"51150a9b3e51": {
+"relevant": true,
+"why": "On-chain data revealing high percentages of bitcoin supply at a loss highlights severe market weakness.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"1bad74910731": {
+"relevant": true,
+"why": "Broad media coverage of Bitcoin's worst monthly performance since 2022 drives bearish sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"12f6611f6a7d": {
+"relevant": true,
+"why": "Substantial market capitalization losses in Bitcoin confirm a major monthly rout.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"0bbafdc2f9be": {
+"relevant": true,
+"why": "Corporate debt repayment involving bitcoin financing impacts market supply and corporate crypto holdings.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"281b7bb24c3c": {
+"relevant": true,
+"why": "Fraud accusations and loan complications surrounding prominent political crypto ventures undermine market trust.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"78a39b8e8591": {
+"relevant": true,
+"why": "Systemic financial pressure and liquidity black holes for crypto firms affect overall market stability.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"dac300bacaeb": {
+"relevant": false
 }
 }

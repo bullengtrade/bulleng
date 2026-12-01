@@ -21006,5 +21006,98 @@
 "ca9b947455cd": {
 "relevant": false,
 "v": 2
+},
+"04d8af1aa798": {
+"relevant": true,
+"v": 2,
+"why": "Exchange rate levels and steady bond yields indicate ongoing currency stability and benchmark interest rate conditions.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"a2276b34b00b": {
+"relevant": false,
+"v": 2
+},
+"d1fb58b938c9": {
+"relevant": true,
+"v": 2,
+"why": "Accelerating inflation erodes consumer purchasing power and increases pressure on interest rates.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"5faa14f247e7": {
+"relevant": true,
+"v": 2,
+"why": "Slower expansion in construction activity indicates moderating growth for building material suppliers and contractors.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CG",
+"dir": "neg"
+},
+{
+"code": "MAT",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"92b88144fb6a": {
+"relevant": true,
+"v": 2,
+"why": "A decline in the benchmark index driven by market heavyweights reflects negative investor sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+},
+{
+"code": "CG",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "COMB.N0000",
+"dir": "neg"
+},
+{
+"sym": "JKH.N0000",
+"dir": "neg"
+}
+]
+},
+"30042fc9bd28": {
+"relevant": true,
+"v": 2,
+"why": "Increased remittance inflows and a reduced current account deficit strengthen foreign exchange reserves and currency stability.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"812310b6f420": {
+"relevant": true,
+"v": 2,
+"why": "Delays in key development projects drag down infrastructure growth and capital allocation efficiency.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CG",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"116d74291d71": {
+"relevant": false,
+"v": 2
 }
 }

@@ -63409,5 +63409,507 @@
 },
 "96760262fd4a": {
 "relevant": false
+},
+"2fe37ac23c06": {
+"relevant": false
+},
+"3ac4c669db9f": {
+"relevant": true,
+"why": "The FTSE 100 index closed flat at 10,695.16 with technical traders focusing on the 50-day moving average.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"573af0599862": {
+"relevant": false
+},
+"4b21b10845be": {
+"relevant": false
+},
+"9c989c6ae07f": {
+"relevant": false
+},
+"60fe7c684ee4": {
+"relevant": true,
+"why": "The FTSE 100 closed flat as a collapse in Vistry heavily dragged down UK housing stocks.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "RE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"38d454ce0b42": {
+"relevant": false
+},
+"b60018f274e6": {
+"relevant": false
+},
+"81ead82f879c": {
+"relevant": true,
+"why": "The FTSE 100 closed down 0.5% as European stock markets ended the month in negative territory.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"062d956c4ac8": {
+"relevant": true,
+"why": "The FTSE 100 closed slightly lower due to declines across UK housing sector equities.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"0a4acd8bb99f": {
+"relevant": false
+},
+"4d2176a735a7": {
+"relevant": true,
+"why": "The Bank of England warned that 6.5 million UK homeowners face higher mortgage payments as borrowing costs rise.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"8ae5b47a58f9": {
+"relevant": true,
+"why": "The UK government's 2.4% public sector pay limit imposes real wage cuts on millions of public workers.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"28193e386fc6": {
+"relevant": false
+},
+"1a67c4244fd8": {
+"relevant": false
+},
+"17550df42758": {
+"relevant": true,
+"why": "The FTSE 100 remained flat as gains in mining stocks were offset by monthly declines.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"bed5e0f9d4b2": {
+"relevant": false
+},
+"a33320c1dcda": {
+"relevant": true,
+"why": "UK mortgage rates are increasing due to elevated energy inflation and central bank interest rate hikes.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"4b9c7292c2be": {
+"relevant": true,
+"why": "EasyJet flights faced disruptions at Edinburgh Airport following an operational incident.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "EZJ",
+"dir": "neg"
+}
+]
+},
+"2dcdb93da0cf": {
+"relevant": false
+},
+"63f0b956286c": {
+"relevant": true,
+"why": "Strategy concerns and potential fundraising needs at UK housebuilder Vistry weigh negatively on the company's outlook.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"433732a1ae3c": {
+"relevant": false
+},
+"6af3c870f6cf": {
+"relevant": false
+},
+"4a13617b3b6b": {
+"relevant": false
+},
+"64d3cbb0f34d": {
+"relevant": true,
+"why": "A profit warning from Vistry weighed on housebuilder shares and dragged down broader UK stock indices.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTRW",
+"dir": "neg"
+}
+]
+},
+"c1d7bc9408f0": {
+"relevant": true,
+"why": "Analysis of the UK economy evaluates whether a broader macroeconomic recovery is taking hold.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"0e65139d5c21": {
+"relevant": false
+},
+"19a63d4fd492": {
+"relevant": true,
+"why": "A sharp collapse in Vistry's stock price depressed the wider UK housing sector and pulled the FTSE 100 lower.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTRW",
+"dir": "neg"
+}
+]
+},
+"f2a8de19661d": {
+"relevant": true,
+"why": "Persistent concerns over high UK interest rates led to a third consecutive monthly decline for the FTSE 250 index.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"04a38caf0336": {
+"relevant": true,
+"why": "Weakness in the UK housebuilding sector dragged down the broader FTSE 100 index.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTRW",
+"dir": "neg"
+}
+]
+},
+"8fad373d2969": {
+"relevant": true,
+"why": "Mining stocks on the FTSE 100 are tied to global technology demand and copper price fluctuations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6b5aa40a8d18": {
+"relevant": false
+},
+"99e6edf78b03": {
+"relevant": true,
+"why": "The Bank of England warned about potential financial stability risks linked to AI-driven borrowing and lending practices.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"5395ae569a73": {
+"relevant": false
+},
+"80a5a0ea5f24": {
+"relevant": false
+},
+"0ca7c7cc4930": {
+"relevant": false
+},
+"4e5641712f1e": {
+"relevant": false
+},
+"452d737a270f": {
+"relevant": true,
+"why": "Fitch Ratings expects the Bank of England to raise interest rates again in December, raising borrowing costs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"f5810ede52df": {
+"relevant": true,
+"why": "Fitch projects that the Bank of England will likely increase its benchmark interest rate at its December meeting.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"3ef5ae191a4d": {
+"relevant": true,
+"why": "The Bank of England is taking regulatory action to limit excessive leverage among hedge funds in UK bond markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"dd0e7a2f3296": {
+"relevant": false
+},
+"fe223a7b2ced": {
+"relevant": true,
+"why": "Upcoming ex-dividend dates directly affect share prices and trading strategies for major UK index constituents.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"583e387de8d6": {
+"relevant": true,
+"why": "Scottish Mortgage Investment Trust refutes fraudulent claims regarding its liquidation, protecting investor sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SMT",
+"dir": "pos"
+}
+]
+},
+"35a51199f5b5": {
+"relevant": true,
+"why": "Bank of England updates directly impact UK mortgage rates, housing market activity, and property-related stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "RE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"fe74f36039b5": {
+"relevant": true,
+"why": "Analyst shifts regarding the FTSE 100 affect market momentum and investor allocation toward UK equities.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"2ec9835879f2": {
+"relevant": false
+},
+"dc0ced96890d": {
+"relevant": true,
+"why": "Broker upgrades and company slumps directly move individual stock prices on the London market.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "RIO",
+"dir": "pos"
+},
+{
+"sym": "ANTO",
+"dir": "pos"
+}
+]
+},
+"d3bda315d1a5": {
+"relevant": true,
+"why": "Mining and banking sector performance drives overall momentum on the UK benchmark stock index.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+},
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"cbf1ae5bad16": {
+"relevant": false
+},
+"5442cc4feb43": {
+"relevant": true,
+"why": "FTSE 100 index movements driven by commodity gains and corporate plunges impact investor portfolios.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6a0d62b49e86": {
+"relevant": false
+},
+"bf0fed5e557d": {
+"relevant": true,
+"why": "Bank of England money and credit data provides crucial insights into UK consumer borrowing and the housing sector.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"63c24fcd4c3d": {
+"relevant": false
+},
+"90ee48303a12": {
+"relevant": true,
+"why": "London midday market report highlights sector performance moving the headline FTSE 100 index.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"baef672ee82f": {
+"relevant": false
+},
+"0ef3c81dd7e9": {
+"relevant": true,
+"why": "High-performing FTSE 100 stock evaluations directly influence retail investment flows into ISAs.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"20a975f8c371": {
+"relevant": true,
+"why": "Market focus on Melrose Industries directly influences trading volume and share price movement for the listed firm.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MRO",
+"dir": "pos"
+}
+]
+},
+"18a3a6926176": {
+"relevant": true,
+"why": "Commodity stock gains push up the UK FTSE 100 index despite broader macroeconomic pressures.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+},
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c4fc4107c8e5": {
+"relevant": true,
+"why": "Scottish Mortgage addresses fraudulent liquidation reports to calm markets and protect its share price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SMT",
+"dir": "pos"
+}
+]
+},
+"f4d45476db28": {
+"relevant": true,
+"why": "Rising commodity prices boost major UK energy and mining stocks, lifting the broader index.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+},
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
 }
 }
