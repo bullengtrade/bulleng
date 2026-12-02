@@ -1,11 +1,11 @@
 {
-"updated": "2026-12-01",
+"updated": "2026-12-02",
 "source": "Annual financial statements via Yahoo Finance (yfinance)",
 "stocks": {
 "III": {
 "fy_end": "2026-03-31",
 "currency": "GBP",
-"eps": 538.6,
+"eps": 520.096,
 "bvps": 3034.416,
 "dps": 75.156,
 "fcfps": null,
@@ -16,7 +16,7 @@
 "ABDN": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 21.2,
+"eps": 21.686,
 "bvps": 286.897,
 "dps": 14.588,
 "fcfps": 22.692,
@@ -27,7 +27,7 @@
 "ADM": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 241.7,
+"eps": 246.712,
 "bvps": 479.504,
 "dps": 237.676,
 "fcfps": 120.333,
@@ -38,7 +38,7 @@
 "ALW": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 56.97,
+"eps": 58.706,
 "bvps": 1337.175,
 "dps": 28.777,
 "fcfps": 16.569,
@@ -49,7 +49,7 @@
 "AV": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 26.5,
+"eps": 25.17,
 "bvps": 350.668,
 "dps": 40.888,
 "fcfps": null,
@@ -60,7 +60,7 @@
 "BARC": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 42.3,
+"eps": 44.602,
 "bvps": 561.83,
 "dps": 16.259,
 "fcfps": null,
@@ -68,13 +68,24 @@
 "rev_cagr": 0.0521,
 "bank": true
 },
+"FCIT": {
+"fy_end": "2025-12-31",
+"currency": "GBP",
+"eps": 35.032,
+"bvps": 325.156,
+"dps": 4.054,
+"fcfps": 3.11,
+"growth": null,
+"rev_cagr": null,
+"bank": false
+},
 "HSX": {
 "fy_end": "2025-12-31",
 "currency": "USD",
-"eps": 133.588,
-"bvps": 931.024,
-"dps": 34.323,
-"fcfps": 6.228,
+"eps": 143.599,
+"bvps": 938.186,
+"dps": 34.587,
+"fcfps": 6.275,
 "growth": 0.1151,
 "rev_cagr": 0.1151,
 "bank": false
@@ -82,9 +93,9 @@
 "HSBA": {
 "fy_end": "2025-12-31",
 "currency": "USD",
-"eps": 91.603,
-"bvps": 882.834,
-"dps": 51.578,
+"eps": 94.705,
+"bvps": 889.625,
+"dps": 51.975,
 "fcfps": null,
 "growth": 0.0975,
 "rev_cagr": 0.0975,
@@ -93,7 +104,7 @@
 "ICG": {
 "fy_end": "2026-03-31",
 "currency": "GBP",
-"eps": 163.9,
+"eps": 165.23,
 "bvps": 932.803,
 "dps": 83.686,
 "fcfps": 289.705,
@@ -104,7 +115,7 @@
 "IGG": {
 "fy_end": "2025-05-31",
 "currency": "GBP",
-"eps": 105.1,
+"eps": 109.252,
 "bvps": 529.141,
 "dps": 47.963,
 "fcfps": 139.58,
@@ -112,10 +123,21 @@
 "rev_cagr": -0.0113,
 "bank": false
 },
+"INVP": {
+"fy_end": "2026-03-31",
+"currency": "GBP",
+"eps": 103.933,
+"bvps": 962.939,
+"dps": 53.501,
+"fcfps": -58.907,
+"growth": 0.052,
+"rev_cagr": 0.052,
+"bank": false
+},
 "LGEN": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 9.74,
+"eps": 10.141,
 "bvps": 40.548,
 "dps": 22.148,
 "fcfps": null,
@@ -126,7 +148,7 @@
 "LLOY": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 6.9,
+"eps": 7.141,
 "bvps": 81.124,
 "dps": 3.404,
 "fcfps": null,
@@ -137,7 +159,7 @@
 "LSEG": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 237.0,
+"eps": 245.378,
 "bvps": 3885.781,
 "dps": 141.058,
 "fcfps": 337.125,
@@ -148,7 +170,7 @@
 "MNG": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 12.3,
+"eps": 12.681,
 "bvps": 131.684,
 "dps": 20.24,
 "fcfps": 32.669,
@@ -159,7 +181,7 @@
 "NWG": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 67.4,
+"eps": 68.533,
 "bvps": 532.844,
 "dps": 29.72,
 "fcfps": null,
@@ -170,10 +192,10 @@
 "PSH": {
 "fy_end": "2025-12-31",
 "currency": "USD",
-"eps": 1074.809,
-"bvps": 6513.173,
-"dps": 51.12,
-"fcfps": -12.863,
+"eps": 1101.355,
+"bvps": 6563.274,
+"dps": 51.513,
+"fcfps": -12.962,
 "growth": null,
 "rev_cagr": null,
 "bank": false
@@ -181,7 +203,7 @@
 "PCT": {
 "fy_end": "2026-04-30",
 "currency": "GBP",
-"eps": 330.42,
+"eps": 336.785,
 "bvps": 657.409,
 "dps": 0,
 "fcfps": 57.267,
@@ -192,9 +214,9 @@
 "PRU": {
 "fy_end": "2025-12-31",
 "currency": "USD",
-"eps": 117.176,
-"bvps": 606.589,
-"dps": 17.911,
+"eps": 120.872,
+"bvps": 611.255,
+"dps": 18.049,
 "fcfps": null,
 "growth": null,
 "rev_cagr": null,
@@ -203,7 +225,7 @@
 "SMT": {
 "fy_end": "2026-03-31",
 "currency": "GBP",
-"eps": 275.31,
+"eps": 287.675,
 "bvps": 1282.007,
 "dps": 4.652,
 "fcfps": -6.374,
@@ -214,18 +236,29 @@
 "STAN": {
 "fy_end": "2025-12-31",
 "currency": "USD",
-"eps": 144.733,
-"bvps": 1839.004,
-"dps": 32.416,
+"eps": 156.07,
+"bvps": 1853.15,
+"dps": 32.666,
 "fcfps": null,
 "growth": 0.0835,
 "rev_cagr": 0.0835,
 "bank": true
 },
+"SDLF": {
+"fy_end": "2025-12-31",
+"currency": "GBP",
+"eps": -44.23,
+"bvps": 73.684,
+"dps": 54.714,
+"fcfps": -100.142,
+"growth": null,
+"rev_cagr": null,
+"bank": false
+},
 "STJ": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 98.8,
+"eps": 102.445,
 "bvps": 285.248,
 "dps": 18.575,
 "fcfps": 205.642,
@@ -236,10 +269,10 @@
 "AAF": {
 "fy_end": "2026-03-31",
 "currency": "USD",
-"eps": 14.198,
-"bvps": 65.872,
-"dps": 5.148,
-"fcfps": 48.546,
+"eps": 14.317,
+"bvps": 66.379,
+"dps": 5.187,
+"fcfps": 48.92,
 "growth": 0.0687,
 "rev_cagr": 0.0687,
 "bank": false
@@ -247,7 +280,7 @@
 "BT-A": {
 "fy_end": "2026-03-31",
 "currency": "GBP",
-"eps": 10.8,
+"eps": 10.93,
 "bvps": 127.506,
 "dps": 8.19,
 "fcfps": 18.886,
@@ -258,7 +291,7 @@
 "VOD": {
 "fy_end": "2026-03-31",
 "currency": "EUR",
-"eps": -1.375,
+"eps": -1.433,
 "bvps": 182.761,
 "dps": 3.945,
 "fcfps": 25.169,
@@ -269,10 +302,10 @@
 "AAL": {
 "fy_end": "2025-12-31",
 "currency": "USD",
-"eps": -251.908,
-"bvps": 1280.591,
-"dps": 24.508,
-"fcfps": 151.819,
+"eps": -268.57,
+"bvps": 1290.441,
+"dps": 24.696,
+"fcfps": 152.986,
 "growth": 0.0,
 "rev_cagr": -0.1917,
 "bank": false
@@ -280,10 +313,10 @@
 "ANTO": {
 "fy_end": "2025-12-31",
 "currency": "USD",
-"eps": 102.901,
-"bvps": 802.967,
-"dps": 30.616,
-"fcfps": -47.457,
+"eps": 103.69,
+"bvps": 809.144,
+"dps": 30.852,
+"fcfps": -47.823,
 "growth": 0.1372,
 "rev_cagr": 0.1372,
 "bank": false
@@ -291,7 +324,7 @@
 "CRDA": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 44.4,
+"eps": 44.491,
 "bvps": 1569.455,
 "dps": 111.156,
 "fcfps": 119.552,
@@ -302,10 +335,10 @@
 "EDV": {
 "fy_end": "2025-12-31",
 "currency": "USD",
-"eps": 209.16,
-"bvps": 962.336,
-"dps": 91.388,
-"fcfps": 358.736,
+"eps": 217.031,
+"bvps": 969.739,
+"dps": 92.091,
+"fcfps": 361.495,
 "growth": 0.15,
 "rev_cagr": 0.2696,
 "bank": false
@@ -313,10 +346,10 @@
 "FRES": {
 "fy_end": "2025-12-31",
 "currency": "USD",
-"eps": 143.359,
-"bvps": 479.928,
-"dps": 67.71,
-"fcfps": 195.743,
+"eps": 144.472,
+"bvps": 483.62,
+"dps": 68.231,
+"fcfps": 197.249,
 "growth": 0.15,
 "rev_cagr": 0.233,
 "bank": false
@@ -324,10 +357,10 @@
 "GLEN": {
 "fy_end": "2025-12-31",
 "currency": "USD",
-"eps": 2.29,
-"bvps": 253.43,
-"dps": 7.774,
-"fcfps": -1.891,
+"eps": 2.386,
+"bvps": 255.38,
+"dps": 7.834,
+"fcfps": -1.906,
 "growth": 0.0,
 "rev_cagr": -0.0111,
 "bank": false
@@ -335,10 +368,10 @@
 "RIO": {
 "fy_end": "2025-12-31",
 "currency": "USD",
-"eps": 464.427,
-"bvps": 2922.436,
-"dps": 288.706,
-"fcfps": 211.279,
+"eps": 471.827,
+"bvps": 2944.916,
+"dps": 290.927,
+"fcfps": 212.904,
 "growth": 0.0124,
 "rev_cagr": 0.0124,
 "bank": false
@@ -346,7 +379,7 @@
 "ABF": {
 "fy_end": "2026-08-31",
 "currency": "GBP",
-"eps": 131.9,
+"eps": 133.048,
 "bvps": 1660.521,
 "dps": 63.806,
 "fcfps": 176.968,
@@ -357,7 +390,7 @@
 "BATS": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 349.1,
+"eps": 353.236,
 "bvps": 2205.183,
 "dps": 241.012,
 "fcfps": 259.417,
@@ -368,7 +401,7 @@
 "CCEP": {
 "fy_end": "2025-12-31",
 "currency": "EUR",
-"eps": 355.0,
+"eps": 360.715,
 "bvps": 1455.305,
 "dps": 172.185,
 "fcfps": 372.045,
@@ -379,7 +412,7 @@
 "CCH": {
 "fy_end": "2025-12-31",
 "currency": "EUR",
-"eps": 215.833,
+"eps": 215.584,
 "bvps": 881.366,
 "dps": 85.83,
 "fcfps": 174.435,
@@ -390,10 +423,10 @@
 "DGE": {
 "fy_end": "2026-06-30",
 "currency": "USD",
-"eps": 59.466,
-"bvps": 373.035,
-"dps": 63.345,
-"fcfps": 109.635,
+"eps": 60.063,
+"bvps": 375.904,
+"dps": 63.832,
+"fcfps": 110.479,
 "growth": 0.0,
 "rev_cagr": -0.015,
 "bank": false
@@ -401,7 +434,7 @@
 "IMB": {
 "fy_end": "2025-09-30",
 "currency": "GBP",
-"eps": 249.3,
+"eps": 257.376,
 "bvps": 599.509,
 "dps": 193.622,
 "fcfps": 393.459,
@@ -412,7 +445,7 @@
 "MKS": {
 "fy_end": "2026-03-31",
 "currency": "GBP",
-"eps": 12.3,
+"eps": 12.629,
 "bvps": 148.791,
 "dps": 3.749,
 "fcfps": 26.724,
@@ -423,7 +456,7 @@
 "RKT": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 486.667,
+"eps": 492.963,
 "bvps": 1200.028,
 "dps": 217.356,
 "fcfps": 260.579,
@@ -434,7 +467,7 @@
 "SBRY": {
 "fy_end": "2026-02-28",
 "currency": "GBP",
-"eps": 16.9,
+"eps": 17.642,
 "bvps": 276.071,
 "dps": 25.407,
 "fcfps": 41.433,
@@ -445,7 +478,7 @@
 "TSCO": {
 "fy_end": "2026-02-28",
 "currency": "GBP",
-"eps": 27.1,
+"eps": 28.147,
 "bvps": 180.554,
 "dps": 14.759,
 "fcfps": 35.282,
@@ -456,7 +489,7 @@
 "ULVR": {
 "fy_end": "2025-12-31",
 "currency": "EUR",
-"eps": 360.0,
+"eps": 362.051,
 "bvps": 593.795,
 "dps": 170.262,
 "fcfps": 258.433,
@@ -467,10 +500,10 @@
 "AZN": {
 "fy_end": "2025-12-31",
 "currency": "USD",
-"eps": 499.237,
-"bvps": 2395.624,
-"dps": 244.697,
-"fcfps": 426.779,
+"eps": 507.195,
+"bvps": 2414.051,
+"dps": 246.579,
+"fcfps": 430.062,
 "growth": 0.0982,
 "rev_cagr": 0.0982,
 "bank": false
@@ -478,10 +511,10 @@
 "CTEC": {
 "fy_end": "2025-12-31",
 "currency": "USD",
-"eps": 6.565,
-"bvps": 59.289,
-"dps": 5.468,
-"fcfps": 11.131,
+"eps": 6.888,
+"bvps": 59.745,
+"dps": 5.51,
+"fcfps": 11.217,
 "growth": 0.0558,
 "rev_cagr": 0.0558,
 "bank": false
@@ -489,7 +522,7 @@
 "GSK": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 138.8,
+"eps": 142.453,
 "bvps": 408.144,
 "dps": 63.9,
 "fcfps": 118.528,
@@ -498,9 +531,9 @@
 "bank": false
 },
 "HLN": {
-"fy_end": "2024-12-31",
+"fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 15.7,
+"eps": 18.719,
 "bvps": 184.441,
 "dps": 6.872,
 "fcfps": 24.94,
@@ -511,10 +544,10 @@
 "SN": {
 "fy_end": "2025-12-31",
 "currency": "USD",
-"eps": 54.656,
-"bvps": 475.346,
-"dps": 29.659,
-"fcfps": 76.573,
+"eps": 56.604,
+"bvps": 479.002,
+"dps": 29.887,
+"fcfps": 77.162,
 "growth": 0.0573,
 "rev_cagr": 0.0573,
 "bank": false
@@ -522,7 +555,7 @@
 "AUTO": {
 "fy_end": "2026-03-31",
 "currency": "GBP",
-"eps": 34.07,
+"eps": 35.719,
 "bvps": 49.477,
 "dps": 11.436,
 "fcfps": 35.901,
@@ -533,7 +566,7 @@
 "CCC": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 145.5,
+"eps": 146.453,
 "bvps": 855.561,
 "dps": 71.082,
 "fcfps": 245.453,
@@ -544,7 +577,7 @@
 "REL": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 112.0,
+"eps": 113.52,
 "bvps": 130.067,
 "dps": 64.924,
 "fcfps": 127.044,
@@ -555,7 +588,7 @@
 "SGE": {
 "fy_end": "2025-09-30",
 "currency": "GBP",
-"eps": 37.16,
+"eps": 38.624,
 "bvps": 75.365,
 "dps": 21.667,
 "fcfps": 49.092,
@@ -566,7 +599,7 @@
 "BAB": {
 "fy_end": "2026-03-31",
 "currency": "GBP",
-"eps": 41.3,
+"eps": 42.705,
 "bvps": 124.153,
 "dps": 7.016,
 "fcfps": 48.954,
@@ -577,7 +610,7 @@
 "BA": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 68.0,
+"eps": 70.441,
 "bvps": 402.557,
 "dps": 35.084,
 "fcfps": 79.562,
@@ -588,7 +621,7 @@
 "BBY": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 52.0,
+"eps": 54.01,
 "bvps": 234.727,
 "dps": 13.143,
 "fcfps": 124.654,
@@ -599,7 +632,7 @@
 "BNZL": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 140.9,
+"eps": 143.046,
 "bvps": 868.806,
 "dps": 75.448,
 "fcfps": 262.137,
@@ -610,7 +643,7 @@
 "DCC": {
 "fy_end": "2026-03-31",
 "currency": "GBP",
-"eps": 14.12,
+"eps": 15.637,
 "bvps": 2646.71,
 "dps": 241.871,
 "fcfps": 542.035,
@@ -618,13 +651,24 @@
 "rev_cagr": -0.114,
 "bank": false
 },
+"DPLM": {
+"fy_end": "2025-09-30",
+"currency": "GBP",
+"eps": 137.887,
+"bvps": 738.06,
+"dps": 60.181,
+"fcfps": 188.822,
+"growth": 0.146,
+"rev_cagr": 0.146,
+"bank": false
+},
 "EXPN": {
 "fy_end": "2026-03-31",
 "currency": "USD",
-"eps": 124.733,
-"bvps": 470.802,
-"dps": 50.264,
-"fcfps": 128.462,
+"eps": 128.509,
+"bvps": 474.424,
+"dps": 50.651,
+"fcfps": 129.451,
 "growth": 0.0846,
 "rev_cagr": 0.0846,
 "bank": false
@@ -632,7 +676,7 @@
 "HLMA": {
 "fy_end": "2026-03-31",
 "currency": "GBP",
-"eps": 98.17,
+"eps": 98.576,
 "bvps": 574.034,
 "dps": 23.75,
 "fcfps": 108.452,
@@ -643,7 +687,7 @@
 "IMI": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 123.8,
+"eps": 126.012,
 "bvps": 450.984,
 "dps": 32.774,
 "fcfps": 128.736,
@@ -654,7 +698,7 @@
 "ITRK": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 216.0,
+"eps": 223.784,
 "bvps": 705.49,
 "dps": 164.304,
 "fcfps": 255.381,
@@ -665,7 +709,7 @@
 "MRO": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 29.0,
+"eps": 29.411,
 "bvps": 224.718,
 "dps": 6.518,
 "fcfps": 9.459,
@@ -676,10 +720,10 @@
 "RTO": {
 "fy_end": "2025-12-31",
 "currency": "USD",
-"eps": 14.153,
-"bvps": 166.734,
-"dps": 9.223,
-"fcfps": 21.327,
+"eps": 14.368,
+"bvps": 168.016,
+"dps": 9.293,
+"fcfps": 21.491,
 "growth": 0.15,
 "rev_cagr": 0.154,
 "bank": false
@@ -687,7 +731,7 @@
 "RR": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 69.14,
+"eps": 69.747,
 "bvps": 32.551,
 "dps": 10.568,
 "fcfps": 42.749,
@@ -698,7 +742,7 @@
 "SMIN": {
 "fy_end": "2026-07-31",
 "currency": "GBP",
-"eps": 626.2,
+"eps": 669.355,
 "bvps": 877.297,
 "dps": 50.626,
 "fcfps": 59.121,
@@ -709,7 +753,7 @@
 "SPX": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 221.2,
+"eps": 221.572,
 "bvps": 1657.177,
 "dps": 166.111,
 "fcfps": 309.441,
@@ -720,7 +764,7 @@
 "WEIR": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 95.1,
+"eps": 95.103,
 "bvps": 733.903,
 "dps": 41.446,
 "fcfps": 123.338,
@@ -729,9 +773,9 @@
 "bank": false
 },
 "BTRW": {
-"fy_end": "2025-06-30",
+"fy_end": "2026-06-30",
 "currency": "GBP",
-"eps": 13.3,
+"eps": 17.365,
 "bvps": 555.25,
 "dps": 17.294,
 "fcfps": 30.182,
@@ -742,7 +786,7 @@
 "BRBY": {
 "fy_end": "2026-03-31",
 "currency": "GBP",
-"eps": 5.9,
+"eps": 5.863,
 "bvps": 262.424,
 "dps": 42.434,
 "fcfps": 103.294,
@@ -753,7 +797,7 @@
 "EZJ": {
 "fy_end": "2025-09-30",
 "currency": "GBP",
-"eps": 64.7,
+"eps": 66.208,
 "bvps": 468.814,
 "dps": 0,
 "fcfps": 83.631,
@@ -764,7 +808,7 @@
 "GAW": {
 "fy_end": "2026-05-31",
 "currency": "GBP",
-"eps": 622.5,
+"eps": 623.395,
 "bvps": 1014.682,
 "dps": 484.493,
 "fcfps": 660.617,
@@ -775,7 +819,7 @@
 "HWDN": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 49.0,
+"eps": 49.663,
 "bvps": 220.931,
 "dps": 21.631,
 "fcfps": 61.053,
@@ -786,7 +830,7 @@
 "IAG": {
 "fy_end": "2025-12-31",
 "currency": "EUR",
-"eps": 57.917,
+"eps": 61.007,
 "bvps": 138.517,
 "dps": 8.598,
 "fcfps": 57.429,
@@ -797,7 +841,7 @@
 "JD": {
 "fy_end": "2026-01-31",
 "currency": "GBP",
-"eps": 8.54,
+"eps": 8.859,
 "bvps": 60.756,
 "dps": 1.057,
 "fcfps": 19.426,
@@ -808,7 +852,7 @@
 "KGF": {
 "fy_end": "2026-01-31",
 "currency": "GBP",
-"eps": 13.8,
+"eps": 14.439,
 "bvps": 362.926,
 "dps": 12.848,
 "fcfps": 60.822,
@@ -819,7 +863,7 @@
 "NXT": {
 "fy_end": "2026-01-31",
 "currency": "GBP",
-"eps": 745.4,
+"eps": 759.844,
 "bvps": 1421.768,
 "dps": 245.015,
 "fcfps": 908.563,
@@ -830,7 +874,7 @@
 "PSON": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 50.7,
+"eps": 52.748,
 "bvps": 574.407,
 "dps": 25.193,
 "fcfps": 82.193,
@@ -841,7 +885,7 @@
 "WTB": {
 "fy_end": "2026-02-28",
 "currency": "GBP",
-"eps": 122.4,
+"eps": 127.53,
 "bvps": 1878.742,
 "dps": 101.113,
 "fcfps": 33.305,
@@ -852,7 +896,7 @@
 "WPP": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": -20.0,
+"eps": -19.935,
 "bvps": 235.507,
 "dps": 31.803,
 "fcfps": 49.883,
@@ -863,10 +907,10 @@
 "ITH": {
 "fy_end": "2025-12-31",
 "currency": "USD",
-"eps": -3.893,
-"bvps": 118.939,
-"dps": 23.017,
-"fcfps": 39.819,
+"eps": -3.919,
+"bvps": 119.854,
+"dps": 23.194,
+"fcfps": 40.125,
 "growth": 0.0428,
 "rev_cagr": 0.0428,
 "bank": false
@@ -874,10 +918,10 @@
 "SHEL": {
 "fy_end": "2025-12-31",
 "currency": "USD",
-"eps": 229.008,
-"bvps": 2339.652,
-"dps": 113.661,
-"fcfps": 320.858,
+"eps": 241.143,
+"bvps": 2357.649,
+"dps": 114.535,
+"fcfps": 323.326,
 "growth": 0.0,
 "rev_cagr": -0.1121,
 "bank": false
@@ -885,7 +929,7 @@
 "BLND": {
 "fy_end": "2026-03-31",
 "currency": "GBP",
-"eps": 45.3,
+"eps": 45.405,
 "bvps": 593.262,
 "dps": 22.902,
 "fcfps": 18.502,
@@ -896,7 +940,7 @@
 "LAND": {
 "fy_end": "2026-03-31",
 "currency": "GBP",
-"eps": 45.9,
+"eps": 46.038,
 "bvps": 877.4,
 "dps": 38.924,
 "fcfps": 8.993,
@@ -907,7 +951,7 @@
 "LMP": {
 "fy_end": "2026-03-31",
 "currency": "GBP",
-"eps": 13.0,
+"eps": 12.667,
 "bvps": 201.945,
 "dps": 10.508,
 "fcfps": 14.436,
@@ -918,7 +962,7 @@
 "SGRO": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 40.7,
+"eps": 40.744,
 "bvps": 907.523,
 "dps": 29.948,
 "fcfps": 27.138,
@@ -929,7 +973,7 @@
 "BBOX": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": 14.38,
+"eps": 13.445,
 "bvps": 187.22,
 "dps": 7.394,
 "fcfps": 11.576,
@@ -940,7 +984,7 @@
 "CNA": {
 "fy_end": "2025-12-31",
 "currency": "GBP",
-"eps": -1.5,
+"eps": -1.593,
 "bvps": 68.249,
 "dps": 5.243,
 "fcfps": 3.119,
@@ -951,7 +995,7 @@
 "NG": {
 "fy_end": "2026-03-31",
 "currency": "GBP",
-"eps": 65.2,
+"eps": 65.166,
 "bvps": 790.18,
 "dps": 32.633,
 "fcfps": -55.213,
@@ -962,7 +1006,7 @@
 "SVT": {
 "fy_end": "2026-03-31",
 "currency": "GBP",
-"eps": 123.1,
+"eps": 123.219,
 "bvps": 611.446,
 "dps": 123.219,
 "fcfps": -224.85,
@@ -973,7 +1017,7 @@
 "SSE": {
 "fy_end": "2026-03-31",
 "currency": "GBP",
-"eps": 105.4,
+"eps": 100.217,
 "bvps": 1297.567,
 "dps": 49.839,
 "fcfps": -83.61,
@@ -984,7 +1028,7 @@
 "UU": {
 "fy_end": "2026-03-31",
 "currency": "GBP",
-"eps": 85.8,
+"eps": 86.055,
 "bvps": 328.705,
 "dps": 52.443,
 "fcfps": -22.452,
