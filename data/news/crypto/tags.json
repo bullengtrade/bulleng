@@ -114961,5 +114961,734 @@
 },
 "dac300bacaeb": {
 "relevant": false
+},
+"0c574641b975": {
+"relevant": true,
+"why": "A Bitcoin fund suffered significant losses due to an exchange outage preventing hedging, highlighting operational risks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"6c30123144c6": {
+"relevant": true,
+"why": "South Korean crypto exchanges face operational and ownership regulatory hurdles that require government waivers to resolve.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"9b1a7b1f1f61": {
+"relevant": false
+},
+"339fe34c9d64": {
+"relevant": false
+},
+"ecf367f01b08": {
+"relevant": true,
+"why": "BlackRock noted that Bitcoin failed to act as a safe-haven asset during recent market selloffs, dampening market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"d12d2bdddc07": {
+"relevant": true,
+"why": "Asian institutions are developing infrastructure for non-USD stablecoins, broadening real-world crypto settlement use cases.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"a4a8c3ca5fad": {
+"relevant": true,
+"why": "Widespread participation by CIRG members in Ethereum research demonstrates strong institutional and technical commitment to the network.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"734133a4fbfe": {
+"relevant": true,
+"why": "VanEck's head of digital assets research stated that AI developments do not threaten Bitcoin's underlying network security.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"fe9b747cf0e7": {
+"relevant": true,
+"why": "Arch acquired mortgage platform Horizon to integrate cryptocurrency into home financing, driving real-world asset adoption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "real-world-assets-rwa",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e225050aaa48": {
+"relevant": true,
+"why": "A massive withdrawal of 18,500 ETH from an exchange to a private wallet signals accumulation and reduced sell pressure.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"843a89a364c5": {
+"relevant": true,
+"why": "Binance used the Bitcoin blockchain to serve a court order regarding North Korean hacker funds, highlighting legal enforcement in crypto.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"22403e4066c6": {
+"relevant": false
+},
+"296afe552f33": {
+"relevant": true,
+"why": "Bitcoin Layer 2 networks experienced a $626 million capital outflow, reflecting diminished investor interest and liquidity.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+},
+{
+"code": "layer-2",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"a14073b6cf6e": {
+"relevant": true,
+"why": "Bitcoin lost its $60,000 price support as market sentiment plummeted into extreme fear.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"2cd294dbb320": {
+"relevant": true,
+"why": "Bloomberg ETF analyst James Seyffart argued Bitcoin has not yet proven itself as a reliable store of value.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"ef5f9f4c910a": {
+"relevant": true,
+"why": "Analysis shows Bitcoin's bear market has reached a record duration, though price drawdowns remain milder than prior cycles.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"568f01d0a8f3": {
+"relevant": false
+},
+"785f3dd6c85a": {
+"relevant": true,
+"why": "Bitcoin is struggling to defend the $60,000 level while crypto market sentiment remains in extreme fear.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"f3acf196e34d": {
+"relevant": true,
+"why": "Binance is seeking a stablecoin license in the Philippines to enable crypto remittance services and re-enter the country.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f90e822c7e68": {
+"relevant": true,
+"why": "Netmarble and Kakao Group partnered to integrate stablecoin payments into gaming, boosting adoption for Web3 gaming.",
+"impact": "pos",
+"sectors": [
+{
+"code": "gaming",
+"dir": "pos"
+},
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e2e5ee9d84b9": {
+"relevant": false
+},
+"326d40035961": {
+"relevant": false
+},
+"e40d9330ab38": {
+"relevant": true,
+"why": "Legislators and industry leaders discuss the Clarity Act and future crypto regulation at an upcoming financial summit.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"a7b0741ecec5": {
+"relevant": true,
+"why": "Stacks has launched Bond 4 to expand its Bitcoin staking capacity by 60 percent.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-2",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "STX",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"7cd30accb7e4": {
+"relevant": true,
+"why": "The Ethereum Foundation announced its network architecture is prepared to resist quantum computing and artificial intelligence security threats.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"496c3e01a98d": {
+"relevant": true,
+"why": "Federal Reserve Governor Bowman warned that stablecoin regulatory frameworks might be delayed beyond the legislative deadline.",
+"impact": "neg",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"d9cb9ad0eacf": {
+"relevant": false
+},
+"c60536900cbc": {
+"relevant": true,
+"why": "The Trump family crypto venture suffered a major $650 million decline in valuation.",
+"impact": "neg",
+"sectors": [
+{
+"code": "decentralized-finance-defi",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"7cfcb0bc5432": {
+"relevant": false
+},
+"c0579c8317a1": {
+"relevant": true,
+"why": "A sharp valuation drop resulted in a $650 million loss for the Trump family crypto project.",
+"impact": "neg",
+"sectors": [
+{
+"code": "decentralized-finance-defi",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"c915d0131019": {
+"relevant": true,
+"why": "Coinbase confirmed that recent quantum research developments do not threaten the security of Bitcoin or Ethereum.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"8c9ab65ed3c4": {
+"relevant": false
+},
+"9c38ccee2e84": {
+"relevant": true,
+"why": "VanEck updated its Ethereum ETF pricing methodology by substituting OKX with Bybit in its index calculation.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "OKB",
+"dir": "neg"
+}
+]
+},
+"a9682af15691": {
+"relevant": true,
+"why": "The Federal Reserve is struggling to finalize stablecoin regulations before the GENIUS Act implementation.",
+"impact": "neg",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"927f3d13ecc1": {
+"relevant": true,
+"why": "Bitcoin bounced back to $60,000 despite ongoing ETF outflows and market fear.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"9b8756ad3c3c": {
+"relevant": false
+},
+"07fa4edbe450": {
+"relevant": false
+},
+"d09fe8ece709": {
+"relevant": true,
+"why": "A Bitget Wallet report analyzes Bitcoin's decoupling from US stock markets amidst persistent ETF capital outflows.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"246477e49009": {
+"relevant": true,
+"why": "VanEck adjusted its Bitcoin ETF index platform sources by replacing exchange OKX with Bybit.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "OKB",
+"dir": "neg"
+}
+]
+},
+"91e8a64e6244": {
+"relevant": true,
+"why": "B2C2's COO stated that ETF outflows will not halt institutional adoption, citing increased market hedging and maturity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"f37fe2aecb7a": {
+"relevant": true,
+"why": "A Federal Reserve official warned that stablecoin regulations might miss the planned start date, causing regulatory uncertainty.",
+"impact": "neg",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"fe41d0703052": {
+"relevant": true,
+"why": "The Senate committee approved key SEC nominations, moving leadership changes forward that could impact crypto market regulation.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"294e610a2ee3": {
+"relevant": true,
+"why": "Binance acknowledged delaying the termination of an executive involved in suspicious fund transfers, raising compliance concerns.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BNB",
+"dir": "neg"
+}
+]
+},
+"2cad23b0cf7d": {
+"relevant": true,
+"why": "Major cryptocurrencies Bitcoin, Ethereum, and Solana surged to start December, lifting overall crypto market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "SOL",
+"dir": "pos"
+}
+]
+},
+"8c61d0c0dd22": {
+"relevant": false
+},
+"cd6f12f7b672": {
+"relevant": true,
+"why": "Institutional leveraged funds slashed short positions in Bitcoin and Ether futures, signaling an unwinding of bearish trades.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"a7b1dcab1cd1": {
+"relevant": false
+},
+"d917b812a0de": {
+"relevant": false
+},
+"5d520f846b49": {
+"relevant": true,
+"why": "Japanese loan providers are requiring significantly higher collateral for XRP compared to Bitcoin, indicating higher perceived risk.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "neg"
+},
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"dbc6c1923eff": {
+"relevant": true,
+"why": "Coinbase clarified that recent quantum research from Anthropic poses no immediate threat to Bitcoin and Ethereum security.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"03de1f12a3d5": {
+"relevant": true,
+"why": "Stacks invested in Caddy to improve institutional Bitcoin staking, enhancing cross-chain utility and adoption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-2",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "STX",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"d8e3200feb72": {
+"relevant": false
+},
+"597915acce9c": {
+"relevant": false
+},
+"953416a17dcd": {
+"relevant": true,
+"why": "A Federal Reserve official urged the SEC and CFTC to move forward with clearer regulatory frameworks for cryptoassets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"24d72b29c94e": {
+"relevant": true,
+"why": "BlackRock noted that massive capital flows into artificial intelligence infrastructure are reducing investment in Bitcoin and gold.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"9ea905c45e52": {
+"relevant": true,
+"why": "Institutional investors are calling for clearer crypto regulations to facilitate larger capital allocations into the sector.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"f292df3d35a1": {
+"relevant": true,
+"why": "Long-term Bitcoin investors are holding their positions steadfastly despite a steep price drawdown, showing market confidence.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"4a5efcb696f0": {
+"relevant": true,
+"why": "Two crypto companies saw strong gains following strategic corporate restructurings focused on artificial intelligence technology.",
+"impact": "pos",
+"sectors": [
+{
+"code": "artificial-intelligence",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9c97be79ecd0": {
+"relevant": true,
+"why": "Bitcoin maintained support above $60,000 as broader equity and technology markets gained momentum from AI sector investments.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"262bc26f3a56": {
+"relevant": true,
+"why": "A political figure's stablecoin initiative faces delays in adhering to newly established regulatory compliance requirements.",
+"impact": "neg",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "neg"
+}
+],
+"stocks": []
 }
 }
