@@ -21481,5 +21481,571 @@
 }
 ],
 "stocks": []
+},
+"3da43340c0c1": {
+"relevant": true,
+"v": 2,
+"why": "Restructuring unprofitable routes improves transport efficiency and operational costs for the public transit sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TRP",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"a488218bd9b4": {
+"relevant": true,
+"v": 2,
+"why": "IMF bailout funding boosts foreign reserves, stabilizes the rupee, and supports broader macroeconomic recovery.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8661746789bf": {
+"relevant": true,
+"v": 2,
+"why": "Changes to vehicle import duties and permits directly impact automobile distributors and related financing sectors.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "A&C",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ASHO.N0000",
+"dir": "pos"
+},
+{
+"sym": "UML.N0000",
+"dir": "pos"
+}
+]
+},
+"aed9cdefc543": {
+"relevant": true,
+"v": 2,
+"why": "Partnerships in enterprise cloud infrastructure enhance technological capabilities for the telecom and IT services sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TEL",
+"dir": "pos"
+},
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DIAL.N0000",
+"dir": "pos"
+},
+{
+"sym": "SLTL.N0000",
+"dir": "pos"
+}
+]
+},
+"c3cabaf2c666": {
+"relevant": true,
+"v": 2,
+"why": "High tariffs limiting export potential affect trade balances and the overall economic outlook for listed exporters.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CG",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"88ac07b78e53": {
+"relevant": true,
+"v": 2,
+"why": "IMF loan disbursements and reform mandates provide macroeconomic stability, lowering sovereign risk for investors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"084a7c0b041b": {
+"relevant": true,
+"v": 2,
+"why": "Delays in digital infrastructure goals can hinder the expansion of technology and software services in the economy.",
+"impact": "neg",
+"sectors": [
+{
+"code": "S&S",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "HBS.N0000",
+"dir": "neg"
+}
+]
+},
+"033e77032be2": {
+"relevant": true,
+"v": 2,
+"why": "Demographic shifts toward an aging society have long-term implications for labor markets, healthcare demand, and pension funds.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "HES",
+"dir": "pos"
+},
+{
+"code": "INS",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"63707c7f67d1": {
+"relevant": true,
+"v": 2,
+"why": "Local manufacturing of key pharmaceutical products boosts domestic healthcare supply chains and local manufacturing earnings.",
+"impact": "pos",
+"sectors": [
+{
+"code": "HES",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"afade8a2b7e0": {
+"relevant": true,
+"v": 2,
+"why": "Structural tax hurdles and trade barriers directly impede corporate growth and investor sentiment across CSE sectors.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CG",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"63e646bd2136": {
+"relevant": true,
+"v": 2,
+"why": "Inflation trends driven by supply shocks influence central bank interest rate decisions and corporate input costs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"01dd7f267413": {
+"relevant": true,
+"v": 2,
+"why": "New free trade agreements expand export opportunities and market access for Sri Lankan manufacturing and trade firms.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"87d8797be29b": {
+"relevant": true,
+"v": 2,
+"why": "Continued IMF loan disbursements despite missed targets support foreign reserves and currency stability.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"fad18b0e6462": {
+"relevant": true,
+"v": 2,
+"why": "Exchange rate fluctuations and bond yield stability directly impact financial sector performance and import costs.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d74a2ce705b0": {
+"relevant": true,
+"v": 2,
+"why": "Positive market reactions to IMF disbursements drive up overall CSE share prices and investor confidence.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"a453f7f6a6f1": {
+"relevant": true,
+"v": 2,
+"why": "IMF program reviews and fund disbursements bolster national foreign reserves and strengthen market confidence.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"5ab7db564b62": {
+"relevant": true,
+"v": 2,
+"why": "Securing IMF funding despite minor target misses ensures continuous macroeconomic support and currency stability.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4769d962f0c6": {
+"relevant": true,
+"v": 2,
+"why": "Cross-border acquisitions by a listed conglomerate expand its international footprint and revenue streams.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FBT",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BIL.N0000",
+"dir": "pos"
+},
+{
+"sym": "BRWN.N0000",
+"dir": "pos"
+}
+]
+},
+"f6107aaf1343": {
+"relevant": true,
+"v": 2,
+"why": "Corporate debenture issues provide capital-raising opportunities and alternative fixed-income assets for investors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"5b68bf386fc4": {
+"relevant": false,
+"v": 2
+},
+"e029070d9a59": {
+"relevant": true,
+"v": 2,
+"why": "IMF funding approval improves foreign reserves and supports macroeconomic stability, positively impacting investor confidence.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ad2ac600e7d2": {
+"relevant": true,
+"v": 2,
+"why": "The disbursement of IMF funds strengthens the rupee and improves the country's external liquidity position.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c66e0bd4a307": {
+"relevant": true,
+"v": 2,
+"why": "IMF program funding is critical for debt sustainability and economic recovery, boosting market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"afe7b63dfb7d": {
+"relevant": true,
+"v": 2,
+"why": "Continued watch list status for debt securities indicates ongoing credit risk concerns for the bank.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "SDB.N0000",
+"dir": "neg"
+}
+]
+},
+"a36761649184": {
+"relevant": true,
+"v": 2,
+"why": "The watch list status for debt securities signals potential liquidity or credit issues for the entity.",
+"impact": "neg",
+"sectors": [
+{
+"code": "INS",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"a42671aff554": {
+"relevant": true,
+"v": 2,
+"why": "Currency stability and lower bond yields are key indicators for interest rate trends and market liquidity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"461f1295d56b": {
+"relevant": true,
+"v": 2,
+"why": "Rising inflation negatively impacts consumer purchasing power and increases operational costs for businesses.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FBT",
+"dir": "neg"
+},
+{
+"code": "RET",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"d95f60b0bf53": {
+"relevant": true,
+"v": 2,
+"why": "Low subscription rates at Treasury bill auctions signal market uncertainty and potential pressure on interest rates.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+},
+{
+"code": "DF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"f9c6771deaed": {
+"relevant": true,
+"v": 2,
+"why": "Growth in tourist arrivals directly boosts revenue for the hospitality and travel sectors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"96ab8d7f2cfe": {
+"relevant": false,
+"v": 2
+},
+"727712dd1f61": {
+"relevant": true,
+"v": 2,
+"why": "Market performance and turnover levels provide insight into investor sentiment and liquidity in the CSE.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4e5e24039f83": {
+"relevant": true,
+"v": 2,
+"why": "New industrial policy initiatives could drive long-term growth and investment in the manufacturing and industrial sectors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"dd586dedb2bc": {
+"relevant": true,
+"v": 2,
+"why": "Integrating conservation into infrastructure development impacts project costs and regulatory compliance for construction firms.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AEL.N0000",
+"dir": "pos"
+}
+]
+},
+"51b48f04a14e": {
+"relevant": false,
+"v": 2
+},
+"1cd4e8ce988d": {
+"relevant": true,
+"v": 2,
+"why": "Governance issues and potential reform delays in the mining sector create uncertainty for industrial material suppliers.",
+"impact": "neg",
+"sectors": [
+{
+"code": "MAT",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BOGA.N0000",
+"dir": "neg"
+}
+]
+},
+"8d396388d573": {
+"relevant": true,
+"v": 2,
+"why": "Stock price movements in the financial sector reflect investor confidence and sector-specific performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LOFC.N0000",
+"dir": "pos"
+},
+{
+"sym": "SEMB.N0000",
+"dir": "pos"
+}
+]
+},
+"296522734d73": {
+"relevant": true,
+"v": 2,
+"why": "Strategic tourism roadmaps influence long-term investment and growth prospects for the hospitality industry.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": []
 }
 }

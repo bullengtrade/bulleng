@@ -82846,5 +82846,549 @@
 },
 "27bcdf3d24ec": {
 "relevant": false
+},
+"3473ea897df3": {
+"relevant": true,
+"why": "Walmart appointed a new leader for its Indian e-commerce business, which impacts investor sentiment for the major retailer.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLP",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "WMT",
+"dir": "pos"
+}
+]
+},
+"f1c28d686336": {
+"relevant": false
+},
+"6255ef310f64": {
+"relevant": true,
+"why": "A Wall Street Journal press digest summarizes top market and corporate news affecting U.S. equities.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"7e780e088f5b": {
+"relevant": true,
+"why": "Market performance updates for the S&P 500 directly reflect overall U.S. economic and stock market health.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"2561479c5082": {
+"relevant": true,
+"why": "Commentary on Asian markets reacting to U.S. AI stock performance influences domestic tech sector sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"820cd78aa800": {
+"relevant": false
+},
+"8675e064a9ba": {
+"relevant": true,
+"why": "Rising bond yields and volatility expectations impact broad U.S. market valuations and the S&P 500.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"c37e13b2eb99": {
+"relevant": true,
+"why": "Salesforce's earnings report and Wall Street's reaction directly impact its share price and the technology sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "CRM",
+"dir": "neg"
+}
+]
+},
+"b5500c84e61f": {
+"relevant": true,
+"why": "Rocket's inclusion in the S&P 500 and commentary on the housing market affect market dynamics and investor participation.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"ade56e0cb9ec": {
+"relevant": true,
+"why": "Broad market movements combined with Nvidia's stock drop directly influence U.S. tech and equity valuations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"11ae1d2c3a64": {
+"relevant": false
+},
+"83893b0a9b9b": {
+"relevant": true,
+"why": "U.S. legislative actions regarding Chinese automakers carry significant trade and regulatory implications for the automotive sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"16f571f735bf": {
+"relevant": true,
+"why": "Geopolitical threats involving energy sites in the Middle East can directly move global crude prices and U.S. energy stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d79e8137bf23": {
+"relevant": false
+},
+"92ea2c4e7639": {
+"relevant": false
+},
+"a01e3eb10fba": {
+"relevant": false
+},
+"d8c1e557486b": {
+"relevant": true,
+"why": "Citigroup setting a high S&P 500 target and commenting on semiconductor headwinds directly influences market expectations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"cc52d9f6808e": {
+"relevant": false
+},
+"d55454d3c6c5": {
+"relevant": true,
+"why": "Nvidia CEO comments on chip diversions to China address key regulatory and supply chain concerns for tech stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"43d2f8de4ca2": {
+"relevant": true,
+"why": "Citigroup's bullish long-term forecast for the S&P 500 can influence investor sentiment and equity prices.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"1781f0fe825c": {
+"relevant": true,
+"why": "Consumer spending drives the broader U.S. economy, directly influencing macroeconomic conditions and market sentiment.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"3b2814828229": {
+"relevant": true,
+"why": "Market volatility indicators like the VIX directly reflect investor sentiment and can heavily sway U.S. equity markets.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"61b18a1c120a": {
+"relevant": true,
+"why": "Performance analysis of top large-cap tech stocks impacts broader index movements and investor portfolio strategies.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7e724c526e91": {
+"relevant": true,
+"why": "Stock futures movements tied to Federal Reserve policy and congressional testimony directly impact major U.S. equities.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CRM",
+"dir": "pos"
+}
+]
+},
+"4fcf6bd3f76e": {
+"relevant": false
+},
+"9b63f267f7ac": {
+"relevant": false
+},
+"262b69866ac0": {
+"relevant": true,
+"why": "Changes in immigration policy significantly affect the U.S. labor supply, wage growth, and overall economic performance.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"e2637fda4d37": {
+"relevant": false
+},
+"d2e5baa78060": {
+"relevant": true,
+"why": "Broad US stock market movements driven by major components like Nvidia affect overall investor portfolios.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"7560a0b983a6": {
+"relevant": true,
+"why": "Broader U.S. stock market trends influenced by key technology stocks dictate daily market sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"88c74058ec2e": {
+"relevant": true,
+"why": "Earnings reports and artificial intelligence growth concerns for major software firms directly impact share prices.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "CRM",
+"dir": "neg"
+}
+]
+},
+"cf760aa334e7": {
+"relevant": true,
+"why": "Asian markets reacting to U.S. technology sector trading volatility highlights international market linkages.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"b193b3d3cc64": {
+"relevant": true,
+"why": "Major financial institutions issuing long-term targets for the S&P 500 influence investor sentiment and market expectations.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"31623c8ad0d4": {
+"relevant": false
+},
+"c8fde0ce00f2": {
+"relevant": false
+},
+"ef184a50ab04": {
+"relevant": true,
+"why": "Structural changes to Wall Street trading hours affect market liquidity, operations, and brokerages.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"15a7d914cef1": {
+"relevant": false
+},
+"5c9ec5b2e56b": {
+"relevant": true,
+"why": "Daily performance summaries of Wall Street indices and major technology stocks provide crucial market direction.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"cc29f7117f1b": {
+"relevant": true,
+"why": "Changes in market structure and extended trading hours create commercial winners and losers among financial platforms.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"848ae0702a86": {
+"relevant": true,
+"why": "Market sentiment surrounding a leading semiconductor stock influences broader technology sector performance.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"a0097a78c854": {
+"relevant": false
+},
+"2993c7e1f058": {
+"relevant": true,
+"why": "Jim Cramer's analysis of Berkshire Hathaway's major holdings can influence investor sentiment and share prices for the conglomerate.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BRK-B",
+"dir": "pos"
+}
+]
+},
+"aac50b46e4af": {
+"relevant": true,
+"why": "Analysis of real interest rates and Federal Reserve policy directly impacts overall market valuations and borrowing costs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"d46f2d7ed903": {
+"relevant": true,
+"why": "Market performance summaries for major US indices provide vital benchmark insights that can move equities.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"3b7bb983b9f9": {
+"relevant": false
+},
+"f2cc8a601a76": {
+"relevant": false
+},
+"0870d150e03f": {
+"relevant": true,
+"why": "Salesforce's weak earnings and revenue forecast directly cause a significant drop in its share price.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "CRM",
+"dir": "neg"
+}
+]
+},
+"e05a090b1c9a": {
+"relevant": true,
+"why": "Technical analysis of the S&P 500 and small caps offers market breadth insights that can influence US equity trading.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"9cb8bc37adfa": {
+"relevant": false
+},
+"ed40ae80a6f8": {
+"relevant": true,
+"why": "Wall Street market close updates driven by major technology stocks heavily influence US market sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"fe856c9b8eee": {
+"relevant": true,
+"why": "Legal clarifications concerning Nvidia's sales practices can directly remove regulatory overhang and impact its stock price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"4ebdfe730a2a": {
+"relevant": false
+},
+"35ad70dfda91": {
+"relevant": false
+},
+"bdc20e645326": {
+"relevant": true,
+"why": "Market performance reports highlighting Nvidia's impact on broader US indices directly reflect ongoing stock trends.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"dffa7d70850e": {
+"relevant": true,
+"why": "Macroeconomic discussions regarding the outlook for the US economy can shift broad investor sentiment and market pricing.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"552897a5fd4e": {
+"relevant": false
+},
+"62e4c2e031ab": {
+"relevant": false
+},
+"a3366c21e541": {
+"relevant": true,
+"why": "Currency fluctuations impacting Salesforce's upcoming results can negatively affect its share valuation.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "CRM",
+"dir": "neg"
+}
+]
+},
+"342aee9a7f24": {
+"relevant": true,
+"why": "Retrospective reporting on Nvidia's heavy weighting and performance impact on the S&P 500 affects market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
 }
 }

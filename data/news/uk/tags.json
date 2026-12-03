@@ -64355,5 +64355,675 @@
 "impact": "mixed",
 "sectors": [],
 "stocks": []
+},
+"240c0a6dfaf4": {
+"relevant": false
+},
+"55e2e0bd64f4": {
+"relevant": true,
+"why": "The FTSE 100 hit a record close, driven by mining stocks, directly impacting UK market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d46d60e40dd2": {
+"relevant": true,
+"why": "The FTSE 100 hitting record highs directly impacts UK market sentiment and share valuations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"11a6da64e4fc": {
+"relevant": false
+},
+"c572096e0db9": {
+"relevant": true,
+"why": "An EU food deal and its implications for UK retailer Marks and Spencer directly affect its share price.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MKS",
+"dir": "pos"
+}
+]
+},
+"5234da72a957": {
+"relevant": true,
+"why": "A record FTSE 100 lifting broader sentiment affects UK equities and market trading.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1bf21e8c0d42": {
+"relevant": true,
+"why": "An analysis of Ithaca Energy's dividend yield and EBITDAX directly impacts investor sentiment on the stock.",
+"impact": "pos",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ITH",
+"dir": "pos"
+}
+]
+},
+"0dca0cb891c6": {
+"relevant": true,
+"why": "Airtel Africa's financial arm joining the FTSE 100 affects its market visibility and index-linked fund flows.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TELE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AAF",
+"dir": "pos"
+}
+]
+},
+"c12e8a4f3fc8": {
+"relevant": true,
+"why": "LondonMetric Property's rental growth and dividend sustainability directly concern UK real estate investors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "RE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LMP",
+"dir": "pos"
+}
+]
+},
+"16b99ef45deb": {
+"relevant": true,
+"why": "Movements in the British Pound and UK stock market openings directly impact currency and equity traders.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"478165a920fc": {
+"relevant": true,
+"why": "Market assessment of a defence sector rebound directly impacts BAE Systems' share price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"297bd9611bc3": {
+"relevant": true,
+"why": "An evaluation of Melrose Industries' aerospace performance directly affects its valuation on the UK market.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MRO",
+"dir": "pos"
+}
+]
+},
+"c8b2d9adced3": {
+"relevant": true,
+"why": "The FTSE 100 rising to a one-year high directly impacts UK investor portfolios and market valuations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"3b55fec9d61e": {
+"relevant": true,
+"why": "An explanation of why GSK shares slipped despite solid results directly impacts shareholder sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "HC",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "GSK",
+"dir": "neg"
+}
+]
+},
+"3fb844e53861": {
+"relevant": true,
+"why": "A strategic alliance involving Investec impacts its business outlook and share price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "INVP",
+"dir": "pos"
+}
+]
+},
+"f7d50deab6d7": {
+"relevant": true,
+"why": "A record drop in UK petrol prices directly affects UK consumer inflation metrics and household finances.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ec038026a721": {
+"relevant": true,
+"why": "UK market opening forecasts following record highs directly concern London stock traders.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e9c6f76dcf05": {
+"relevant": true,
+"why": "An analysis of United Utilities as an income stock directly influences utility sector investor decisions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c5eeff5833ee": {
+"relevant": true,
+"why": "An analysis of Severn Trent's inflation-linked growth affects utility sector valuation and income investing.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SVT",
+"dir": "pos"
+}
+]
+},
+"70d441b15528": {
+"relevant": true,
+"why": "An analysis of Games Workshop's dividend payouts directly impacts retail investor sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GAW",
+"dir": "pos"
+}
+]
+},
+"b6d244f0586b": {
+"relevant": true,
+"why": "Commentary on the UK housing market warns of potential downturn risks affecting property valuations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"0353f4edc715": {
+"relevant": true,
+"why": "An analysis of AI integration discusses potential growth drivers for Auto Trader.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AUTO",
+"dir": "pos"
+}
+]
+},
+"bb1f6524e6d1": {
+"relevant": true,
+"why": "A record close for the FTSE 100 indicates strong performance across major UK-listed companies.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b109b097128f": {
+"relevant": true,
+"why": "An evaluation of a share cancellation plan provides insights into capital allocation for Haleon.",
+"impact": "pos",
+"sectors": [
+{
+"code": "HC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HLN",
+"dir": "pos"
+}
+]
+},
+"2e45ddd37d82": {
+"relevant": true,
+"why": "National Grid's guidance upgrade provides key financial updates that can move its share price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NG",
+"dir": "pos"
+}
+]
+},
+"b72408fec8b9": {
+"relevant": true,
+"why": "Market assessment of Informa examines whether it can overcome technology sector sentiment pressures.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "INF",
+"dir": "pos"
+}
+]
+},
+"c1f84ee9a9c6": {
+"relevant": true,
+"why": "Analysis of LSEG data capabilities in partnership with Nvidia highlights potential technological growth.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LSEG",
+"dir": "pos"
+}
+]
+},
+"fd0dce050684": {
+"relevant": false
+},
+"6397d47423b9": {
+"relevant": true,
+"why": "Nationwide changing account terms following a central bank warning impacts the UK banking sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"bb86ef965262": {
+"relevant": true,
+"why": "Market report shows FTSE 100 stocks easing slightly following a record high session.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"83d4f5317179": {
+"relevant": false
+},
+"ae1f20cb41b8": {
+"relevant": true,
+"why": "Broader market commentary covers the FTSE 100 reaching record highs despite global economic headwinds.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"772978b01923": {
+"relevant": true,
+"why": "A record fall in UK petrol prices alleviates consumer inflation pressures across the economy.",
+"impact": "pos",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9da1448f8656": {
+"relevant": false
+},
+"4a7f43310595": {
+"relevant": false
+},
+"ee720dc0ceb5": {
+"relevant": true,
+"why": "Market update notes the FTSE 100 edging lower following previous record closing highs.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"a6e4cf9424e9": {
+"relevant": true,
+"why": "Performance review highlights specific UK equity picks outperforming the wider FTSE 100 index.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"80ac798ad0aa": {
+"relevant": false
+},
+"ef82b1fc0570": {
+"relevant": false
+},
+"5f474b96ca47": {
+"relevant": false
+},
+"f4b562e9ffda": {
+"relevant": false
+},
+"c1cda8d020cd": {
+"relevant": false
+},
+"8e68621f56d2": {
+"relevant": true,
+"why": "London's FTSE 100 index reaching a record high directly impacts UK investor sentiment and market valuations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b19af9231fd6": {
+"relevant": true,
+"why": "Potential delays to the Rosebank oil field decision impact energy sector investments and regulatory environment in the UK.",
+"impact": "neg",
+"sectors": [
+{
+"code": "ENER",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "SHEL",
+"dir": "neg"
+}
+]
+},
+"ad552eb2aecb": {
+"relevant": true,
+"why": "A significant government rail fleet deal directly impacts industrial and transport manufacturing firms in the UK.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0d4ef6032bd7": {
+"relevant": false
+},
+"b7deedd8e6f1": {
+"relevant": false
+},
+"2536df453a51": {
+"relevant": true,
+"why": "Strong performance of the FTSE 100 index directly boosts UK pension funds and retail investments.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"59a33dbd0230": {
+"relevant": true,
+"why": "Projections of a substantial AI economic boost directly relate to the macroeconomic outlook for the UK.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9fc8090540fa": {
+"relevant": true,
+"why": "Broad gains on the FTSE 100 reflect positive market conditions for UK-listed equities.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"eae98cda534c": {
+"relevant": true,
+"why": "Signals of potential Bank of England rate hikes directly impact UK monetary policy and borrowing costs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"fdfc5412fd07": {
+"relevant": false
+},
+"0cc71b12e136": {
+"relevant": false
+},
+"f6b087ebc9b3": {
+"relevant": true,
+"why": "Commodity stocks leading the FTSE 100 higher directly impacts major UK mining and energy shares.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+},
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "RIO",
+"dir": "pos"
+},
+{
+"sym": "GLEN",
+"dir": "pos"
+}
+]
+},
+"229cd0f0c8bb": {
+"relevant": true,
+"why": "Analysis of London's market structure and tech composition affects UK equity market perceptions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"61e6a9bc9e79": {
+"relevant": true,
+"why": "Continued record closes for the FTSE 100 drive positive momentum in UK capital markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"17b6a0acb813": {
+"relevant": true,
+"why": "Capital flight concerns regarding the London Stock Exchange directly impact the UK financial infrastructure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "LSEG",
+"dir": "neg"
+}
+]
+},
+"cd876679f26c": {
+"relevant": true,
+"why": "Strong performance from UK miners and industrial firms like Weir drives the FTSE 100 higher.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+},
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "WEIR",
+"dir": "pos"
+}
+]
+},
+"628c2584f99e": {
+"relevant": true,
+"why": "FTSE 100 rallies as investors rotate funds relative to overseas technology stock movements.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
 }
 }
