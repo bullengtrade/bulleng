@@ -83960,5 +83960,538 @@
 "dir": "neg"
 }
 ]
+},
+"700dd24e24fc": {
+"relevant": true,
+"why": "The decline in Treasury yields is a significant macroeconomic indicator that directly impacts market sentiment and borrowing costs.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"adfd30bdf9ec": {
+"relevant": true,
+"why": "Market-wide movements driven by major technology stocks like Nvidia directly affect broader US equity market performance.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"313789dcaf4f": {
+"relevant": true,
+"why": "Significant capital investment in US-based semiconductor manufacturing has direct implications for the domestic industrial and tech sectors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLI",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d6a9c0bfab75": {
+"relevant": true,
+"why": "New regulatory rules from the CFTC impact financial market structures and the trading of event-based contracts.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ffd211518b14": {
+"relevant": true,
+"why": "Market volatility triggered by concerns over AI sector leaders impacts overall investor sentiment and index performance.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"88a241054201": {
+"relevant": true,
+"why": "Changes to S&P 500 index composition directly influence institutional investment flows and stock valuations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"c56949b0df31": {
+"relevant": true,
+"why": "Market commentary regarding bubble-like conditions in current equity rallies provides context for potential market corrections.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"62c4e9fb5f44": {
+"relevant": false
+},
+"6af531d1897a": {
+"relevant": true,
+"why": "Corporate governance and strategic shifts at major AI firms influence market expectations for the technology sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6f533e27e647": {
+"relevant": true,
+"why": "Leadership uncertainty at a major market-moving company like Nvidia can cause significant stock price volatility.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"18dcf222e73a": {
+"relevant": false
+},
+"19185a05ef23": {
+"relevant": true,
+"why": "Regulatory or filing concerns regarding a major tech stock directly impact its valuation and broader market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"3e2718e48e9a": {
+"relevant": false
+},
+"36b1b0a53f78": {
+"relevant": true,
+"why": "Unexpectedly negative US employment data is a major macroeconomic indicator that influences monetary policy expectations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"61f20b139ff5": {
+"relevant": true,
+"why": "Tracking daily market movers provides essential data for investors monitoring equity performance and volatility.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"f6036298df43": {
+"relevant": true,
+"why": "Contradictory labor market data significantly impacts economic outlooks and Federal Reserve interest rate policy expectations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"452312f2b293": {
+"relevant": false
+},
+"885dc0d403be": {
+"relevant": false
+},
+"477bc4889f9d": {
+"relevant": true,
+"why": "Growth concerns in the AI sector and updates on major software companies directly impact technology stock valuations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "CRM",
+"dir": "neg"
+}
+]
+},
+"48b6400b9f1c": {
+"relevant": true,
+"why": "Changes in retirement investment products and the inclusion of private assets impact capital allocation and financial services.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"091e52ea6063": {
+"relevant": true,
+"why": "Falling bond yields are a significant macroeconomic indicator affecting market valuations and interest rate expectations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"2a687f6e6e0e": {
+"relevant": true,
+"why": "Changes to mortgage pricing models and lender competition directly impact the housing finance sector and related financial institutions.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f05d602182c3": {
+"relevant": true,
+"why": "A government shutdown poses systemic economic risks and specifically threatens the operational revenue of the airline industry.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLI",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "DAL",
+"dir": "neg"
+},
+{
+"sym": "LUV",
+"dir": "neg"
+},
+{
+"sym": "UAL",
+"dir": "neg"
+}
+]
+},
+"3390cc154728": {
+"relevant": true,
+"why": "Nvidia's share price movement is a major driver of broader technology sector performance and market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"079d9e5d9ab3": {
+"relevant": true,
+"why": "U.S. labor market data is a primary indicator for economic health and Federal Reserve policy decisions.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"d1631faeb4bd": {
+"relevant": false
+},
+"700f30802c84": {
+"relevant": true,
+"why": "Significant stock price volatility in a major holding company indicates potential financial distress or credit issues.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"5ab8b3a72f84": {
+"relevant": true,
+"why": "Negative U.S. employment data is a key macroeconomic signal that influences market expectations for growth and interest rates.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"780950cddecf": {
+"relevant": false
+},
+"151b1c954759": {
+"relevant": true,
+"why": "Market sentiment regarding AI and technology stocks is currently a primary driver of broader index performance.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"a3192ecfc0f4": {
+"relevant": false
+},
+"25d8f66fdf2c": {
+"relevant": false
+},
+"afd3d4f5d0a7": {
+"relevant": true,
+"why": "Regulatory scrutiny of government contractors can lead to operational risks and potential financial impacts for the involved companies.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLI",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"f897acce897e": {
+"relevant": true,
+"why": "Federal Reserve interest rate policy is the most critical factor influencing U.S. market valuations and economic conditions.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"81a92fae5ad5": {
+"relevant": false
+},
+"ea2364bc596b": {
+"relevant": false
+},
+"ccfb78763fac": {
+"relevant": false
+},
+"9c4f47018c8f": {
+"relevant": true,
+"why": "Rising yields in the junk bond market signal increased credit risk and potential liquidity issues in the broader economy.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"134ff59e6279": {
+"relevant": false
+},
+"e673c6fdbcb1": {
+"relevant": false
+},
+"5c4b3c7ee9cb": {
+"relevant": true,
+"why": "Market commentary on S&P 500 corrections directly impacts investor sentiment and market volatility.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"8cd476468a83": {
+"relevant": true,
+"why": "Employment data is a critical macroeconomic indicator that influences monetary policy and market expectations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"3937b63543cf": {
+"relevant": true,
+"why": "JPMorgan's market outlook provides institutional analysis that can influence investor behavior and market trends.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "JPM",
+"dir": "pos"
+}
+]
+},
+"994df28a87e7": {
+"relevant": true,
+"why": "Federal Reserve policy updates are primary drivers of interest rate expectations and market performance.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"95a512d514ca": {
+"relevant": true,
+"why": "Federal Reserve policy updates are primary drivers of interest rate expectations and market performance.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"f2a5f43568ce": {
+"relevant": false
+},
+"2bf3d03d2014": {
+"relevant": true,
+"why": "Speculation regarding potential economic policy appointments or shifts can significantly impact market sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"45cf894ad1e2": {
+"relevant": true,
+"why": "Changes in service offerings at major financial firms affect client retention and competitive dynamics in the financial sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "SCHW",
+"dir": "neg"
+}
+]
+},
+"ed4797a0ffdf": {
+"relevant": true,
+"why": "Unexpected negative employment data is a significant macroeconomic signal that can trigger market volatility.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"92e85e1b6c4d": {
+"relevant": false
+},
+"f8bc6602fc3f": {
+"relevant": false
+},
+"bf1c63d04a98": {
+"relevant": true,
+"why": "Conflicting labor market data points regarding job losses and unemployment rates directly impact economic outlooks.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"0be1e987ad0c": {
+"relevant": false
+},
+"48cbf6b5bb7a": {
+"relevant": true,
+"why": "Regulatory or public backlash against a major tech company's AI initiatives can impact its stock valuation.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "GOOGL",
+"dir": "neg"
+}
+]
+},
+"c44a0690d300": {
+"relevant": false
+},
+"60d2301e2ffd": {
+"relevant": true,
+"why": "Historical market performance analysis and outlooks for the upcoming month are relevant to investor strategy.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"f2b714f51342": {
+"relevant": true,
+"why": "Analysis of key profit drivers in the S&P 500 provides insight into market concentration and sector health.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+},
+{
+"sym": "MU",
+"dir": "pos"
+},
+{
+"sym": "AVGO",
+"dir": "pos"
+}
+]
+},
+"0bca5bdec576": {
+"relevant": true,
+"why": "Official reporting on stalled job market growth is a key economic indicator affecting market sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"f2d1568251cd": {
+"relevant": true,
+"why": "Operational changes in major stock exchanges regarding trading hours can impact market liquidity and volatility.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ICE",
+"dir": "pos"
+},
+{
+"sym": "NDAQ",
+"dir": "pos"
+}
+]
+},
+"7c98413a8a1c": {
+"relevant": true,
+"why": "Changes to index composition directly impact institutional buying and stock price performance.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
 }
 }

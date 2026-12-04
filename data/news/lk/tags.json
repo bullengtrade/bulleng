@@ -22394,5 +22394,137 @@
 }
 ],
 "stocks": []
+},
+"075a61b98f36": {
+"relevant": true,
+"v": 2,
+"why": "Daily spot rupee movement and steady bond yields reflect short-term stability in foreign exchange and credit markets.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"ea032a2f92ee": {
+"relevant": true,
+"v": 2,
+"why": "Large-scale rice imports impact domestic agricultural earnings, local supply chains, and food sector profitability.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FBT",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"9a594eadd93f": {
+"relevant": true,
+"v": 2,
+"why": "Market index movement directly impacts broad equities, with heightened trading activity concentrated in diversified financials.",
+"impact": "neg",
+"sectors": [
+{
+"code": "DF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"3d5b97280a53": {
+"relevant": true,
+"v": 2,
+"why": "A long-term target to scale the tourism industry boosts revenue expectations for listed hotel and leisure businesses.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"275171802782": {
+"relevant": true,
+"v": 2,
+"why": "Shortfalls in foreign reserves threaten IMF program compliance, raising macroeconomic stability risks for Sri Lanka.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"705aa045737c": {
+"relevant": true,
+"v": 2,
+"why": "Approval of the debt issue enhances Merchant Bank of Sri Lanka's capital structure and lending capacity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MBSL.N0000",
+"dir": "pos"
+}
+]
+},
+"ab30b7e5f89b": {
+"relevant": false,
+"v": 2
+},
+"8c8eea306dc4": {
+"relevant": true,
+"v": 2,
+"why": "Continued engagement with the IMF supports fiscal stability, structural reforms, and foreign investor confidence in Sri Lanka.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"3df6e9ba6bac": {
+"relevant": true,
+"v": 2,
+"why": "Lankem Developments raising equity capital to acquire Kotagala Plantations impacts corporate structure and share dilution.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FBT",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LDEV.N0000",
+"dir": "pos"
+},
+{
+"sym": "KOTA.N0000",
+"dir": "pos"
+}
+]
+},
+"d8c062dbf7ca": {
+"relevant": true,
+"v": 2,
+"why": "High sovereign borrowing requirements could pressure domestic bond yields, government fiscal balances, and banking liquidity.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+},
+{
+"code": "DF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"68532516c56d": {
+"relevant": true,
+"v": 2,
+"why": "Official commitment to meet IMF reserve targets restores confidence in macroeconomic recovery and foreign exchange stability.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
 }
 }
