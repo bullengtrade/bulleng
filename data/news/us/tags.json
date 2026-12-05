@@ -84975,5 +84975,435 @@
 }
 ],
 "stocks": []
+},
+"6178d7aeeb61": {
+"relevant": true,
+"why": "A delay in filing Nvidia's quarterly report raises investor anxiety, potentially impacting its share price.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"da05ee3bfa4c": {
+"relevant": true,
+"why": "A selloff in AI stocks has dragged down the S&P 500, highlighting market concentration risks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"0dd9dfafac56": {
+"relevant": false
+},
+"0834b2929fa6": {
+"relevant": false
+},
+"6119d81fd0c1": {
+"relevant": true,
+"why": "November job losses signal potential labor market weakening, which directly affects the broader U.S. economy.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"48e5babc904a": {
+"relevant": true,
+"why": "Nvidia drops and Salesforce underwhelms while cybersecurity shares rise, driving divergent moves in the tech sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+},
+{
+"sym": "CRM",
+"dir": "neg"
+}
+]
+},
+"63d8c4d1833b": {
+"relevant": false
+},
+"a06e98059515": {
+"relevant": false
+},
+"e4353be585e9": {
+"relevant": true,
+"why": "Technical resistance failure for the S&P 500 indicates negative momentum across U.S. broad equity markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"271efdcae890": {
+"relevant": false
+},
+"0abb393266df": {
+"relevant": false
+},
+"e7bcc6492ca6": {
+"relevant": false
+},
+"908b2afbfe7f": {
+"relevant": false
+},
+"ac5464f37a14": {
+"relevant": false
+},
+"b6a6c2b06153": {
+"relevant": true,
+"why": "Expectations of a Federal Reserve rate hike can increase borrowing costs and pressure broader financial markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"f0d0b396608f": {
+"relevant": false
+},
+"104e37a54908": {
+"relevant": true,
+"why": "The S&P 500 erasing its early week gains points to downward market momentum in U.S. equities.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"e1943d3259f8": {
+"relevant": true,
+"why": "Legislation expediting energy projects impacts the regulatory environment and costs for the energy sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"743fc6ab00bf": {
+"relevant": true,
+"why": "Nvidia CEO Jensen Huang facing tough questioning creates scrutiny and potential downside risk for the company's stock.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"545e4d650181": {
+"relevant": true,
+"why": "Okta raised its financial outlook driven by revenue expansion and AI adoption, a positive catalyst for its shares.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "OKTA",
+"dir": "pos"
+}
+]
+},
+"5846c5d1b10d": {
+"relevant": true,
+"why": "Reports on the healthcare sector's outperformance relative to the S&P 500, highlighting gains in specific constituent stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLV",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IDXX",
+"dir": "pos"
+},
+{
+"sym": "REGN",
+"dir": "pos"
+}
+]
+},
+"0dfed60ff112": {
+"relevant": true,
+"why": "Federal Reserve interest rate decisions directly drive market interest rates, inflation expectations, and broad asset pricing.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"c7972b6b71ce": {
+"relevant": false
+},
+"e52708496192": {
+"relevant": false
+},
+"be25cafdf280": {
+"relevant": false
+},
+"92e8018e475d": {
+"relevant": false
+},
+"fb3445bc5714": {
+"relevant": true,
+"why": "Covers regulatory and policy impacts on the semiconductor industry and changes to Wall Street trading hours.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"a2e6f8b209ac": {
+"relevant": false
+},
+"5254190e1926": {
+"relevant": false
+},
+"762bbc0a25af": {
+"relevant": false
+},
+"656f51b5d991": {
+"relevant": false
+},
+"b212913b50cc": {
+"relevant": true,
+"why": "Congressional scrutiny of Nvidia's CEO regarding Megaspeed presents potential regulatory and governance risks for the company.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"3d06d9e3fb5e": {
+"relevant": false
+},
+"7bddbc1acf9e": {
+"relevant": false
+},
+"8a71b158bba2": {
+"relevant": true,
+"why": "US non-farm payroll and unemployment data are critical macroeconomic indicators driving market sentiment and monetary policy.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"18d72a90b9cc": {
+"relevant": false
+},
+"ae6f2d836c37": {
+"relevant": false
+},
+"c2522155d73e": {
+"relevant": false
+},
+"2cd5761df017": {
+"relevant": true,
+"why": "Discusses macroeconomic resilience in the US against potential slowdowns in tech sector artificial intelligence capital expenditures.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1f45e84b195b": {
+"relevant": true,
+"why": "Political pressure seeking the removal of Nvidia's CEO poses significant leadership and regulatory risks for the company.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"5ff7aff60ef7": {
+"relevant": false
+},
+"8ef7bacb02d1": {
+"relevant": true,
+"why": "Alexandria Real Estate and Mosaic are being removed from the S&P 500, which typically leads to index fund selling.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLRE",
+"dir": "neg"
+},
+{
+"code": "XLB",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ARE",
+"dir": "neg"
+},
+{
+"sym": "MOS",
+"dir": "neg"
+}
+]
+},
+"051b1a97fd87": {
+"relevant": false
+},
+"6a769b6ffe1a": {
+"relevant": true,
+"why": "Anticipated Federal Reserve interest rate hikes generally pressure broader US equity markets by raising borrowing costs.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"90920e91ec02": {
+"relevant": false
+},
+"4c0acc73672c": {
+"relevant": false
+},
+"dbe2f38dcc7a": {
+"relevant": false
+},
+"bc2d83f6d491": {
+"relevant": true,
+"why": "Technical analysis showing the S&P 500 falling below a key moving average signals market weakness.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"668132871917": {
+"relevant": true,
+"why": "Political and regulatory scrutiny of Nvidia's CEO in Washington creates negative sentiment for the company and AI technology sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"8e0fc644de09": {
+"relevant": true,
+"why": "Investor uncertainty and doubts regarding Bank of America's CEO leadership can negatively pressure its stock price.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BAC",
+"dir": "neg"
+}
+]
+},
+"d36ee8e9f204": {
+"relevant": true,
+"why": "Official US job market data directly impacts economic outlook and Federal Reserve interest rate policy.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"d9f94b053334": {
+"relevant": false
+},
+"be2a71f20ec5": {
+"relevant": false
+},
+"634b99699bb3": {
+"relevant": false
+},
+"acca5076c349": {
+"relevant": true,
+"why": "Nvidia and large AI stocks declining puts downward pressure on major US indices despite broader market breadth.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"f6d24d29332f": {
+"relevant": false
+},
+"9f3cce4bd42c": {
+"relevant": false
+},
+"fcd43af10205": {
+"relevant": true,
+"why": "A 1.49% pullback in the S&P 500 ETF reflects a notable broad market decline.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"7e46f310db65": {
+"relevant": false
+},
+"c14c00f66df0": {
+"relevant": false
 }
 }

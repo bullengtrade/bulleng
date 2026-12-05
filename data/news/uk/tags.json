@@ -66241,5 +66241,173 @@
 "dir": "neg"
 }
 ]
+},
+"395b26cf3c0c": {
+"relevant": false
+},
+"67c59870a5ae": {
+"relevant": false
+},
+"77db440efe3c": {
+"relevant": false
+},
+"17718f98e6a6": {
+"relevant": false
+},
+"0ce0b415395c": {
+"relevant": true,
+"why": "Bank of England comments suggesting interest rates are near a neutral level impact UK monetary policy expectations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"018285df5d9e": {
+"relevant": false
+},
+"bf68c41892c0": {
+"relevant": false
+},
+"cdbfe00843c9": {
+"relevant": false
+},
+"c7ebaf4f28f9": {
+"relevant": false
+},
+"fc2df40fe8dd": {
+"relevant": false
+},
+"4dcbd4e829d4": {
+"relevant": true,
+"why": "FTSE 100 outperformance relative to the S&P 500 reflects broader UK market dynamics.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"2112fd84406c": {
+"relevant": true,
+"why": "An EV price war in Britain could negatively impact domestic auto retail margins and vehicle pricing.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"1483e34fb500": {
+"relevant": false
+},
+"39164621a31d": {
+"relevant": false
+},
+"e1c6ae6d456b": {
+"relevant": true,
+"why": "A significant increase in external liabilities highlights changes in the funding and liquidity profile of UK banks.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"18d156a2c056": {
+"relevant": false
+},
+"c97b180ab45a": {
+"relevant": false
+},
+"f6d24d29332f": {
+"relevant": true,
+"why": "Analysis on factors driving FTSE 100 outperformance impacts sentiment toward the UK equity market.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"deecf133fe7a": {
+"relevant": false
+},
+"accb668a0fa0": {
+"relevant": false
+},
+"11522815741a": {
+"relevant": false
+},
+"cba1805b2a63": {
+"relevant": true,
+"why": "The Bank of England's warning of rising unemployment signals labor market weakness and potential interest rate adjustments.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"2233511ddfc2": {
+"relevant": false
+},
+"5834f11de6de": {
+"relevant": true,
+"why": "London's FTSE blue-chip index reached a major 11,000 milestone despite a global tech and crypto sell-off.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"3a16d05196e4": {
+"relevant": true,
+"why": "The FTSE 100 breaking the historic 11,000 milestone marks significant momentum in UK equities.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"87946f301d65": {
+"relevant": false
+},
+"21984dc2178f": {
+"relevant": true,
+"why": "The FTSE 100 hit a record high past 11,000 driven by strength in defensive stocks.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"05071cee1861": {
+"relevant": true,
+"why": "Surveys showing UK firms expect 3.5% inflation and flat hiring indicate persistent price pressures and a cooling labor market.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"a48891acfa57": {
+"relevant": true,
+"why": "The FTSE 100 reaching the 11,000 level for the first time marks a key record for UK markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"e7d97a0d4fbf": {
+"relevant": true,
+"why": "The FTSE 100 crossed 11,000 driven by demand for defensive shares such as AstraZeneca.",
+"impact": "pos",
+"sectors": [
+{
+"code": "HC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AZN",
+"dir": "pos"
+}
+]
 }
 }
