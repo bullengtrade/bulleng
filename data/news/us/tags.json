@@ -84493,5 +84493,487 @@
 "impact": "pos",
 "sectors": [],
 "stocks": []
+},
+"a7223bf506ea": {
+"relevant": true,
+"why": "Reports on broad US market decline with the S&P 500 down over 1%.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"fb18e3407e41": {
+"relevant": false
+},
+"31071d448e56": {
+"relevant": false
+},
+"d9bbb3498ee2": {
+"relevant": false
+},
+"8a2c4ed06ce6": {
+"relevant": false
+},
+"b9269bf36ed3": {
+"relevant": true,
+"why": "US labor market data shows a loss of 6,000 jobs, influencing economic outlook and interest rates.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"992f8d61e134": {
+"relevant": false
+},
+"f146fb001abd": {
+"relevant": true,
+"why": "Highlights major daily price movements in S&P 500 components including FTNT, AKAM, and ORCL.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "FTNT",
+"dir": "pos"
+},
+{
+"sym": "AKAM",
+"dir": "pos"
+},
+{
+"sym": "ULTA",
+"dir": "pos"
+},
+{
+"sym": "COHR",
+"dir": "neg"
+},
+{
+"sym": "ORCL",
+"dir": "neg"
+}
+]
+},
+"55a55e2774a6": {
+"relevant": true,
+"why": "Steep declines in Nvidia and other AI-related stocks erased weekly gains for U.S. market indexes.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"2c13a1ac89e4": {
+"relevant": false
+},
+"ea14f8137f28": {
+"relevant": true,
+"why": "Urgent warnings regarding encryption threats involve major US tech giants, impacting cybersecurity posture.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"de8042b25f0d": {
+"relevant": true,
+"why": "Wall Street finished lower due to stumbling tech stocks, reflecting broad US market movements.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"079955b0d4dd": {
+"relevant": false
+},
+"2be51bf48fc3": {
+"relevant": false
+},
+"257ac3ef91eb": {
+"relevant": false
+},
+"857cc3a62fab": {
+"relevant": false
+},
+"8a94473e3760": {
+"relevant": true,
+"why": "US Treasury yields extended falls following new economic data, directly influencing borrowing costs.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b8d59eb20077": {
+"relevant": true,
+"why": "Report on US economy shedding 6,000 jobs in November provides critical macroeconomic employment data.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"dcc516f24684": {
+"relevant": true,
+"why": "Nvidia delaying its quarterly report drags down the Nasdaq and S&P 500 at market open.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"dc796d82e9c9": {
+"relevant": true,
+"why": "S&P 500 breaks technical support driven by Nvidia's 10-Q delay and expectations of Fed rate hikes.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"2a1c511d2009": {
+"relevant": false
+},
+"e08d47ab83f3": {
+"relevant": false
+},
+"bc17cd1d9708": {
+"relevant": true,
+"why": "Unexpected job losses in November signal weakening in the US labor market, impacting economic outlook and monetary policy.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"710b66f66ae7": {
+"relevant": true,
+"why": "Scrutiny on Nvidia regarding China increases geopolitical and regulatory risks for the company and US tech sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"1a2911a9a1fb": {
+"relevant": true,
+"why": "A concerning employment report raises doubts about the strength of the US economy, impacting broad market sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"f8b300108300": {
+"relevant": false
+},
+"e20f045d7348": {
+"relevant": true,
+"why": "US job losses in November point to economic softening, potentially influencing Federal Reserve interest rate decisions.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"e59134392010": {
+"relevant": false
+},
+"8917956b7c57": {
+"relevant": false
+},
+"7abd82b79eea": {
+"relevant": true,
+"why": "Changes to the S&P 500 index affect constituent weightings and institutional capital flows across energy and healthcare sectors.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+},
+{
+"code": "XLV",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ce4d005cb6a6": {
+"relevant": true,
+"why": "Continued selling in the tech sector drives declines in the Nasdaq and S&P 500.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"c8230bf67408": {
+"relevant": false
+},
+"80037d9b0517": {
+"relevant": false
+},
+"94e12553ce51": {
+"relevant": true,
+"why": "Slowing job growth without altering the Fed's rate path affects monetary policy expectations and market sentiment.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"d8b0561ac250": {
+"relevant": true,
+"why": "The US economy losing 6,000 jobs against expectations of 90,000 adds signals a significant labor market contraction.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"df5a28d900ad": {
+"relevant": false
+},
+"841d5644ef6a": {
+"relevant": true,
+"why": "November job losses paired with a 4% unemployment rate present mixed signals for the US economy and the Fed.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"58f910e075ec": {
+"relevant": false
+},
+"c11444e6a858": {
+"relevant": false
+},
+"fc85086d39fa": {
+"relevant": true,
+"why": "Weakness in Nvidia pulls down the Nasdaq and S&P 500, negatively affecting major tech stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+},
+{
+"sym": "TSLA",
+"dir": "neg"
+},
+{
+"sym": "IBM",
+"dir": "neg"
+}
+]
+},
+"2ff5483ca7d3": {
+"relevant": true,
+"why": "OpenAI's revenue slowdown negatively impacted the broader AI sector and dragged down the S&P 500.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"af266403dfcc": {
+"relevant": false
+},
+"b7e9e4e61fc6": {
+"relevant": true,
+"why": "Market sentiment shifted positive for equities and gold ahead of the upcoming Federal Reserve policy decision.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"a29767e24527": {
+"relevant": true,
+"why": "Nvidia CEO Jensen Huang's upcoming testimony before a House hearing introduces regulatory uncertainty for the company.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"98909261748d": {
+"relevant": false
+},
+"e4a439dabd34": {
+"relevant": true,
+"why": "Major U.S. stock indices and semiconductor equities fell sharply due to a sell-off in technology stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"093943ff9d27": {
+"relevant": true,
+"why": "Growing skepticism surrounding the artificial intelligence boom weighed heavily on tech stocks and broad market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"0f0feec1e0c8": {
+"relevant": false
+},
+"fbf947141014": {
+"relevant": true,
+"why": "News of congressional hearings involving Nvidia unnerved investors, driving down semiconductor stocks and the broader market.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"0ae37733c178": {
+"relevant": false
+},
+"c6474eb3b2cc": {
+"relevant": true,
+"why": "Concerns over market concentration in tech stocks pressured major indexes following updates regarding OpenAI.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"b76be31ee99a": {
+"relevant": false
+},
+"6d758ba8b007": {
+"relevant": true,
+"why": "OpenAI missing internal targets sparked broader concerns across the technology sector and AI-related stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"e45dae54a716": {
+"relevant": false
+},
+"f9e00c0ca548": {
+"relevant": true,
+"why": "Renewed doubts over AI sector valuations triggered widespread weakness across U.S. equity markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"90949dbe1cf2": {
+"relevant": true,
+"why": "A sharp downturn in artificial intelligence trades caused a steep drop in the Nasdaq and S&P 500.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"bc045223592e": {
+"relevant": false
+},
+"4cf7cdbeef3e": {
+"relevant": false
+},
+"dd879842291b": {
+"relevant": true,
+"why": "Declining crude oil prices amid an oversupply outlook weighed on the energy sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLE",
+"dir": "neg"
+}
+],
+"stocks": []
 }
 }

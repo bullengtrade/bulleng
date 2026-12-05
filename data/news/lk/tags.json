@@ -22526,5 +22526,123 @@
 "impact": "pos",
 "sectors": [],
 "stocks": []
+},
+"18aa4bbc37d4": {
+"relevant": true,
+"v": 2,
+"why": "Targeting substantial digital economy growth supports long-term prospects for the IT and telecommunications sectors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "S&S",
+"dir": "pos"
+},
+{
+"code": "TEL",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"767064a103d5": {
+"relevant": true,
+"v": 2,
+"why": "Partnering with eBay to support SME exports could boost cross-border trade and earnings for local businesses.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"600acb28f13f": {
+"relevant": false,
+"v": 2
+},
+"a41a7b56a00a": {
+"relevant": true,
+"v": 2,
+"why": "ADB funding supports government finances and foreign exchange inflows while enhancing workforce skills.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"1cf7ded1c978": {
+"relevant": true,
+"v": 2,
+"why": "Discrepancies in massive railway infrastructure expenditure plans raise concerns about fiscal transparency and government capital spending.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"d5b13663bde4": {
+"relevant": true,
+"v": 2,
+"why": "Rising inflation concerns from the IMF may pressure monetary policy and interest rates, affecting consumer demand.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+},
+{
+"code": "FSR",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"170a80136808": {
+"relevant": true,
+"v": 2,
+"why": "Approval and disbursement of IMF funds boost external reserves and strengthen macroeconomic stability.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d87c229b8262": {
+"relevant": true,
+"v": 2,
+"why": "IMF concerns over inflation signal potential risks of monetary tightening, impacting market liquidity and borrowing costs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"18484d3507d9": {
+"relevant": true,
+"v": 2,
+"why": "IMF aid clearance bolsters Sri Lanka's foreign exchange reserves and reinforces investor confidence.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"459b2cc95db8": {
+"relevant": true,
+"v": 2,
+"why": "Approval of the IMF tranche strengthens foreign reserves and affirms adherence to economic recovery programs.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c6357b73fa2e": {
+"relevant": false,
+"v": 2
 }
 }

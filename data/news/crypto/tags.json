@@ -117973,5 +117973,956 @@
 "impact": "mixed",
 "sectors": [],
 "stocks": []
+},
+"79e284894ae9": {
+"relevant": true,
+"why": "Bitcoin's price decline toward $50,000 drove down valuations of crypto-exposed investment firms.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"a491f3f2e81e": {
+"relevant": true,
+"why": "Bitcoin experienced a sharp price plunge to $41,666 amid broad market turmoil.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"cd8a9b2c686f": {
+"relevant": true,
+"why": "A massive $9.91 million Bitcoin transaction significantly impacted weekly NFT market trading.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8835395a558f": {
+"relevant": true,
+"why": "Bitcoin fell below $42,000 as massive market liquidations reached $3.93 billion.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"c27f05fa0ff1": {
+"relevant": true,
+"why": "Quantum computing fears triggered $3.6 billion in crypto liquidations, pulling Bitcoin under $45,000.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"381daa32ec4e": {
+"relevant": true,
+"why": "Bitcoin suffered a sudden free fall alongside Elon Musk's public statement on artificial intelligence.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+},
+{
+"code": "artificial-intelligence",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"066e8b3ba4c5": {
+"relevant": true,
+"why": "Trump Media transferred $25 million to meet a margin call on a Bitcoin-collateralized loan.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"a608bbd4f641": {
+"relevant": true,
+"why": "Short-term technical forecasts project a moderately bullish recovery for Bitcoin up to $47,500.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"79c42c57b32f": {
+"relevant": true,
+"why": "Bitcoin breaching estimated loan liquidation levels threatens corporate Bitcoin-backed loans with liquidation.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"c7323286a4a5": {
+"relevant": true,
+"why": "Bitcoin rebounded above $44,000 following a move to multiyear lows on Binance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5810abe1d1d9": {
+"relevant": true,
+"why": "A market-wide sell-off is driving down Bitcoin prices as traders analyze potential market floors.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"234755bcb3b1": {
+"relevant": true,
+"why": "Spot Bitcoin ETFs have completely wiped out their cumulative price gains since their launch.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"e857474e2802": {
+"relevant": false
+},
+"b4a32d262dfa": {
+"relevant": true,
+"why": "The total crypto market lost $257 billion in value as Bitcoin dropped 17%.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"9444590335b8": {
+"relevant": true,
+"why": "Pi Network rose 6% while Bitcoin plummeted to a cycle low near $50,000.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "PI",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"71e46701bd1c": {
+"relevant": true,
+"why": "Encryption vulnerability concerns sparked a market sell-off, pushing Bitcoin down to $50,500.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"4a4b760c1c5f": {
+"relevant": false
+},
+"eba74324a8e3": {
+"relevant": true,
+"why": "Developers announced plans for quantum-safe updates to the Bitcoin protocol to address security concerns.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"e0231aab31e4": {
+"relevant": true,
+"why": "Elon Musk expressed confidence that Bitcoin will recover from its recent market crash.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"98a683344085": {
+"relevant": true,
+"why": "Bitcoin experiences mixed sentiment as ETF outflows contrast with key technical support at $80,000.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"c8a5ea7d7f7f": {
+"relevant": true,
+"why": "Massive liquidations hit the crypto market as Bitcoin crashed down to $42,000.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"b0ff72c5f09a": {
+"relevant": true,
+"why": "A proposal to freeze dormant Bitcoin addresses sparked strong pushback within the cryptocurrency community.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"bc14dd31989d": {
+"relevant": true,
+"why": "Crypto assets lost $200 billion following NSA warning rumors, spreading extreme panic across the market.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"850d8dfb2d1f": {
+"relevant": true,
+"why": "Bitcoin fell below $42,000, representing a sharp 67% decline from its peak.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"8b5acd9635a8": {
+"relevant": true,
+"why": "Bitcoin neared a three-year low as fears intensified over AI breaking encryption security.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"041b574de98f": {
+"relevant": true,
+"why": "Market commentators discuss how advances in artificial intelligence could threaten the core security of cryptocurrencies.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"9fca9f0a42dd": {
+"relevant": false
+},
+"2363a41cc632": {
+"relevant": true,
+"why": "Bitcoin remains suppressed below $44,000 as investors examine the core factors behind the market selloff.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"c76740a0b4bd": {
+"relevant": true,
+"why": "Bitcoin Cash dropped 17% amid a broader cryptocurrency market downturn driven by AI and quantum fears.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BCH",
+"dir": "neg"
+}
+]
+},
+"3961759a99b8": {
+"relevant": true,
+"why": "Bitcoin plummeted under $42,000 as fears grew surrounding AI threats to cryptographic standards.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"4388eec97a46": {
+"relevant": false
+},
+"4131c88841f5": {
+"relevant": true,
+"why": "Bitcoin's drop below $42,000 leaves leveraged positions and crypto-backed loans exposed to liquidations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"62148afbb110": {
+"relevant": true,
+"why": "Adam Back stated Bitcoin's quantum computing countermeasures are under control following the market selloff.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"d813bc39b83c": {
+"relevant": true,
+"why": "Bitcoin crashed below $42,000 due to market anxiety surrounding AI breakthroughs and quantum risks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"83883609c2d3": {
+"relevant": true,
+"why": "Bitcoin plummeted 22% in 12 hours as encryption panic caused widespread selling across crypto markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"0ce8ec46b7be": {
+"relevant": true,
+"why": "Industry-wide margin calls are being triggered as Bitcoin's steep price drop pressures institutional lending positions.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+},
+{
+"code": "decentralized-finance-defi",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"d599f343391d": {
+"relevant": true,
+"why": "A rapid flash crash pulled Bitcoin down toward $42,000 in under an hour.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"2fd34ee8ffb5": {
+"relevant": true,
+"why": "Analysts evaluate potential price movements for top crypto assets following a severe market crash.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "XRP",
+"dir": "pos"
+}
+]
+},
+"0aa7abcc777e": {
+"relevant": true,
+"why": "Bitcoin tumbled to $42,000 as the broader crypto market selloff gathered momentum.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"aa9a6e94c780": {
+"relevant": true,
+"why": "Bitcoin's sharp crash is destabilizing corporate digital treasury strategies and digital credit models.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"757d8f319789": {
+"relevant": true,
+"why": "Bitcoin, Ethereum, and XRP prices fell as concerns over quantum computing threats persisted.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+},
+{
+"sym": "XRP",
+"dir": "neg"
+}
+]
+},
+"f4514e838840": {
+"relevant": true,
+"why": "Bitcoin tumbled below $42,000 due to fears regarding AI-driven encryption risks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"98abf1a2d0b5": {
+"relevant": true,
+"why": "MicroStrategy's massive Bitcoin portfolio dropped $23 billion underwater amid ongoing quantum panic.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"93da130199e6": {
+"relevant": true,
+"why": "Anchorage denied acting as Trump Media's Bitcoin custodian, contradicting regulatory filings.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0aba900f77d5": {
+"relevant": true,
+"why": "Bitcoin plunged below $43,000 as market fears over quantum computing intensified.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"963b1dd098d1": {
+"relevant": true,
+"why": "Trump Media wired $25 million following a margin call on its Bitcoin loan amidst price declines.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"35ca03ea031e": {
+"relevant": true,
+"why": "Trump Media faced a margin call on a $200 million Bitcoin-backed loan as prices dropped.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"56a43c9bafd6": {
+"relevant": true,
+"why": "Bitcoin displays potential for price recovery after dropping to the $47,000 level.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"3cebc365d4a6": {
+"relevant": false
+},
+"34149a625e6c": {
+"relevant": true,
+"why": "Bitcoin, Ethereum, and XRP extended losses amid continued market anxiety over quantum threats.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+},
+{
+"sym": "XRP",
+"dir": "neg"
+}
+]
+},
+"38ad5727f657": {
+"relevant": true,
+"why": "Trump Media transferred $25 million to meet a margin call on a crypto-backed loan.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"902cc000c339": {
+"relevant": true,
+"why": "Bitcoin crashed to $42,000, liquidating leveraged traders seeking to buy the dip.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"a53a11189b4e": {
+"relevant": true,
+"why": "Kraken parent Payward received conditional regulatory approval for a U.S. national trust charter.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"06bba8df91c6": {
+"relevant": true,
+"why": "Payward cleared a key regulatory hurdle toward forming a U.S. crypto trust bank.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"538d46fd8c86": {
+"relevant": true,
+"why": "Analysis examines the factors driving Bitcoin's sustained price decline.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"f7f2d0974b39": {
+"relevant": true,
+"why": "Bitcoin dropped below $46,000, setting a new multi-month low.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"26ae4f3e1842": {
+"relevant": true,
+"why": "Rapid market liquidation wiped out $1 billion in positions as Bitcoin plummeted.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"9aadb6530166": {
+"relevant": true,
+"why": "AI security risks could trigger downturns in crypto asset prices.",
+"impact": "neg",
+"sectors": [
+{
+"code": "artificial-intelligence",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"a1cbbdc40fd5": {
+"relevant": true,
+"why": "Metaplanet may sell Bitcoin holdings to repurchase stock, creating potential downward market pressure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"9be471149568": {
+"relevant": true,
+"why": "Bitcoin has suffered a major 62% decline in value, weakening market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
 }
 }
