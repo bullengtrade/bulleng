@@ -85405,5 +85405,397 @@
 },
 "c14c00f66df0": {
 "relevant": false
+},
+"28e37a98b704": {
+"relevant": true,
+"why": "Unexpected job losses in November signal weakening in the US labor market, impacting economic growth expectations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"d304a79602f3": {
+"relevant": true,
+"why": "Expectations of Federal Reserve interest rate hikes directly influence US borrowing costs and market valuations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"53e3cbd8f793": {
+"relevant": false
+},
+"f4d5aa49a1dc": {
+"relevant": false
+},
+"7c211eff028e": {
+"relevant": false
+},
+"98cd418eea07": {
+"relevant": false
+},
+"3f659e858a03": {
+"relevant": false
+},
+"2a9ceb0dba4a": {
+"relevant": true,
+"why": "Potential F-35 sales to Turkey directly impact major defense contractor Lockheed Martin's order book.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLI",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LMT",
+"dir": "pos"
+}
+]
+},
+"349af9d6595b": {
+"relevant": false
+},
+"cd90cdc0173c": {
+"relevant": false
+},
+"8c3337682330": {
+"relevant": true,
+"why": "Analyst sentiment and price targets directly affect Bank of America's market valuation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BAC",
+"dir": "pos"
+},
+{
+"sym": "MS",
+"dir": "neg"
+}
+]
+},
+"25edd4908958": {
+"relevant": false
+},
+"8a00d76a7ada": {
+"relevant": true,
+"why": "Nvidia expanding national security and export controls compliance reflects ongoing regulatory risks affecting its global business.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"1d76725c660b": {
+"relevant": false
+},
+"136647457176": {
+"relevant": true,
+"why": "Fed hike expectations and futures trading directly influence broader US market sentiment and Nvidia.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"b340f813fa73": {
+"relevant": true,
+"why": "OpenAI revenue miss triggered a broad sell-off across AI-related US technology stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"89020797f783": {
+"relevant": true,
+"why": "Nvidia's 7.5% drop on a delayed filing report drove broader US markets lower.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"e967eabd7f34": {
+"relevant": false
+},
+"9de480118814": {
+"relevant": true,
+"why": "Anticipated Fed interest rate hikes raise capital costs, impacting US equity markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"9c99861acb22": {
+"relevant": true,
+"why": "AI market concerns are dampening risk appetite and putting downward pressure on the S&P 500.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"35e89f0b9e96": {
+"relevant": true,
+"why": "Expectations and analysis surrounding US interest rates and their potential negative impact on markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"eeba8450fe60": {
+"relevant": false
+},
+"784eaabc1512": {
+"relevant": false
+},
+"e2f6fe55efd6": {
+"relevant": true,
+"why": "Reports on broad US stock market index performance following a weekly decline.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"a5010e8f1143": {
+"relevant": true,
+"why": "Potential US Federal Reserve monetary policy headwinds impacting overall stock market returns.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"5a3d27f2ff2d": {
+"relevant": true,
+"why": "Expectations of Federal Reserve rate hikes to combat inflation typically pressure US equity markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"454d8170e4d6": {
+"relevant": true,
+"why": "Extended trading hours for US markets impact liquidity and market infrastructure operations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7e0620a939a9": {
+"relevant": false
+},
+"f17510704b54": {
+"relevant": false
+},
+"5754c66e10ab": {
+"relevant": true,
+"why": "Historical economic analysis suggesting current US market correction might avoid a severe recession.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"1ab7b6d1903e": {
+"relevant": true,
+"why": "Labor shortages impacting the US economy could constrain output and increase wage pressures.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"3cff3d031e33": {
+"relevant": false
+},
+"6ce564ab8bf2": {
+"relevant": true,
+"why": "Historical performance outlook for the broad US stock market following a poor November.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"16da5c0e4bdc": {
+"relevant": false
+},
+"4c645dfaed6e": {
+"relevant": false
+},
+"1c19c3cae408": {
+"relevant": false
+},
+"5c7148d19de1": {
+"relevant": false
+},
+"4383a054e434": {
+"relevant": true,
+"why": "Higher US private-sector hiring indicates resilient economic activity and labor market strength.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"67bf335e8ee6": {
+"relevant": true,
+"why": "Congressional scrutiny of Nvidia poses regulatory and sentiment risks for the stock and tech sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"c9634ed48225": {
+"relevant": false
+},
+"4a3caa139440": {
+"relevant": true,
+"why": "A revelation involving OpenAI created market uncertainty and weighed on tech stock valuations across Wall Street.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"e8e44e737e23": {
+"relevant": false
+},
+"510761409583": {
+"relevant": false
+},
+"d6157eb30eb9": {
+"relevant": false
+},
+"2abe87ac4b39": {
+"relevant": true,
+"why": "The S&P 500 fell due to heavy market concentration in artificial intelligence stocks, raising concerns about broader market vulnerability.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"64d55001e19f": {
+"relevant": false
+},
+"b0be45a690b8": {
+"relevant": false
+},
+"4780b2b3414d": {
+"relevant": false
+},
+"8b998ca07f1d": {
+"relevant": false
+},
+"f9e39a0bebe4": {
+"relevant": false
+},
+"06465fd82e58": {
+"relevant": true,
+"why": "Testimony from Nvidia CEO Jensen Huang offers key operational insights that could impact investor sentiment toward the company and AI sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"1f6bc8b2c391": {
+"relevant": false
+},
+"afac2b08e907": {
+"relevant": false
+},
+"0a4221b7395d": {
+"relevant": true,
+"why": "Bank of America investors questioning CEO Brian Moynihan's future creates leadership uncertainty that could weigh on the company's shares.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BAC",
+"dir": "neg"
+}
+]
+},
+"8378cbce4e9f": {
+"relevant": true,
+"why": "Nvidia delaying its financial results over accounting internal control weaknesses harms investor confidence and risks driving down its stock price.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"6a9fcf182ea2": {
+"relevant": false
 }
 }
