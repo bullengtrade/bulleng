@@ -120663,5 +120663,768 @@
 },
 "322b67483098": {
 "relevant": false
+},
+"534f35dea4e6": {
+"relevant": true,
+"why": "Bitcoin experiences a sharp price recovery following a major market slide.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0a53327fea58": {
+"relevant": false
+},
+"726739412104": {
+"relevant": true,
+"why": "The broader crypto market experiences significant weekly losses despite a Bitcoin rebound.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"c5750a119cef": {
+"relevant": false
+},
+"30b3b9bab495": {
+"relevant": true,
+"why": "The Bitcoin market faces heightened panic and existential threats.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"d68d633bb6c8": {
+"relevant": true,
+"why": "Bitcoin jumps significantly from its lows, facing key resistance levels ahead.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"21c759b2bbec": {
+"relevant": true,
+"why": "Vitalik Buterin warns that Ethereum validator cryptography is no longer secure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"e35038014b92": {
+"relevant": true,
+"why": "Trump Media faces a major margin call following the recent Bitcoin price drop.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"a2a13906a132": {
+"relevant": false
+},
+"2f7bfc929340": {
+"relevant": true,
+"why": "Vitalik Buterin highlights security concerns regarding Ethereum's validator cryptography.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"358213028c12": {
+"relevant": true,
+"why": "Bitcoin Core developers prioritize post-quantum signature proposals to address security threats.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"19e1ae0752b7": {
+"relevant": false
+},
+"bd6a9fa27565": {
+"relevant": true,
+"why": "Prediction markets track Bitcoin price ranges for specific dates.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"2c274d5c4178": {
+"relevant": true,
+"why": "Tether's safety buffer shrinks significantly, raising questions about reserve risks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "USDT",
+"dir": "neg"
+}
+]
+},
+"53fc9cda2fb4": {
+"relevant": true,
+"why": "Bitcoin climbs as political figures call for aggressive interest rate cuts.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"b270a1ced37c": {
+"relevant": true,
+"why": "Michael Saylor comments on Bitcoin and quantum security considerations.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"e97c8ba0307b": {
+"relevant": false
+},
+"8ae74844fffe": {
+"relevant": true,
+"why": "Bitcoin eyes higher price targets following a sharp market recovery.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"9d4a314ce04a": {
+"relevant": true,
+"why": "Industry analysis unpacks emerging AI and quantum threats to cryptographic security.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"a142148b13ff": {
+"relevant": true,
+"why": "Kenya concludes its public consultation on national crypto reporting regulations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"07d919582fc8": {
+"relevant": true,
+"why": "The rising proportion of Bitcoin supply in loss reflects market stress and historic valuation floors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"34f5c54b3889": {
+"relevant": true,
+"why": "Bitcoin rebounds following market fears and supportive commentary from Elon Musk.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"fb73ec9b1f7a": {
+"relevant": true,
+"why": "Discussion surrounding Bitcoin decentralization risks impacts market perception and valuation.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"dc57394001ca": {
+"relevant": true,
+"why": "A quantum-resistant Bitcoin transaction represents a major technical milestone for network security.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"165668e18e0a": {
+"relevant": true,
+"why": "Ethereum Foundation issues security warnings directly affecting privacy tool users on the network.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"78a729d6fbea": {
+"relevant": false
+},
+"c64a197a3970": {
+"relevant": true,
+"why": "Gold price movements are analyzed alongside upcoming macroeconomic crypto catalysts.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"1ab6ebbc97d8": {
+"relevant": true,
+"why": "Traditional exchanges expanding trading hours increases competitive pressure on crypto markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"66e54112268c": {
+"relevant": true,
+"why": "Elon Musk's endorsement of Bitcoin security helps alleviate market concerns regarding encryption threats.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"17cae55da760": {
+"relevant": true,
+"why": "The introduction of Ripple's RLUSD stablecoin raises questions about shifting utility and demand away from XRP.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "neg"
+},
+{
+"sym": "RLUSD",
+"dir": "pos"
+}
+]
+},
+"301edd2ed5ea": {
+"relevant": true,
+"why": "Substantial realized losses by long-term holders indicate significant capitulation in the Bitcoin market.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"f1a4178e2261": {
+"relevant": true,
+"why": "Nexo introduces defensive product features to protect Bitcoin holdings against theoretical quantum threats.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "NEXO",
+"dir": "pos"
+}
+]
+},
+"1266b033d2cc": {
+"relevant": true,
+"why": "Market analysts evaluate planetary cycles to determine potential cyclical bottoms for digital assets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e1418f54d437": {
+"relevant": true,
+"why": "Mining cost metrics versus falling spot prices put severe profit pressure on Bitcoin mining firms.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"7fd841769b09": {
+"relevant": true,
+"why": "Central bank monetary policy expectations and Fed rate hike fears drive Bitcoin prices down.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"9cae85b46f3c": {
+"relevant": true,
+"why": "Upcoming FOMC interest rate decisions heavily influence short-term Bitcoin price volatility and direction.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"1b1986d9f9e4": {
+"relevant": true,
+"why": "Elon Musk's public statement reinforces confidence in Bitcoin's long-term cryptographic integrity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a7ec3d75d377": {
+"relevant": true,
+"why": "Institutional warnings regarding Bitcoin governance stagnation highlight fundamental long-term protocol risks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"067dffaaa210": {
+"relevant": true,
+"why": "Stellar outperforms Bitcoin significantly over a monthly period, drawing interest to alternative layer-1 assets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "XLM",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"1907796ebb30": {
+"relevant": true,
+"why": "Record highs in Bitcoin volatility and sentiment indices indicate extreme fear across derivatives markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"3955ea7648ef": {
+"relevant": true,
+"why": "Prominent author Robert Kiyosaki selling Bitcoin due to AI fears creates negative market sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"07dff4c9d83c": {
+"relevant": true,
+"why": "Substantial realized losses by long-term holders signal capitulation and downward price pressure.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"a63afd1bafb0": {
+"relevant": true,
+"why": "Standard Chartered lowering its Bitcoin price target negatively affects institutional sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"7642e5b067fa": {
+"relevant": true,
+"why": "Bitcoin dropping into the $40k range indicates strong bearish momentum.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"fdbb5da68942": {
+"relevant": true,
+"why": "Massive outflows from Bitcoin ETFs indicate significant institutional capital withdrawal.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"fac0d521edcb": {
+"relevant": true,
+"why": "Fears regarding quantum computing risks dragging down Bitcoin prices negatively impact market outlook.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"3f8af16e5975": {
+"relevant": true,
+"why": "Locking Bitcoin in post-quantum vaults addresses security concerns, offering a technical safeguard.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"48fca008bd24": {
+"relevant": true,
+"why": "Ethereum Foundation warning about cryptography weaknesses highlights broader blockchain security risks.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"28b4ec1e7e6b": {
+"relevant": true,
+"why": "High on-chain losses by long-term holders reflect ongoing distribution and bearish market conditions.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"ce994b12fff4": {
+"relevant": true,
+"why": "Extreme fear levels surpassing the FTX crash indicate potential market bottoming or severe distress.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"7815984fbccc": {
+"relevant": true,
+"why": "Broad analysis questioning whether selling pressure is in control affects general crypto market sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"f599c6481aaf": {
+"relevant": true,
+"why": "Discussion on security risks becoming a concern for crypto markets creates cautious trading behavior.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"033a124c8c16": {
+"relevant": true,
+"why": "New French MiCA liability rules could increase regulatory burdens and compliance costs for crypto platforms.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"0e12fbdec85d": {
+"relevant": true,
+"why": "Bitcoin VIX surging past FTX collapse levels highlights extreme market volatility and fear.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"62a4f49d7dc8": {
+"relevant": true,
+"why": "Successful testing of quantum-safe Bitcoin transactions enhances the network's long-term security outlook.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"09d9c0eb4e1e": {
+"relevant": true,
+"why": "Bitcoin rebounding above $47,000 provides relief to markets after testing lower price levels.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"424559d89be2": {
+"relevant": true,
+"why": "Espresso Systems unveiling a method to protect Bitcoin against quantum threats strengthens network fundamentals.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8ec69f7bc80e": {
+"relevant": true,
+"why": "An a16z-backed project introducing quantum shielding for Bitcoin addresses major technological security fears.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8d5d20973ecd": {
+"relevant": true,
+"why": "Bitcoin plunging to $40,900 sets up crypto-linked stocks for difficult trading conditions.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"b5f93ae491e3": {
+"relevant": true,
+"why": "Reassurances regarding AI encryption threats help stabilize Bitcoin prices after recent downward pressure.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
 }
 }

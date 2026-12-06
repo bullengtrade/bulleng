@@ -85797,5 +85797,554 @@
 },
 "6a9fcf182ea2": {
 "relevant": false
+},
+"ad5702079e9b": {
+"relevant": false
+},
+"bc86a5f306f3": {
+"relevant": false
+},
+"245f029f0fc3": {
+"relevant": true,
+"why": "Technical analysis warning on the S&P 500 and Nasdaq linked to Federal Reserve actions.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"24cd96c5ceb7": {
+"relevant": true,
+"why": "Jensen Huang's congressional testimony regarding Nvidia creates uncertainty for the company's stock.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"e0a624bd9f24": {
+"relevant": true,
+"why": "Ongoing legal investigation regarding Nvidia and its CEO impacts investor sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"25228c935271": {
+"relevant": true,
+"why": "Pfizer has repeatedly lifted guidance, though Wall Street skepticism persists.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLV",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "PFE",
+"dir": "pos"
+}
+]
+},
+"3b75832ec42d": {
+"relevant": false
+},
+"9329bba5bf83": {
+"relevant": false
+},
+"85ac16e8175b": {
+"relevant": false
+},
+"426514fa8bcd": {
+"relevant": false
+},
+"b3d9ca1a9fd1": {
+"relevant": true,
+"why": "Smith & Wesson lifted its sales outlook due to higher orders and an acquisition deal.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLI",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f57d4ec65a20": {
+"relevant": true,
+"why": "US index futures and Nvidia trading are in focus as extended-hours market trading begins.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"f4e52fe75a79": {
+"relevant": true,
+"why": "Strategists discuss the deflation and volatility in the broader AI trade affecting tech stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"99287f56c68c": {
+"relevant": false
+},
+"9694ee0c4f4b": {
+"relevant": false
+},
+"65935a8af0c4": {
+"relevant": true,
+"why": "Wall Street shifts to 23 hours-a-day trading, altering US market structure and operations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"db1d67fde1b5": {
+"relevant": true,
+"why": "Expectations around Federal Reserve interest rate hikes impact broader economic and market outlook.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"91bbb89520f4": {
+"relevant": true,
+"why": "Weakness in technology stocks drags down broader Wall Street performance.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"815ce03c378d": {
+"relevant": true,
+"why": "The VIX volatility index spiking over 35 indicates heightened market risk and fear.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"891466f90fa2": {
+"relevant": false
+},
+"9caf1eb78b73": {
+"relevant": false
+},
+"7584a77d0d96": {
+"relevant": true,
+"why": "Political pressure for significant Federal Reserve interest rate cuts directly impacts U.S. monetary policy and financial markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1a05381b470e": {
+"relevant": false
+},
+"ed4a06d4318f": {
+"relevant": true,
+"why": "The lending trap for apartment investors impacts the U.S. real estate market and financial sector conditions.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLRE",
+"dir": "neg"
+},
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"19ac2603bd67": {
+"relevant": true,
+"why": "A potential U.S. government shutdown carries significant macroeconomic and fiscal implications for the broader economy.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"521767d32432": {
+"relevant": false
+},
+"d477ddd7cddd": {
+"relevant": true,
+"why": "Calls from leadership for giant federal interest rate cuts directly impact macroeconomic monetary policy expectations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"23f26c8f9110": {
+"relevant": true,
+"why": "Broader U.S. stock market outlooks and index news can sway investor sentiment and share prices.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"c7b7c617d366": {
+"relevant": false
+},
+"9e1c4995c615": {
+"relevant": false
+},
+"cf14f29435b0": {
+"relevant": false
+},
+"179fd2db750f": {
+"relevant": false
+},
+"84762804349a": {
+"relevant": false
+},
+"4c6c8a569f2d": {
+"relevant": true,
+"why": "Goldman Sachs projections regarding S&P 500 earnings can directly influence U.S. equity valuations and market direction.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"7296e704166f": {
+"relevant": true,
+"why": "Ongoing political pressure on the Federal Reserve regarding interest rate cuts influences market expectations and monetary policy.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"210f62993fe4": {
+"relevant": false
+},
+"855b3436ce8f": {
+"relevant": false
+},
+"432b8e9baf43": {
+"relevant": true,
+"why": "Changes to the S&P 500 index composition affect index fund rebalancing and share prices for the involved companies.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLRE",
+"dir": "neg"
+},
+{
+"code": "XLB",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ARE",
+"dir": "neg"
+},
+{
+"sym": "MOS",
+"dir": "neg"
+}
+]
+},
+"ddc1fb6b7792": {
+"relevant": false
+},
+"57adbad65b03": {
+"relevant": true,
+"why": "Public demands for a giant interest rate cut target Federal Reserve policy and can cause market volatility.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c1131f1fc3b5": {
+"relevant": true,
+"why": "A cybersecurity stock reporting better-than-expected earnings directly impacts technology sector valuation and market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CRWD",
+"dir": "pos"
+},
+{
+"sym": "PANW",
+"dir": "pos"
+}
+]
+},
+"2207dd3468fa": {
+"relevant": true,
+"why": "Changes in trading hours and market infrastructure for agricultural commodities affect futures markets and trading activity.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CME",
+"dir": "pos"
+}
+]
+},
+"d8071cd0b56d": {
+"relevant": true,
+"why": "A major Wall Street strategist advising investors to buy U.S. stocks can significantly influence broad market sentiment and equity prices.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MS",
+"dir": "pos"
+}
+]
+},
+"f2c01e492488": {
+"relevant": true,
+"why": "Analyst commentary regarding Micron as a divisive stock can directly influence its share price and broader technology sector sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "pos"
+}
+]
+},
+"041882b4180f": {
+"relevant": true,
+"why": "Overall stock fund performance reflects broader U.S. market health and investor returns near year-end.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"76443afd0684": {
+"relevant": false
+},
+"d985bcda14dd": {
+"relevant": true,
+"why": "Wall Street warnings on popular AI stocks can cause downward price pressure on high-flying technology equities.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"bdfb42b704d6": {
+"relevant": true,
+"why": "Federal Reserve rate hike expectations and threats to market rallies directly impact overall U.S. stock market valuations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+},
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"de5d45a16dce": {
+"relevant": false
+},
+"a6aa4e9a09a9": {
+"relevant": true,
+"why": "Performance analysis of a specific consumer discretionary stock relative to the S&P 500 affects investor sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ORLY",
+"dir": "pos"
+}
+]
+},
+"3b52158f82fb": {
+"relevant": false
+},
+"69573343c176": {
+"relevant": true,
+"why": "Evaluating a financial exchange stock's performance against the broader S&P 500 directly impacts its market valuation.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CME",
+"dir": "pos"
+}
+]
+},
+"6e776e9351a2": {
+"relevant": true,
+"why": "The expansion of U.S. stock exchanges to extended trading hours represents a major structural change for equity markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"bb6890efaac7": {
+"relevant": true,
+"why": "Goldman Sachs earnings growth projections for the S&P 500 influence macro market expectations and equity valuations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+},
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "GS",
+"dir": "pos"
+}
+]
+},
+"c8bf78c97805": {
+"relevant": true,
+"why": "Historical outperformance by an enterprise software company relative to the S&P 500 impacts technology stock sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"35e5bd2c3a6c": {
+"relevant": true,
+"why": "Expectations of Federal Reserve rate hikes and cuts directly drive interest rate trajectories and overall U.S. market trends.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c97b19d82f83": {
+"relevant": true,
+"why": "Changes to federal tax rules for Opportunity Zones can influence capital allocation and real estate investment strategies.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLRE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"3a9ca1f14540": {
+"relevant": false
+},
+"790aa159a05c": {
+"relevant": true,
+"why": "Wall Street outlooks for the upcoming year shape institutional investor positioning and broader U.S. stock market direction.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"bd507d7ecb7a": {
+"relevant": false
 }
 }
