@@ -122403,5 +122403,700 @@
 "impact": "pos",
 "sectors": [],
 "stocks": []
+},
+"ff3ab6455d03": {
+"relevant": false
+},
+"9f6020ccde87": {
+"relevant": true,
+"why": "The headline discusses the current state of crypto market recovery and sentiment.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"793395f7993b": {
+"relevant": true,
+"why": "The integration of stablecoin payments for global gaming adoption is a significant development for blockchain utility.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+},
+{
+"code": "gaming",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7aa0adb48d02": {
+"relevant": true,
+"why": "CZ's public investment strategy and stance on leverage provide market signals for Bitcoin.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"ade31320c6e9": {
+"relevant": true,
+"why": "Large movements of Bitcoin by major entities and concerns over quantum security can impact market sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"01f01d28af7c": {
+"relevant": true,
+"why": "Concerns regarding AI-driven threats to Bitcoin security are a major topic affecting market confidence.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"dc54ce63cd14": {
+"relevant": false
+},
+"e23a4f3bf048": {
+"relevant": false
+},
+"7fb8519f813c": {
+"relevant": true,
+"why": "Regulatory coordination on stablecoin security and quantum threats is a key development for the stablecoin sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"041dcc3f58ff": {
+"relevant": true,
+"why": "Significant institutional or corporate Bitcoin purchases during price dips influence market liquidity and sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8bcce0695a20": {
+"relevant": true,
+"why": "Market volatility fears linked to quantum threats are directly impacting Bitcoin's price stability.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"0190452ec4d1": {
+"relevant": true,
+"why": "Clarification on cryptography flaws helps mitigate market panic regarding Bitcoin's security.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"296133f3f111": {
+"relevant": true,
+"why": "Proactive security upgrades for Bitcoin address market concerns regarding cryptography and network safety.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"2b6a5faf901b": {
+"relevant": true,
+"why": "Large outflows from Bitcoin ETFs and significant price drops are critical market indicators.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"241da63f1afc": {
+"relevant": true,
+"why": "Vitalik Buterin's warning on signature security and migration plans directly affects Ethereum's roadmap and security perception.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"1e9cac14d420": {
+"relevant": false
+},
+"ba53fe8eee41": {
+"relevant": true,
+"why": "Security concerns and outflows from major protocols like Tornado Cash impact the broader Ethereum ecosystem.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"5eb0e016590c": {
+"relevant": true,
+"why": "High-profile debates regarding the future of crypto assets and Coinbase impact market sentiment.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"ee4d8ee85e0a": {
+"relevant": true,
+"why": "Bitcoin's price rebound after a significant slide is a key market movement.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"1b9ae37c9d39": {
+"relevant": true,
+"why": "Brian Armstrong's comments on Bitcoin's readiness for quantum and AI threats address long-term security concerns.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0a17107cf169": {
+"relevant": true,
+"why": "The article discusses the impact of quantum computing risks on Bitcoin's security and market stability.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"1b43c7a6f78a": {
+"relevant": true,
+"why": "A CEO warning about Bitcoin's vulnerability to quantum computing poses a significant risk to market sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"c9545c48b8ac": {
+"relevant": true,
+"why": "Standard Chartered's analysis suggests a shift in investor preference from Bitcoin to Ethereum due to quantum security concerns.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"c396ec2ca94d": {
+"relevant": true,
+"why": "The confirmation of new SEC and CFTC commissioners directly impacts the regulatory landscape for cryptoassets.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"a94c343c5de2": {
+"relevant": true,
+"why": "The article discusses Bitcoin's role and risks within a broader economic and investment context.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0c6a52c4f189": {
+"relevant": true,
+"why": "Progress in confirming financial regulators is a key factor in shaping future crypto market oversight.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"68ef8ca21f78": {
+"relevant": true,
+"why": "Institutional support for Bitcoin's quantum upgrade addresses security concerns and may stabilize market sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"4b05a67823f4": {
+"relevant": true,
+"why": "Diverging strategies among major Bitcoin treasury firms highlight uncertainty and shifting sentiment regarding corporate Bitcoin holdings.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"af149eb92ba6": {
+"relevant": true,
+"why": "A large-scale sale of Bitcoin by a treasury firm increases sell-side pressure on the market.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"4e0f275ed939": {
+"relevant": true,
+"why": "Market reactions from prominent figures during a significant price crash influence investor behavior and sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"50795c6a6772": {
+"relevant": true,
+"why": "The headline mentions crypto concerns in the context of broader financial market trading developments.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"dccc77575af9": {
+"relevant": true,
+"why": "Expert analysis on the causes of a Bitcoin price plunge is directly relevant to market participants.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"8de13a7a95ae": {
+"relevant": true,
+"why": "Security warnings regarding encryption from government agencies like the NSA can negatively impact Bitcoin's perceived value.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"9f8a6df8d0cf": {
+"relevant": true,
+"why": "Large movements of dormant Bitcoin often signal potential market volatility or selling pressure.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"c55452ea2f66": {
+"relevant": true,
+"why": "Concerns raised by Vitalik Buterin regarding Ethereum's cryptography directly impact investor confidence in the network.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"e464bdc9a52d": {
+"relevant": true,
+"why": "Analysis of price trends and risks for major assets like Bitcoin, Ethereum, and XRP is highly relevant to traders.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+},
+{
+"sym": "XRP",
+"dir": "neg"
+}
+]
+},
+"0a4d0045ad7a": {
+"relevant": true,
+"why": "Technical analysis from a major exchange regarding potential price floors is a key market indicator.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"a1275f61da86": {
+"relevant": true,
+"why": "The split in treasury strategies reflects market uncertainty and potential volatility for Bitcoin.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"69cd6af52a94": {
+"relevant": true,
+"why": "The debate over blockchain infrastructure saturation is fundamental to the long-term adoption and value of crypto projects.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"7c8a707d215b": {
+"relevant": true,
+"why": "Industry-wide efforts to implement post-quantum upgrades are critical for the long-term security and viability of Bitcoin.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"56ee6c8189c0": {
+"relevant": false
+},
+"985107a8d10f": {
+"relevant": true,
+"why": "Concerns over AI-driven encryption vulnerabilities are raising security fears around Bitcoin.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"289d077e5c07": {
+"relevant": true,
+"why": "Bitcoin's price is rising despite ongoing market concerns about the broader cryptocurrency outlook.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"52176670da2c": {
+"relevant": true,
+"why": "Empery Digital liquidated all of its Bitcoin holdings to fund its AI data center expansion.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"1554698da813": {
+"relevant": true,
+"why": "Plans for a quantum-resistant Bitcoin mainnet upgrade aim to bolster network security.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"005e4d46011e": {
+"relevant": true,
+"why": "Coinbase and BlackRock are supporting efforts to strengthen Bitcoin's technical defenses against potential security threats.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8ba3c12399eb": {
+"relevant": true,
+"why": "Bitcoin recovered ground as investors evaluated quantum security risks alongside upcoming Federal Reserve policy decisions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"de61ddaa0fd8": {
+"relevant": true,
+"why": "OpenZeppelin and Bitmine launched an open-source tokenization stack to facilitate institutional Ethereum deposits.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+},
+{
+"code": "real-world-assets-rwa",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"e08a7b9c6584": {
+"relevant": false
+},
+"4e815c95827e": {
+"relevant": true,
+"why": "Michael Saylor faces backlash over MicroStrategy's massive Bitcoin accumulation strategy amid crypto market pressures.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"fdceb7cee19b": {
+"relevant": true,
+"why": "BTQ Technologies passed a security audit for its planned quantum-resistant Bitcoin mainnet launch in 2027.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"7b88adc0161a": {
+"relevant": false
+},
+"c894869bf0f8": {
+"relevant": false
+},
+"c0622d0a7f8e": {
+"relevant": true,
+"why": "Binance transferred $15 billion in Bitcoin to new internal wallets amid growing quantum and AI security fears.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"370c1df8f499": {
+"relevant": true,
+"why": "A cyber shockwave triggered a sharp price slump in Bitcoin alongside traditional assets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"e02eb257a3b7": {
+"relevant": false
+},
+"04e09b90daa1": {
+"relevant": false
+},
+"90e76ccf1596": {
+"relevant": true,
+"why": "BlackRock and Fidelity are backing initiatives to protect Bitcoin from potential quantum computing threats.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"2e9034459118": {
+"relevant": true,
+"why": "Corporate treasury accumulation led by key business strategies drove significant overall gains for Bitcoin.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"9288031f576b": {
+"relevant": true,
+"why": "Bitcoin price volatility has surged beyond levels seen during the FTX collapse, signaling severe market turbulence.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
 }
 }

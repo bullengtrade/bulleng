@@ -23353,5 +23353,172 @@
 "dir": "pos"
 }
 ]
+},
+"f93774d8f4f2": {
+"relevant": true,
+"v": 2,
+"why": "Government plans for an economic census and challenges in mineral policy implementation affect economic data tracking and the mining sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "MAT",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"96d98d5da9e7": {
+"relevant": false,
+"v": 2
+},
+"78f5dc0d6ca9": {
+"relevant": false,
+"v": 2
+},
+"0ded1aafda6e": {
+"relevant": false,
+"v": 2
+},
+"54303dff4711": {
+"relevant": false,
+"v": 2
+},
+"cec56aa4049d": {
+"relevant": false,
+"v": 2
+},
+"7a51cbbe2fa9": {
+"relevant": true,
+"v": 2,
+"why": "Strong customs revenue collection boosts government revenue and helps lower fiscal deficit risks.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"8e841ccde0aa": {
+"relevant": false,
+"v": 2
+},
+"874639dde71a": {
+"relevant": true,
+"v": 2,
+"why": "Rising official foreign reserve assets enhance external sector stability and strengthen investor confidence in Sri Lanka's economy.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f69f9b181800": {
+"relevant": true,
+"v": 2,
+"why": "Stability in the rupee exchange rate and steady bond yields provide clarity for foreign exchange and debt markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"15c80a70cc05": {
+"relevant": true,
+"v": 2,
+"why": "Expansion in foreign currency reserves improves balance of payments stability and reduces sovereign debt default risks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7a1dff669848": {
+"relevant": false,
+"v": 2
+},
+"0d9bdd9ca3ae": {
+"relevant": true,
+"v": 2,
+"why": "Substantial dollar purchases by the central bank bolster foreign reserves and enhance foreign exchange market stability.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"178c7959e6f0": {
+"relevant": true,
+"v": 2,
+"why": "Policy uncertainty and high costs in the graphite sector could negatively affect investment and revenue for domestic graphite producers.",
+"impact": "neg",
+"sectors": [
+{
+"code": "MAT",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BOGA.N0000",
+"dir": "neg"
+}
+]
+},
+"1752082434bb": {
+"relevant": true,
+"v": 2,
+"why": "Price drops in major listed firms Dialog Axiata and Distilleries dragged down overall CSE stock indices.",
+"impact": "neg",
+"sectors": [
+{
+"code": "TEL",
+"dir": "neg"
+},
+{
+"code": "FBT",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "DIAL.N0000",
+"dir": "neg"
+},
+{
+"sym": "DIST.N0000",
+"dir": "neg"
+}
+]
+},
+"29103839d87c": {
+"relevant": true,
+"v": 2,
+"why": "C W Mackie's acquisition expands its operational footprint and logistics capability, potentially driving future corporate earnings growth.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FBT",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CWM.N0000",
+"dir": "pos"
+}
+]
+},
+"7860df950f6d": {
+"relevant": false,
+"v": 2
 }
 }

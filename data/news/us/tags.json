@@ -86907,5 +86907,490 @@
 "impact": "neg",
 "sectors": [],
 "stocks": []
+},
+"cbecdc240f65": {
+"relevant": false
+},
+"8c3dc68482e1": {
+"relevant": false
+},
+"6779223c6857": {
+"relevant": false
+},
+"fbe76f0fe6d1": {
+"relevant": true,
+"why": "Concerns over chip diversion to China involving Supermicro present potential regulatory and compliance risks for Nvidia.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+},
+{
+"sym": "SMCI",
+"dir": "neg"
+}
+]
+},
+"ade31320c6e9": {
+"relevant": false
+},
+"18fd2e7c2879": {
+"relevant": false
+},
+"e832a8eb417c": {
+"relevant": false
+},
+"1e8c24d045e8": {
+"relevant": true,
+"why": "Discussions surrounding leadership and monetary policy vision at the Federal Reserve impact broad economic expectations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"26015a586c10": {
+"relevant": true,
+"why": "US index futures stabilized after consecutive losses weighed down by falling Nvidia stock.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"20cf5f0efb65": {
+"relevant": true,
+"why": "Wall Street drops as worries over AI growth increase and Tesla stock plunges.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "TSLA",
+"dir": "neg"
+}
+]
+},
+"349283020d34": {
+"relevant": false
+},
+"32c59ba31337": {
+"relevant": true,
+"why": "Wall Street analysts retain high price targets for Micron Technology despite a recent downgrade by Bernstein.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "pos"
+}
+]
+},
+"758fa83632ea": {
+"relevant": false
+},
+"c56d069d7daf": {
+"relevant": false
+},
+"be536906c92b": {
+"relevant": true,
+"why": "Reports of China accessing restricted Nvidia hardware highlight export control loopholes and potential regulatory scrutiny.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"64a7477c388b": {
+"relevant": true,
+"why": "Major exchanges expanding overnight trading reflects growing investor demand and structural changes in US financial markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"29ff8d2a8ff8": {
+"relevant": true,
+"why": "Financial restructuring and executive leadership helped AT&T restore credibility with Wall Street investors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "T",
+"dir": "pos"
+}
+]
+},
+"9ef7e5beb49a": {
+"relevant": false
+},
+"17875a6ec335": {
+"relevant": false
+},
+"86a788284892": {
+"relevant": false
+},
+"6701af89e286": {
+"relevant": true,
+"why": "Nvidia's legal chief reportedly contradicted CEO Jensen Huang regarding a sales block on Megaspeed technology.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"d085c27c7fb2": {
+"relevant": true,
+"why": "Expectations for an upcoming Federal Reserve interest rate decision focus on elevated borrowing costs.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"b55750c86512": {
+"relevant": true,
+"why": "Weakness in Nvidia, Tesla, and artificial intelligence stocks dragged major Wall Street indexes lower.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+},
+{
+"sym": "TSLA",
+"dir": "neg"
+}
+]
+},
+"a10b0ac16d7e": {
+"relevant": false
+},
+"2ded66a67f60": {
+"relevant": false
+},
+"453f0c7a9228": {
+"relevant": false
+},
+"433309e40d56": {
+"relevant": false
+},
+"5f725a102125": {
+"relevant": true,
+"why": "Congressional testimony from Nvidia's chief legal officer regarding CEO Jensen Huang brings regulatory and corporate governance scrutiny.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"83c097f3e854": {
+"relevant": true,
+"why": "Financial markets and gold prices are stabilizing as investors assess the Federal Reserve's interest rate trajectory.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"4b97e9751e24": {
+"relevant": false
+},
+"cab8edffd063": {
+"relevant": true,
+"why": "Wall Street analysts debate Tesla's valuation after Baird downgraded the stock despite higher price target consensus.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "TSLA",
+"dir": "pos"
+}
+]
+},
+"b662306c835b": {
+"relevant": false
+},
+"3131fbf9a37e": {
+"relevant": false
+},
+"4c908dbdc4f5": {
+"relevant": true,
+"why": "US equity markets fell as the S&P 500 hit a two-week low alongside a breakdown in small-cap stocks.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"47db46407470": {
+"relevant": false
+},
+"fdef02245507": {
+"relevant": true,
+"why": "United States stock indexes declined as investors continued to sell off technology shares.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"d7ea5485d0ad": {
+"relevant": false
+},
+"ee6058d8e057": {
+"relevant": true,
+"why": "Tesla and SpaceX cancelled discussions regarding a potential mega-merger between the two companies.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "TSLA",
+"dir": "neg"
+}
+]
+},
+"c72162640bb9": {
+"relevant": true,
+"why": "Declines in Tesla and major artificial intelligence stocks pushed the S&P 500 to a multi-week low.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "TSLA",
+"dir": "neg"
+}
+]
+},
+"8de13a7a95ae": {
+"relevant": false
+},
+"7742b94506e2": {
+"relevant": true,
+"why": "Nasdaq tumbles as Nvidia CEO controversy and AI slowdown warnings rattle Wall Street.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"889fbc65d822": {
+"relevant": false
+},
+"d18aa578f68a": {
+"relevant": false
+},
+"ac4197fa8865": {
+"relevant": false
+},
+"45e0aaab457a": {
+"relevant": false
+},
+"c9334e906e18": {
+"relevant": false
+},
+"5e5e54048f44": {
+"relevant": true,
+"why": "Nvidia and AI stocks pull US markets lower while Tesla drops ten percent.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+},
+{
+"sym": "TSLA",
+"dir": "neg"
+}
+]
+},
+"a921caea7634": {
+"relevant": false
+},
+"c77bc6df7586": {
+"relevant": false
+},
+"5c8bfa0fbf8c": {
+"relevant": false
+},
+"9c2053c64401": {
+"relevant": true,
+"why": "Tesla and SpaceX end merger discussions following a disagreement over valuation.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "TSLA",
+"dir": "neg"
+}
+]
+},
+"4c915deebf14": {
+"relevant": false
+},
+"5e84f12e5c56": {
+"relevant": false
+},
+"b39569f5b65e": {
+"relevant": true,
+"why": "Eli Lilly CEO outlines growth strategy focusing on new drug indications and reduced dosing frequency.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLV",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LLY",
+"dir": "pos"
+}
+]
+},
+"58feb793c18c": {
+"relevant": false
+},
+"ff78c482357b": {
+"relevant": false
+},
+"6a2c5da7a7c8": {
+"relevant": true,
+"why": "Nvidia and broader technology stocks drag markets down alongside a ten percent fall in Tesla.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+},
+{
+"sym": "TSLA",
+"dir": "neg"
+}
+]
+},
+"50bbb2828f7a": {
+"relevant": false
+},
+"2b640045a563": {
+"relevant": false
 }
 }
