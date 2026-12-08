@@ -87392,5 +87392,511 @@
 },
 "2b640045a563": {
 "relevant": false
+},
+"4331ec249266": {
+"relevant": false
+},
+"66324c0ffebd": {
+"relevant": false
+},
+"dedb054f8833": {
+"relevant": false
+},
+"3b2f769d756e": {
+"relevant": true,
+"why": "Allegations of illicitly diverting Nvidia tech highlight regulatory and export control risks facing the semiconductor company.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"74b0f38a2e1c": {
+"relevant": false
+},
+"c1a460f0d72f": {
+"relevant": true,
+"why": "Discusses broader market performance trends across the S&P 500 and struggles in the technology sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"2423c8a5e539": {
+"relevant": false
+},
+"aa23a71d5699": {
+"relevant": false
+},
+"715a048efcb9": {
+"relevant": false
+},
+"bb2387721d75": {
+"relevant": true,
+"why": "Expectations of Federal Reserve interest rate hikes to fight inflation directly impact U.S. borrowing costs and broader equity valuations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"1324d89df142": {
+"relevant": true,
+"why": "U.S. benchmark indexes are stalling amid tech sector weakness ahead of an upcoming Federal Reserve policy decision.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"a3e63cd959d8": {
+"relevant": true,
+"why": "Reports on Twilio's stock gains and addition to the S&P 500 index.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "TWLO",
+"dir": "pos"
+}
+]
+},
+"dadcc0cb761c": {
+"relevant": false
+},
+"1b858233ca66": {
+"relevant": true,
+"why": "Selling pressure in AI stocks limits market rebounds ahead of key interest rate decisions by the Federal Reserve.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"3c014052c486": {
+"relevant": true,
+"why": "U.S. stock markets advance despite high expectations for a quarter-point Federal Reserve interest rate increase.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"68c90f689625": {
+"relevant": true,
+"why": "A Wall Street analyst downgrade or cautious rating poses downside pressure on Uber shares.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLI",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "UBER",
+"dir": "neg"
+}
+]
+},
+"d9fc0f71473a": {
+"relevant": false
+},
+"6aa8d0757c60": {
+"relevant": true,
+"why": "Proposed Federal Reserve capital requirements could impose regulatory burdens impacting financial institutions and economic growth.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"4ec7a7eb4aa5": {
+"relevant": true,
+"why": "A proposed major tax increase targeting Wall Street financial firms could negatively impact the sector's profitability.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ed3a85ca559b": {
+"relevant": true,
+"why": "Anticipation of an interest rate hike by the Fed due to persistent inflation weighs on the U.S. economy and stock market.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"e89436c78773": {
+"relevant": false
+},
+"a1d112f7282b": {
+"relevant": true,
+"why": "US stocks wobbled as a sell-off in big technology companies weighed on major indexes.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"6d66222cde86": {
+"relevant": true,
+"why": "Major US stock indexes struggled as large-cap technology shares faced ongoing selling pressure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ac0300315e70": {
+"relevant": true,
+"why": "Shares of Charter Communications and Comcast surged to lead gainers in the S&P 500 index.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CHTR",
+"dir": "pos"
+},
+{
+"sym": "CMCSA",
+"dir": "pos"
+}
+]
+},
+"c48a3cc68598": {
+"relevant": true,
+"why": "US stock benchmarks stalled as a technology rebound faded ahead of the Federal Reserve policy decision.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"a33ccc77ae94": {
+"relevant": true,
+"why": "Microsoft's president warned artificial intelligence is slipping beyond control, calling for government safety regulation.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "MSFT",
+"dir": "neg"
+}
+]
+},
+"ec4a7699d7b3": {
+"relevant": true,
+"why": "Investors are closely watching the upcoming Federal Reserve meeting for decisions on interest rates and monetary policy.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"1b891bbaab20": {
+"relevant": true,
+"why": "US market indexes moved higher as Wall Street anticipated the Federal Reserve's monetary policy decision.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"03256d01cd76": {
+"relevant": false
+},
+"902263a27039": {
+"relevant": true,
+"why": "Amazon is testing four-legged delivery robots to expand its automated logistics operations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AMZN",
+"dir": "pos"
+}
+]
+},
+"c947e8b52dbc": {
+"relevant": true,
+"why": "The Labor Department issued a rule regarding alternative assets in 401(k) plans to limit litigation risk for corporate employers.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4ca76c778425": {
+"relevant": true,
+"why": "Johnson & Johnson presented positive financial targets at its investor day alongside stock recommendations for AMD.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLV",
+"dir": "pos"
+},
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "JNJ",
+"dir": "pos"
+},
+{
+"sym": "AMD",
+"dir": "pos"
+}
+]
+},
+"20a1dd5aa532": {
+"relevant": true,
+"why": "The S&P 500 rose ahead of the Fed meeting as tech hyperscalers rallied despite volatility in Nvidia stock.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"3e2702b91cd5": {
+"relevant": true,
+"why": "Expectations of Federal Reserve interest rate hikes weigh on economic growth and borrowing costs.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"95eeb4702e76": {
+"relevant": true,
+"why": "Nvidia considers delaying its quarterly financial filing while broader stock market sentiment remains mostly bullish.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"630eeed811ad": {
+"relevant": false
+},
+"8fd5aa48d284": {
+"relevant": true,
+"why": "Investors are moving funds into bond markets to capture yield ahead of expected Federal Reserve rate increases.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"21fbeb50aeda": {
+"relevant": false
+},
+"fea2b6c3bfbc": {
+"relevant": false
+},
+"1c4aba153b01": {
+"relevant": true,
+"why": "Wall Street analysts debate potential policy outcomes and market volatility surrounding the Federal Reserve meeting.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"63c0d5b12999": {
+"relevant": true,
+"why": "Wall Street performance is constrained as investor concerns over artificial intelligence impact technology market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"61420692b3c6": {
+"relevant": true,
+"why": "S&P 500 futures fell ahead of the Federal Reserve's interest rate policy announcement.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"3008b80874eb": {
+"relevant": false
+},
+"a02cfb7c577a": {
+"relevant": true,
+"why": "Amazon secured a multiyear streaming deal with top creator Kai Cenat for Twitch and Prime Video.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+},
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AMZN",
+"dir": "pos"
+}
+]
+},
+"f1c4a3cb0bd4": {
+"relevant": false
+},
+"aa151e3688f7": {
+"relevant": false
+},
+"fbab81f47bc8": {
+"relevant": false
+},
+"e66eb6b161ee": {
+"relevant": false
+},
+"7ee49463760b": {
+"relevant": false
+},
+"ec3eb89f2de5": {
+"relevant": false
+},
+"f8ce9dd46639": {
+"relevant": true,
+"why": "Bloom Energy and Fortinet are highlighted due to significant stock price movements in the S&P 500 index.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLI",
+"dir": "pos"
+},
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BE",
+"dir": "pos"
+},
+{
+"sym": "FTNT",
+"dir": "pos"
+}
+]
+},
+"0d180cd8e053": {
+"relevant": false
+},
+"394e6c5fa188": {
+"relevant": false
+},
+"8ec0f049e041": {
+"relevant": true,
+"why": "Major U.S. stock market indexes recovered following a two-day selling streak.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"82a79cab9d86": {
+"relevant": false
+},
+"93a0369910be": {
+"relevant": false
+},
+"26e7824fe952": {
+"relevant": false
+},
+"6cd6500e7a5b": {
+"relevant": true,
+"why": "Amazon expanded its same-day grocery delivery operations to over 3,000 cities across the United States.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+},
+{
+"code": "XLP",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AMZN",
+"dir": "pos"
+}
+]
+},
+"c8cde5817454": {
+"relevant": false
+},
+"08586582d21f": {
+"relevant": false
 }
 }

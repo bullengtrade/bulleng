@@ -23520,5 +23520,374 @@
 "7860df950f6d": {
 "relevant": false,
 "v": 2
+},
+"9dba0cf7a8ae": {
+"relevant": false,
+"v": 2
+},
+"f5f58a1b00da": {
+"relevant": false,
+"v": 2
+},
+"373bca00d5e7": {
+"relevant": false,
+"v": 2
+},
+"bbb873df0a26": {
+"relevant": false,
+"v": 2
+},
+"2a9f768848ac": {
+"relevant": false,
+"v": 2
+},
+"afebad88c734": {
+"relevant": false,
+"v": 2
+},
+"e162bb1ff977": {
+"relevant": false,
+"v": 2
+},
+"55a743ea799c": {
+"relevant": false,
+"v": 2
+},
+"9ba183f15f70": {
+"relevant": true,
+"v": 2,
+"why": "Sustained foreign capital outflows from government securities pressure the rupee and push up treasury yields, increasing borrowing costs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+},
+{
+"code": "DF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"5c47e5d59250": {
+"relevant": false,
+"v": 2
+},
+"820c460aa698": {
+"relevant": true,
+"v": 2,
+"why": "Movement in foreign exchange rates and steady treasury bond yields provide vital indicators for currency and fixed income valuations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f034a2d06117": {
+"relevant": true,
+"v": 2,
+"why": "Daily stock market decline reflects general equity sentiment while heavy trading volume in Seylan Bank highlights specific stock interest.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SEYB.N0000",
+"dir": "pos"
+}
+]
+},
+"bc6a899adfc0": {
+"relevant": true,
+"v": 2,
+"why": "A substantial 9.99% stake sale in Seylan Bank by LOLC Group redistributes major ownership and impacts valuation for both financial institutions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SEYB.N0000",
+"dir": "pos"
+},
+{
+"sym": "LOLC.N0000",
+"dir": "pos"
+}
+]
+},
+"f73249e84369": {
+"relevant": true,
+"v": 2,
+"why": "Relaxing foreign exchange limits eases capital flow restrictions, supporting commercial trade and improving foreign currency liquidity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e9770d0576ec": {
+"relevant": true,
+"v": 2,
+"why": "Awarding a major airport terminal expansion contract enhances national transport infrastructure and supports long-term tourism growth.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+},
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"02e0252dceaa": {
+"relevant": true,
+"v": 2,
+"why": "Securing a $783 million airport expansion contract boosts infrastructure capability and strengthens capacity for future tourist arrivals.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+},
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"59b001af81aa": {
+"relevant": false,
+"v": 2
+},
+"698edc002562": {
+"relevant": true,
+"v": 2,
+"why": "Procuring port handling equipment upgrades maritime infrastructure, enhancing container terminal efficiency and national trade logistics.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TRP",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"113d419efcdc": {
+"relevant": false,
+"v": 2
+},
+"652e0773b1f5": {
+"relevant": true,
+"v": 2,
+"why": "Importing raw cashew counters domestic crop shortfalls, securing supply for local food processors and export-oriented businesses.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FBT",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"df24875219d7": {
+"relevant": true,
+"v": 2,
+"why": "Leasing land for tourism development boosts investments and revenue potential in Sri Lanka's tourism sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"5f5cd150e3c0": {
+"relevant": true,
+"v": 2,
+"why": "A 600MW energy storage project expands power generation capacity and benefits utilities and energy infrastructure.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTI",
+"dir": "pos"
+},
+{
+"code": "EGY",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0beeb3a81b9d": {
+"relevant": true,
+"v": 2,
+"why": "An improved economic freedom rank boosts global investor sentiment and foreign investment prospects in Sri Lanka.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"83def7c5559f": {
+"relevant": true,
+"v": 2,
+"why": "Raising funds through a bond issue enhances Sampath Bank's capital base and liquidity position.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SAMP.N0000",
+"dir": "pos"
+}
+]
+},
+"2227eff97062": {
+"relevant": false,
+"v": 2
+},
+"bfa24a1baa9e": {
+"relevant": false,
+"v": 2
+},
+"dea4ed22cda6": {
+"relevant": false,
+"v": 2
+},
+"94e3a7b3d14f": {
+"relevant": true,
+"v": 2,
+"why": "Alpha Fire Services acquiring Maxaire expands its business operations and future earnings potential.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CPS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AFS.N0000",
+"dir": "pos"
+}
+]
+},
+"03469869aca0": {
+"relevant": true,
+"v": 2,
+"why": "Lagging public capital expenditure reduces demand for construction materials and slows overall economic development.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CG",
+"dir": "neg"
+},
+{
+"code": "MAT",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"9238ff4cc87f": {
+"relevant": true,
+"v": 2,
+"why": "Gains in banking stocks and Dialog drive CSE stock indices higher, reflecting positive trading sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "TEL",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DIAL.N0000",
+"dir": "pos"
+}
+]
+},
+"a48c9d3a9b72": {
+"relevant": true,
+"v": 2,
+"why": "Government approval for energy storage systems strengthens grid infrastructure and benefits renewable energy providers.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTI",
+"dir": "pos"
+},
+{
+"code": "EGY",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"eae4aa3ece2f": {
+"relevant": false,
+"v": 2
+},
+"157a919ab27c": {
+"relevant": true,
+"v": 2,
+"why": "A higher competitiveness ranking improves international investor confidence and Sri Lanka's economic standing.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"53d14a7e6a1c": {
+"relevant": true,
+"v": 2,
+"why": "Currency stability and steady bond yields provide predictable financial conditions for businesses and financial markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"f3ec1800ebb2": {
+"relevant": true,
+"v": 2,
+"why": "A 15 percent increase in tax revenues strengthens government fiscal stability and deficit reduction targets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"69c11d17ec14": {
+"relevant": true,
+"v": 2,
+"why": "Higher official reserve assets enhance foreign exchange liquidity and bolster rupee exchange rate stability.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
 }
 }
