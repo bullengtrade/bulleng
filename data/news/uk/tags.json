@@ -68628,5 +68628,482 @@
 },
 "5b8b831b6112": {
 "relevant": false
+},
+"ef0274ca3e63": {
+"relevant": true,
+"why": "Proposed UK employment reforms could put seasonal retail jobs at risk, impacting the consumer discretionary sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"12be3319c597": {
+"relevant": true,
+"why": "A surge in takeover activity among FTSE 100 constituents boosts valuations and investor interest in UK equities.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4d401ac277fc": {
+"relevant": true,
+"why": "Shares in Melrose Industries jumped after receiving an \u00a38.8bn takeover bid from a private equity firm.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MRO",
+"dir": "pos"
+}
+]
+},
+"ae85eed05bcc": {
+"relevant": false
+},
+"5f489218efba": {
+"relevant": true,
+"why": "The FTSE 100 approached record highs led by a sharp rise in Melrose Industries following takeover interest.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MRO",
+"dir": "pos"
+}
+]
+},
+"ffce537c6af8": {
+"relevant": true,
+"why": "Legal & General confirmed it will cut more than 300 jobs as part of organizational restructuring.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "LGEN",
+"dir": "neg"
+}
+]
+},
+"39da14bfcaed": {
+"relevant": true,
+"why": "Legal & General announced over 300 compulsory job cuts, highlighting cost-cutting efforts within the business.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "LGEN",
+"dir": "neg"
+}
+]
+},
+"ef6f85a214a8": {
+"relevant": true,
+"why": "Expectations of a Bank of England interest rate hike could impact borrowing costs and UK economic growth.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"454228c17f72": {
+"relevant": false
+},
+"92f76dc08f25": {
+"relevant": true,
+"why": "A steep drop in average selling prices for Berkeley's London homes indicates softening demand in the UK housing market.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"4f4142bb7120": {
+"relevant": true,
+"why": "The FCA and Bank of England published a regulatory roadmap for financial asset tokenisation in the UK.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"eb2c73d6c6ec": {
+"relevant": false
+},
+"23636a56abe8": {
+"relevant": false
+},
+"69d39f064558": {
+"relevant": false
+},
+"6de96a8f77cc": {
+"relevant": false
+},
+"f39236b8e528": {
+"relevant": true,
+"why": "The FTSE 100 gained as aerospace, defence, and energy shares boosted UK market performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+},
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"dd08236bbada": {
+"relevant": true,
+"why": "The FTSE 100 rose near record highs as UK market participants awaited major central bank rate decisions.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"10fbde89ff2d": {
+"relevant": true,
+"why": "UK blue-chip stocks recorded gains as investors anticipated upcoming monetary policy announcements.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"3e5c25005268": {
+"relevant": true,
+"why": "London's benchmark stock index edged higher toward record levels ahead of global interest rate decisions.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"8f0d408f65ef": {
+"relevant": false
+},
+"05cd1a882b08": {
+"relevant": false
+},
+"54aac2b12f47": {
+"relevant": false
+},
+"7063ce6a2eff": {
+"relevant": false
+},
+"2de894aa444d": {
+"relevant": false
+},
+"066d819c1945": {
+"relevant": true,
+"why": "The Living Wage campaign has raised its recommended pay rates, impacting wage costs across UK businesses.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"4cb0b3d8eab8": {
+"relevant": false
+},
+"e39461977b42": {
+"relevant": false
+},
+"1e42f963a0d6": {
+"relevant": false
+},
+"47dcfc97c661": {
+"relevant": false
+},
+"28d285e9430d": {
+"relevant": true,
+"why": "The FTSE 100 index is tracking higher ahead of an upcoming interest rate decision by the US Federal Reserve.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"9d37bea33f59": {
+"relevant": true,
+"why": "FTSE 100 futures dipped as investors focus on monetary policy cues from the US Federal Reserve.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"fd7982158604": {
+"relevant": true,
+"why": "UK FTSE 100 futures eased due to investor concerns over prolonged high US interest rates.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"97c096d402dc": {
+"relevant": false
+},
+"03942aa03805": {
+"relevant": false
+},
+"8c38a3742881": {
+"relevant": false
+},
+"0c49de574753": {
+"relevant": true,
+"why": "The FTSE 100 index is expected to open higher ahead of the US Federal Reserve's interest rate decision.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"893630be13ad": {
+"relevant": false
+},
+"c051e01f0181": {
+"relevant": true,
+"why": "London stock markets anticipate a cautious trading open ahead of the Federal Reserve's monetary policy announcement.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"7ba9df8acaaf": {
+"relevant": false
+},
+"962d58c268ad": {
+"relevant": true,
+"why": "ClearToken received approval from the Bank of England to offer crypto and foreign exchange clearing services.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e2afe3b36d8b": {
+"relevant": false
+},
+"af9a7b3cb08b": {
+"relevant": false
+},
+"49a13f5730da": {
+"relevant": false
+},
+"29eca13c0741": {
+"relevant": false
+},
+"da18b15be7d8": {
+"relevant": true,
+"why": "The Bank of England and FCA published a roadmap to support tokenised wholesale financial markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"59593b8b3718": {
+"relevant": false
+},
+"b27b66f3b62b": {
+"relevant": false
+},
+"ecd6850d789a": {
+"relevant": false
+},
+"3c7bef5cb5f0": {
+"relevant": true,
+"why": "Bank of England data indicates higher borrowing alongside a slowing mortgage pipeline.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+},
+{
+"code": "RE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"24096d9214cf": {
+"relevant": true,
+"why": "UK-listed Energean reported record liquids output, boosting prospects for its Katlan development.",
+"impact": "pos",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"3b64c6d452e2": {
+"relevant": true,
+"why": "UK-listed Ceres Power reported strong fuel cell licensing demand in Europe.",
+"impact": "pos",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c4a3644862f0": {
+"relevant": true,
+"why": "Landsec reported earnings growth driven by rental increases and shopping centre transactions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "RE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LAND",
+"dir": "pos"
+}
+]
+},
+"4594c5ef5c3b": {
+"relevant": true,
+"why": "Convatec raised its financial guidance and launched new products, boosting long-term targets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "HC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CTEC",
+"dir": "pos"
+}
+]
+},
+"f1fc489c4222": {
+"relevant": true,
+"why": "Weir Group refined its market positioning, attracting positive FTSE 100 investor interest.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "WEIR",
+"dir": "pos"
+}
+]
+},
+"b2fc1bdc332f": {
+"relevant": true,
+"why": "Spirax Group highlighted strong industrial positioning across its core markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SPX",
+"dir": "pos"
+}
+]
+},
+"99584733e1a7": {
+"relevant": true,
+"why": "Rolls-Royce Holdings continues to demonstrate market strength and solid operational performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "RR",
+"dir": "pos"
+}
+]
+},
+"2a058083680f": {
+"relevant": true,
+"why": "Rentokil Initial gained renewed market attention across the FTSE 100.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "RTO",
+"dir": "pos"
+}
+]
+},
+"8bba9793cd62": {
+"relevant": true,
+"why": "Melrose Industries continues to build a strong strategic focus as a pure-play aerospace company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MRO",
+"dir": "pos"
+}
+]
+},
+"22b021fd6e6f": {
+"relevant": false
+},
+"10b51c85ab3f": {
+"relevant": false
 }
 }

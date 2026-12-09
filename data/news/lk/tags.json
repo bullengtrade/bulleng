@@ -23889,5 +23889,372 @@
 "impact": "pos",
 "sectors": [],
 "stocks": []
+},
+"5e96c99fdecc": {
+"relevant": false,
+"v": 2
+},
+"f7bb1c59cc01": {
+"relevant": true,
+"v": 2,
+"why": "A revamped regulatory sandbox encourages fintech innovation, benefiting financial institutions and digital service providers.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+},
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"a652f0bd9503": {
+"relevant": true,
+"v": 2,
+"why": "Low T-bill auction uptake indicates market resistance to prevailing yields, signaling potential upward pressure on interest rates.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+},
+{
+"code": "DF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"a62376d5faee": {
+"relevant": true,
+"v": 2,
+"why": "Reports daily market performance and investor sentiment affecting the Colombo Stock Exchange.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"7652d58c58ad": {
+"relevant": true,
+"v": 2,
+"why": "Spinning off the East Container Terminal impacts port operations, infrastructure development, and maritime transport logistics.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "TRP",
+"dir": "pos"
+},
+{
+"code": "CG",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"de8d81c7462f": {
+"relevant": false,
+"v": 2
+},
+"b80d5f20cb5e": {
+"relevant": true,
+"v": 2,
+"why": "ADB macroeconomic growth projections shape broader investor sentiment and economic expectations for Sri Lanka.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"3877bc74846b": {
+"relevant": true,
+"v": 2,
+"why": "Awarding the airport expansion contract supports tourism infrastructure and boosts construction and travel-related sectors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+},
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"bcf65d35f7a1": {
+"relevant": false,
+"v": 2
+},
+"8d463a451aeb": {
+"relevant": true,
+"v": 2,
+"why": "Foreign grant funding for digital transformation improves government finances and aids IT sector development.",
+"impact": "pos",
+"sectors": [
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b971308467ad": {
+"relevant": true,
+"v": 2,
+"why": "Encouraging new listings on the CSE broadens market depth and capital raising opportunities.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"a16b6bf6b8ad": {
+"relevant": true,
+"v": 2,
+"why": "US grant inflows strengthen external finances and bolster investments in national digital infrastructure.",
+"impact": "pos",
+"sectors": [
+{
+"code": "S&S",
+"dir": "pos"
+},
+{
+"code": "TEL",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"bec57a97ec07": {
+"relevant": false,
+"v": 2
+},
+"6562bdb99c08": {
+"relevant": false,
+"v": 2
+},
+"e87ce7a7c987": {
+"relevant": false,
+"v": 2
+},
+"b381578bbbd6": {
+"relevant": false,
+"v": 2
+},
+"09bea7e53975": {
+"relevant": false,
+"v": 2
+},
+"559010034d4b": {
+"relevant": true,
+"v": 2,
+"why": "ADB cutting economic growth forecast dampens long-term investor sentiment and macroeconomic expectations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"23174b9334b6": {
+"relevant": true,
+"v": 2,
+"why": "US funding for government cloud infrastructure supports IT modernization and foreign exchange inflows.",
+"impact": "pos",
+"sectors": [
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f4e4c7764efb": {
+"relevant": false,
+"v": 2
+},
+"edbdbcb789a6": {
+"relevant": true,
+"v": 2,
+"why": "Awarding the Murban crude oil contract secures fuel supply for Sri Lanka and stabilizes energy procurement costs.",
+"impact": "pos",
+"sectors": [
+{
+"code": "EGY",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4bb9b302c1a5": {
+"relevant": true,
+"v": 2,
+"why": "US funding of $15 million for digital infrastructure upgrades supports technological development and improves telecommunications efficiency in Sri Lanka.",
+"impact": "pos",
+"sectors": [
+{
+"code": "S&S",
+"dir": "pos"
+},
+{
+"code": "TEL",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"eb0069e36514": {
+"relevant": false,
+"v": 2
+},
+"acf59490e9b2": {
+"relevant": true,
+"v": 2,
+"why": "Sri Lankan stocks opened higher supported by gains in key listed companies such as Ambeon Holdings and Distilleries.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "GREG.N0000",
+"dir": "pos"
+},
+{
+"sym": "DIST.N0000",
+"dir": "pos"
+}
+]
+},
+"eb533e958870": {
+"relevant": true,
+"v": 2,
+"why": "A Rs1.7 billion contract to replace Kolonnawa fuel tanks strengthens national fuel storage capacity and benefits capital goods providers.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+},
+{
+"code": "EGY",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8360aa064612": {
+"relevant": false,
+"v": 2
+},
+"0df7c19f2543": {
+"relevant": true,
+"v": 2,
+"why": "BAT introducing smokeless products expands market opportunities for its domestic subsidiary, Ceylon Tobacco Company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FBT",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CTC.N0000",
+"dir": "pos"
+}
+]
+},
+"ef13bfea03af": {
+"relevant": true,
+"v": 2,
+"why": "Awarding 25 battery energy storage projects improves grid stability and encourages further investment in renewable energy infrastructure.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTI",
+"dir": "pos"
+},
+{
+"code": "EGY",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9635d67b8558": {
+"relevant": true,
+"v": 2,
+"why": "Leasing surplus fiber capacity on power networks monetizes state utility assets and expands telecom network bandwidth.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTI",
+"dir": "pos"
+},
+{
+"code": "TEL",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"2ff406b914b2": {
+"relevant": true,
+"v": 2,
+"why": "Awarding Rs4.4 billion in hospital construction contracts boosts project revenues for engineering firms like Hayleys Fentons.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+},
+{
+"code": "HES",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HAYL.N0000",
+"dir": "pos"
+}
+]
+},
+"95bb9e56ca8b": {
+"relevant": false,
+"v": 2
+},
+"55dd9cdb37f0": {
+"relevant": true,
+"v": 2,
+"why": "US aid of $15 million to modernize government cloud infrastructure enhances public sector digitization and local software service demand.",
+"impact": "pos",
+"sectors": [
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"119496a6bf1f": {
+"relevant": true,
+"v": 2,
+"why": "A $15 million US digital infrastructure initiative strengthens Sri Lanka's IT capabilities and telecom framework.",
+"impact": "pos",
+"sectors": [
+{
+"code": "S&S",
+"dir": "pos"
+},
+{
+"code": "TEL",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ec2e72df3373": {
+"relevant": false,
+"v": 2
 }
 }

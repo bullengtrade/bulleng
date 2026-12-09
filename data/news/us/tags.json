@@ -87898,5 +87898,579 @@
 },
 "08586582d21f": {
 "relevant": false
+},
+"fd25dce6e6e7": {
+"relevant": true,
+"why": "US stock futures declined following a technology rebound as investors turned their focus to the Federal Reserve's rate decision.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"8ac9aa2b4cea": {
+"relevant": false
+},
+"41de089b4339": {
+"relevant": false
+},
+"768dad738c7c": {
+"relevant": true,
+"why": "Weekly US mortgage demand stalled as potential borrowers hesitated ahead of the Federal Reserve's interest rate decision.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLRE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ae9eae2ad778": {
+"relevant": false
+},
+"7c4e905ad6f4": {
+"relevant": true,
+"why": "The Federal Reserve is scheduled to announce its latest decision regarding potential interest rate increases.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"295147d92bf3": {
+"relevant": false
+},
+"110e5af89fdd": {
+"relevant": false
+},
+"96be58d7cbab": {
+"relevant": false
+},
+"bf5fe373aa37": {
+"relevant": false
+},
+"a57b24bb5b86": {
+"relevant": true,
+"why": "Political pressure is mounting on the Federal Reserve to lower interest rates ahead of its policy meeting.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ac2bcd08bd31": {
+"relevant": false
+},
+"f93b98aab7d2": {
+"relevant": true,
+"why": "The Federal Reserve may reconsider or discontinue publishing its quarterly interest rate dot plot projections.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"4e7fdbc34b84": {
+"relevant": true,
+"why": "US equity markets rose as investors positioned ahead of the Federal Reserve's monetary policy announcement.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"a1fa15edf182": {
+"relevant": false
+},
+"62a8b0223bbd": {
+"relevant": true,
+"why": "Markets anticipate that the Federal Reserve will implement an interest rate increase at its upcoming meeting.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+},
+{
+"code": "XLRE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"dd508d67cf6d": {
+"relevant": true,
+"why": "Spotify announced plans to cut five percent of its workforce as part of broader cost-reduction efforts.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"05e09a0f4c72": {
+"relevant": true,
+"why": "The Federal Reserve's rate-setting committee is convening amid public calls from political figures to cut rates.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"57125befc8d8": {
+"relevant": true,
+"why": "Federal Reserve officials are preparing for key debates regarding the future size and management of its balance sheet.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0533ba5f9a87": {
+"relevant": true,
+"why": "Broadridge Financial Solutions tokenized its equity shares, making it a pioneer among S&P 500 companies.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BR",
+"dir": "pos"
+}
+]
+},
+"47f9fd459455": {
+"relevant": false
+},
+"60bcb4f14b7f": {
+"relevant": true,
+"why": "Nvidia faces geopolitical and espionage risks, which could weigh on its share price and the broader technology sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"e0cb3879be4f": {
+"relevant": false
+},
+"e0cd1d10ec3d": {
+"relevant": true,
+"why": "Discrepancies in testimony between Nvidia's CEO and top lawyer create legal uncertainty for the company.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"254796ad3eff": {
+"relevant": false
+},
+"b997b1df8af5": {
+"relevant": false
+},
+"00a8eb8e1a12": {
+"relevant": true,
+"why": "A Wall Street analyst named Amazon a top pick with significant upside potential, driving positive sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AMZN",
+"dir": "pos"
+}
+]
+},
+"d54f0f574554": {
+"relevant": false
+},
+"3d3a240cbf6e": {
+"relevant": true,
+"why": "U.S. markets are stabilizing ahead of key Federal Reserve interest rate policy decisions and Nvidia developments.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"5a108316d795": {
+"relevant": true,
+"why": "Weakness in the U.S. apartment market signals broader economic headwinds that could influence upcoming Federal Reserve rate decisions.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLRE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"8eecd54e6d42": {
+"relevant": false
+},
+"522486e45506": {
+"relevant": false
+},
+"86c4668bc573": {
+"relevant": true,
+"why": "Gold prices are rising ahead of U.S. inflation data and a key Federal Reserve interest rate announcement.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLB",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d3868865e483": {
+"relevant": true,
+"why": "U.S. stock futures decline ahead of a Fed rate decision, affecting Synopsys and Casey's General Stores.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLP",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "SNPS",
+"dir": "neg"
+},
+{
+"sym": "CASY",
+"dir": "neg"
+}
+]
+},
+"bb68e992d260": {
+"relevant": false
+},
+"e16152d3b59b": {
+"relevant": false
+},
+"2eb6e34cd06f": {
+"relevant": true,
+"why": "Expectations of Federal Reserve interest rate hikes to combat inflation are weighing on the broader U.S. economy and financial markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"165af266becf": {
+"relevant": true,
+"why": "U.S. index futures slip ahead of the Federal Reserve's interest rate decision and key Nvidia news.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"912fd9077675": {
+"relevant": true,
+"why": "Stock futures fall as investors await Federal Reserve policy decisions alongside updates from tech leaders Nvidia and Broadcom.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+},
+{
+"sym": "AVGO",
+"dir": "neg"
+}
+]
+},
+"6a67ad14de46": {
+"relevant": true,
+"why": "Equity markets show mixed performance following a Wall Street bounce ahead of the Federal Reserve's interest rate decision.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"90447d4d55b9": {
+"relevant": true,
+"why": "The Federal Reserve's upcoming rate decision directly impacts U.S. interest rates, monetary policy, and financial market valuations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4452a6ae3cde": {
+"relevant": true,
+"why": "Analysts updating forecasts for Vail Resorts ahead of earnings could influence investor expectations and stock price movement.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"747e6715591e": {
+"relevant": true,
+"why": "Federal Reserve rate decisions and economic projections guide broader U.S. monetary policy expectations and market performance.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0d058255bf01": {
+"relevant": true,
+"why": "Reports of presidential pressure on the Federal Reserve to cut interest rates raise questions regarding central bank independence.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"004618fcc361": {
+"relevant": true,
+"why": "Declining U.S. Treasury yields prior to anticipated Federal Reserve rate hikes affect borrowing costs and bond market dynamics.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"54e9f4273f70": {
+"relevant": true,
+"why": "Movement in U.S. Treasury yields ahead of the Federal Reserve policy decision signals shifting investor expectations for interest rates.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1d3db296ce30": {
+"relevant": true,
+"why": "Anticipated interest rate increases by the Federal Reserve raise borrowing costs, influencing equity valuations and economic growth.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0f7681049063": {
+"relevant": false
+},
+"454228c17f72": {
+"relevant": true,
+"why": "Political efforts to pressure Federal Reserve officials for interest rate cuts affect interest rate sentiment and central bank policy.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"207934d92398": {
+"relevant": false
+},
+"9291488997a0": {
+"relevant": true,
+"why": "Comparative analysis of L3Harris Technologies against the S&P 500 highlights the stock's relative market performance.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLI",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LHX",
+"dir": "pos"
+}
+]
+},
+"dd08236bbada": {
+"relevant": false
+},
+"ea03e4eb273e": {
+"relevant": false
+},
+"be639227b5f0": {
+"relevant": true,
+"why": "Broadridge Financial Solutions becoming the first S&P 500 firm to tokenize shares marks a digital asset milestone for the company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BR",
+"dir": "pos"
+}
+]
+},
+"dd0cb0e0f68b": {
+"relevant": true,
+"why": "Goldman Sachs analysis highlights how Federal Reserve policy decisions impact gold prices and broader commodity market sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLB",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b2a286bd4520": {
+"relevant": true,
+"why": "Ford Motor Company's strategic efforts to resolve quality control issues aim to reduce recall costs and improve brand reputation.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "F",
+"dir": "pos"
+}
+]
+},
+"2c08cb458613": {
+"relevant": true,
+"why": "Economic forecast predicts sustained U.S. growth through 2027, driven by expanding capital investments in artificial intelligence.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"23ae1c935286": {
+"relevant": true,
+"why": "Victoria's Secret shutting down its Adore Me unit reflects strategic restructuring to focus resources on its primary core brands.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6e78544f00c3": {
+"relevant": true,
+"why": "Market expectations surrounding Federal Reserve policy balancing rate hikes with growth influence broader U.S. asset prices.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c668ebbaa840": {
+"relevant": false
 }
 }
