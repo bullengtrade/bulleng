@@ -69618,5 +69618,610 @@
 "dir": "pos"
 }
 ]
+},
+"bd8d7786e0b5": {
+"relevant": true,
+"why": "UK government policy on public sector pay directly impacts government finances, inflation outlook, and broader economic sentiment.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"f9fa26ff146d": {
+"relevant": true,
+"why": "The FTSE 100 closed lower, weighed down by drops in financial and commodity-related sectors.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+},
+{
+"code": "BM",
+"dir": "neg"
+},
+{
+"code": "ENER",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"3e04a41dabf0": {
+"relevant": false
+},
+"d9900b4a98f7": {
+"relevant": false
+},
+"3b79f4477e5b": {
+"relevant": true,
+"why": "Anticipation around Bank of England interest rate policy directly affects UK financial markets and the broader economy.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"3f6e3052adbf": {
+"relevant": true,
+"why": "The FTSE 100 index fell significantly due to concerns over US interest rate hikes impacting global markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"c84112e20f09": {
+"relevant": false
+},
+"ba3ea511b729": {
+"relevant": true,
+"why": "The Bank of England's stance on launching a central bank digital currency affects the UK financial and banking landscape.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e40c8b5388b2": {
+"relevant": true,
+"why": "The FTSE 100 fell following indications of further interest rate hikes by the US Federal Reserve.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"8e9bf8667de6": {
+"relevant": true,
+"why": "Assessment of the UK economy and macroeconomic outlook directly impacts UK markets and sterling.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"f637b18e2230": {
+"relevant": true,
+"why": "Coca-Cola HBC shares led the FTSE 100 higher amid geopolitical developments.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CCH",
+"dir": "pos"
+}
+]
+},
+"b690bf717664": {
+"relevant": true,
+"why": "Analysis of challenges facing the UK economy influences market sentiment and asset prices.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"175446e741ff": {
+"relevant": true,
+"why": "Focus on the UK economic outlook affects sterling and domestic equity market valuations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"682b0b427949": {
+"relevant": true,
+"why": "Standard Chartered's view that the Bank of England may raise interest rates in December affects UK monetary policy expectations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "STAN",
+"dir": "pos"
+}
+]
+},
+"d088cfbe9336": {
+"relevant": true,
+"why": "Forecasts by Standard Chartered regarding a Bank of England rate hike directly influence UK financial markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "STAN",
+"dir": "pos"
+}
+]
+},
+"fe6e0d69c764": {
+"relevant": true,
+"why": "Impending Bank of England rate decisions impact UK mortgage rates, lending, and the housing market.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+},
+{
+"code": "RE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1f72462fcc6d": {
+"relevant": true,
+"why": "Standard Chartered forecasts a Bank of England rate hike in December, influencing UK monetary policy expectations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "STAN",
+"dir": "pos"
+}
+]
+},
+"1a76e188c249": {
+"relevant": true,
+"why": "The FTSE 100 declined alongside deteriorating UK house price balance data reflecting weakness in real estate.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"d5f2bde387c3": {
+"relevant": true,
+"why": "Article discusses an unnamed FTSE 100 industrial company, which lacks a clear tracked symbol identification.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"63d28bf1f915": {
+"relevant": true,
+"why": "Bank of England weekly balance sheet changes reflect liquidity conditions in the UK banking sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e9ed0705ec0b": {
+"relevant": true,
+"why": "JP Morgan's major headquarters development in London indicates substantial commercial property investment in the UK.",
+"impact": "pos",
+"sectors": [
+{
+"code": "RE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7e7b6a35e0f8": {
+"relevant": false
+},
+"7aad2864ee23": {
+"relevant": false
+},
+"d33dd4cb88c4": {
+"relevant": false
+},
+"34ce4bd10857": {
+"relevant": true,
+"why": "Expectations around Bank of England interest rate decisions impact UK financial conditions and broader market valuation.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"74336ec0f7e2": {
+"relevant": true,
+"why": "Financing issues halting a major UK datacentre project reflect pressure in the domestic technology infrastructure sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "TECH",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"aea41f1f8051": {
+"relevant": true,
+"why": "Coca-Cola HBC shares surged while Experian faced a broker downgrade, directly moving both FTSE 100 stocks.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+},
+{
+"code": "INDU",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "CCH",
+"dir": "pos"
+},
+{
+"sym": "EXPN",
+"dir": "neg"
+}
+]
+},
+"05b0c915671f": {
+"relevant": true,
+"why": "Gatwick's major terminal expansion and second runway plans present significant infrastructure investment for UK travel and construction.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c029a877a192": {
+"relevant": false
+},
+"8955dcaf725e": {
+"relevant": false
+},
+"e5c4d0f46c30": {
+"relevant": false
+},
+"af78d993c65c": {
+"relevant": true,
+"why": "Gatwick Airport's seven billion pound investment plan boosts UK transport infrastructure and economic activity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1bd009d02d38": {
+"relevant": true,
+"why": "A Reuters poll projecting the Bank of England to hold interest rates influences UK monetary expectations and asset markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"50ceb0ccd4a6": {
+"relevant": false
+},
+"fb4fef12a3dc": {
+"relevant": true,
+"why": "UK-listed MONY Group forecasts top-end earnings driven by strong consumer comparison activity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"133a9d75504c": {
+"relevant": true,
+"why": "Diageo reports first-quarter sales growth led by strong performance in Guinness and whisky.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DGE",
+"dir": "pos"
+}
+]
+},
+"07a1cc825afd": {
+"relevant": true,
+"why": "Standard Chartered delivers wealth growth and raises income guidance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "STAN",
+"dir": "pos"
+}
+]
+},
+"36fd98169649": {
+"relevant": true,
+"why": "UK-listed Netcall reported revenue growth and a record pipeline in its automation business.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f6f108e8dd45": {
+"relevant": true,
+"why": "Bunzl raised its interim dividend and upgraded its financial outlook.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BNZL",
+"dir": "pos"
+}
+]
+},
+"a7de9042aca3": {
+"relevant": true,
+"why": "Whitbread reports strong Premier Inn sales growth and positive operational momentum in Germany.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "WTB",
+"dir": "pos"
+}
+]
+},
+"c1db280ef9b5": {
+"relevant": true,
+"why": "Games Workshop reported revenue growth driven by strong trade channel performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GAW",
+"dir": "pos"
+}
+]
+},
+"70366e03d917": {
+"relevant": false
+},
+"32d7c1c6342a": {
+"relevant": false
+},
+"89df958bd130": {
+"relevant": false
+},
+"6ae817e9c69e": {
+"relevant": true,
+"why": "Hiscox reported premium growth and strong retail momentum supporting its full-year targets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HSX",
+"dir": "pos"
+}
+]
+},
+"16b4d52f6fce": {
+"relevant": false
+},
+"48778c9e32a5": {
+"relevant": true,
+"why": "The headline discusses interest rate outlook and factors influencing future Bank of England policy.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6082e9514cef": {
+"relevant": false
+},
+"7715b404245e": {
+"relevant": false
+},
+"577735b1dbd3": {
+"relevant": true,
+"why": "Shares of FTSE 100 constituent IMI moved higher during market trading.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IMI",
+"dir": "pos"
+}
+]
+},
+"37014f0b8f24": {
+"relevant": true,
+"why": "Halma plc shares are advancing amid heightened market attention.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HLMA",
+"dir": "pos"
+}
+]
+},
+"e43b951ac1a9": {
+"relevant": true,
+"why": "Polar Capital Technology Trust is seeing positive momentum in market trading.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "PCT",
+"dir": "pos"
+}
+]
+},
+"3a1dc2b29f12": {
+"relevant": true,
+"why": "Computacenter shares are advancing with rising investor focus.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CCC",
+"dir": "pos"
+}
+]
+},
+"65ca763f5bae": {
+"relevant": true,
+"why": "Bank of England interest rate policy expectations impact UK monetary conditions and market sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7f92e9adacd6": {
+"relevant": true,
+"why": "The FTSE 100 index declined ahead of key economic data releases for the UK.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"8f5f199ad1c5": {
+"relevant": false
+},
+"728070749ebf": {
+"relevant": true,
+"why": "Severn Trent shares are experiencing FTSE 100 market movements.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SVT",
+"dir": "pos"
+}
+]
+},
+"930abd1a8f9c": {
+"relevant": false
+},
+"354af0d30dba": {
+"relevant": false
+},
+"0b1cd4c73614": {
+"relevant": false
 }
 }

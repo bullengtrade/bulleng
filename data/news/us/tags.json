@@ -88882,5 +88882,544 @@
 "impact": "mixed",
 "sectors": [],
 "stocks": []
+},
+"a296f2e71ccf": {
+"relevant": true,
+"why": "Wall Street stocks plunged amid fears surrounding artificial intelligence financing, negatively impacting the tech sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"6a7ed979f8bc": {
+"relevant": true,
+"why": "U.S. stock indices experienced a severe drop driven by persistently high inflation concerns.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"3f3e7821c597": {
+"relevant": true,
+"why": "Reports of Federal Reserve interest rate hikes and future increases affect broader market valuations and borrowing costs.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"9c32a266c4f5": {
+"relevant": false
+},
+"2ddced96465d": {
+"relevant": true,
+"why": "A rally in Broadcom shares helped lift major U.S. stock indices following the CPI report.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AVGO",
+"dir": "pos"
+}
+]
+},
+"2751684b6430": {
+"relevant": false
+},
+"c60f42541b6a": {
+"relevant": false
+},
+"60626729f86c": {
+"relevant": false
+},
+"efc4005f785e": {
+"relevant": true,
+"why": "Federal Reserve interest rate hikes impact economic borrowing costs and broader financial markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"b13f9d7386ff": {
+"relevant": false
+},
+"4195f9787b41": {
+"relevant": true,
+"why": "Major U.S. market indexes plunged significantly in widespread Wall Street selling.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"95cbe36cc656": {
+"relevant": true,
+"why": "U.S. consumer price index data provides critical insights into inflation trends influencing Federal Reserve monetary policy.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"e98959556e2a": {
+"relevant": true,
+"why": "Congressional scrutiny directed at Nvidia's CEO poses regulatory and political risks for the company.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"9e1d09b6302b": {
+"relevant": true,
+"why": "U.S. stocks fell due to inflation data, AI funding worries, and weakness in Nvidia.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"247812641977": {
+"relevant": true,
+"why": "Nvidia is restructuring its overseas operations in response to a scandal, affecting its international business.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"9843f214a369": {
+"relevant": true,
+"why": "Concerns over Federal Reserve tightening to combat inflation weigh heavily on investor sentiment across U.S. equity markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"4eb096fe860a": {
+"relevant": true,
+"why": "A 3% drop on Wall Street reflects broad negative sentiment in U.S. financial markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"054c7b2c3910": {
+"relevant": false
+},
+"89c500ddd09f": {
+"relevant": false
+},
+"6e9780a83b94": {
+"relevant": true,
+"why": "Federal Reserve interest rate hikes and warnings from Bank of America's CEO impact market and financial sector expectations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BAC",
+"dir": "neg"
+}
+]
+},
+"c01f17add252": {
+"relevant": true,
+"why": "Major US stock indexes tumbled sharply as persistent inflation pressured broader financial markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"c1289caee997": {
+"relevant": false
+},
+"93094966d60e": {
+"relevant": true,
+"why": "US stock markets experienced a sharp selloff across major indexes.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"c134b5b9d4a9": {
+"relevant": true,
+"why": "Federal Reserve monetary tightening to fight inflation threatens to disrupt the broader US equity rally.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"37dca56b4c32": {
+"relevant": true,
+"why": "US stocks dropped significantly following an interest rate hike by the Federal Reserve.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"8665fde470ae": {
+"relevant": true,
+"why": "The Dow plummeted over 1,500 points in a major selloff across US equity markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"caac29d6a189": {
+"relevant": true,
+"why": "Legislative delays on semiconductor export control measures impact US chipmakers and defense technology.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"d977f0e1a93a": {
+"relevant": true,
+"why": "Concerns over Federal Reserve interest rate hikes weigh on Wall Street sentiment despite banking sector wins.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"7f4d0c4416c0": {
+"relevant": false
+},
+"a18cdbd63b30": {
+"relevant": true,
+"why": "Wall Street commentary analyzes a widespread stock selloff affecting US equity markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"c2a7d116eb25": {
+"relevant": true,
+"why": "Proposed NYC legislation threatens to disrupt Amazon's local delivery logistics and increase operating costs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "AMZN",
+"dir": "neg"
+}
+]
+},
+"2146a408b771": {
+"relevant": true,
+"why": "Mounting operational risks highlighted in Nvidia's regulatory filing are dividing Wall Street sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"102fcbee150d": {
+"relevant": true,
+"why": "November CPI inflation came in at 3.7%, influenced by lower gasoline prices, impacting Fed policy outlook.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"d63febdc21a8": {
+"relevant": true,
+"why": "A data-center pause triggered a selloff across artificial intelligence and technology stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"2a26b5eb5bc4": {
+"relevant": true,
+"why": "US markets dropped amid renewed concerns over persistent economic inflation.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"6f48abceba41": {
+"relevant": true,
+"why": "Tech sector worries surrounding AI and expectations of further Fed rate hikes pushed Wall Street lower.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"0da4a3731c61": {
+"relevant": true,
+"why": "Wall Street indices dropped around 3% as persistent inflation fueled broad equity market losses.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"93ba40f260f8": {
+"relevant": false
+},
+"d100d0060dc0": {
+"relevant": false
+},
+"e645f49a1935": {
+"relevant": true,
+"why": "Competitive pressures from China and southern states threaten Michigan-based legacy US automakers.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "F",
+"dir": "neg"
+},
+{
+"sym": "GM",
+"dir": "neg"
+}
+]
+},
+"d3a043d0a78f": {
+"relevant": true,
+"why": "Analysis suggests AI adoption is displacing entry-level jobs, affecting the broader U.S. labor market and economy.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"44bb478d5eea": {
+"relevant": false
+},
+"a99ad5822bac": {
+"relevant": true,
+"why": "Technical breakdown of an S&P 500 equal-weight industrials ETF indicates broader weakness across industrial stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLI",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ae5d3d8f8861": {
+"relevant": true,
+"why": "Equal-weight energy ETF crossing below its 200-day moving average points to technical deterioration in the energy sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"338b08f3a0cf": {
+"relevant": false
+},
+"9b153cf6b916": {
+"relevant": true,
+"why": "Skydance formed an exclusive partnership with Lightstorm, expanding its content production pipeline.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SKYD",
+"dir": "pos"
+}
+]
+},
+"61e79324143b": {
+"relevant": true,
+"why": "IBM projects significant long-term quantum computing revenue, boosting its growth outlook in advanced technology.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IBM",
+"dir": "pos"
+}
+]
+},
+"691aa164113b": {
+"relevant": true,
+"why": "Market concerns that ongoing Fed tightening to fight inflation will derail the U.S. stock market rally.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"966389411795": {
+"relevant": false
+},
+"72cdbe7c2c63": {
+"relevant": true,
+"why": "Persistent inflation sparked a sharp selloff across major U.S. stock indexes.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"d64cc74739ff": {
+"relevant": true,
+"why": "Concerns over tech valuations and expectations of further interest rate hikes triggered a major Wall Street decline.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"8cf84c00a906": {
+"relevant": false
+},
+"3aebe9fdbf04": {
+"relevant": true,
+"why": "Rising federal budget deficits and debt service costs worsen the U.S. fiscal outlook and impact bond markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"6b1fa29ca601": {
+"relevant": true,
+"why": "Favorable adjustments to big bank capital requirements ease regulatory constraints on major Wall Street financial institutions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"5cf2003da088": {
+"relevant": false
+},
+"29f92a2b2be8": {
+"relevant": true,
+"why": "Amazon contracted Relativity Space to deploy next-generation satellites, advancing its Project Kuiper communications network.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AMZN",
+"dir": "pos"
+}
+]
+},
+"08e2ab9165da": {
+"relevant": false
+},
+"99dd469c4bc6": {
+"relevant": true,
+"why": "U.S. equities fell, dragged down by tech and industrial stocks following macroeconomic data that boosted rate-hike expectations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLI",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"df759a36288e": {
+"relevant": true,
+"why": "Dropping the megabill plan reduces the likelihood of a U.S. federal government shutdown, stabilizing market sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"88b34dbab68e": {
+"relevant": true,
+"why": "Major exchange operators Nasdaq and Cboe are expanding into tokenized securities, opening new trading avenues.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NDAQ",
+"dir": "pos"
+},
+{
+"sym": "CBOE",
+"dir": "pos"
+}
+]
 }
 }

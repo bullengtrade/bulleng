@@ -1,6 +1,85 @@
 {
-"updated": "2026-12-10T09:20+05:30",
+"updated": "2026-12-11T05:10+05:30",
 "items": [
+{
+"id": "ade41534719a",
+"title": "Sri Lanka stocks close down 0.17-pct, insurance sector leads turnover",
+"link": "https://economynext.com/sri-lanka-stocks-close-down-0-17-pct-insurance-sector-leads-turnover-292767/",
+"source": "EconomyNext",
+"published": "2026-12-10T15:23+05:30",
+"why": "Colombo shares closed slightly lower reflecting daily market sentiment, with heavy trading activity focused on insurance stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "INS",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+{
+"id": "2c68496e7376",
+"title": "Sri Lanka’s Janashakthi buys 25.44-pct stake in Amana Takaful for Rs2.2bn",
+"link": "https://economynext.com/sri-lankas-janashakthi-buys-25-44-pct-stake-in-amana-takaful-for-rs2-2bn-292702/",
+"source": "EconomyNext",
+"published": "2026-12-10T12:20+05:30",
+"why": "Janashakthi acquiring a significant stake in Amana Takaful signals consolidation and strategic investment within the listed insurance sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ATL.N0000",
+"dir": "pos"
+}
+]
+},
+{
+"id": "2ec3e1ed2713",
+"title": "India increases grant for Sri Lanka digital identity project to over Rs. 25 Bn",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGdjbXRPVGJjRm51SC1Ed2NubmFCd0xjT3dwdmIzbWE4VHVTakt2eWdxQzBncXZjX3d0dDRZekdKTDNSbjNlR3UzeU9uX0hJR2VUcmpVTDlqQmo0U3l3OW9UY0Y3b2RfUHpyX2N6akp0cVVuRkczTGxNRkhKU2VYbTMtWWdyem5SWWZRcmlib1lSX1lsN0tmWWQ3RE5jX0M0MnRBMDRtWjZrZFZuZW9kenJnYlk0dw?oc=5",
+"source": "Hiru News",
+"published": "2026-12-10T12:10+05:30",
+"why": "An increased grant of over 25 billion rupees from India bolsters Sri Lanka's fiscal position and foreign financing for public infrastructure.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+{
+"id": "a62376d5faee",
+"title": "Sri Lanka stocks close down on blue-chip drag",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOHNFRTloc0J2SVdJb0VEUUhWUXVLVTFxeHBWU056anFsRXJaZkNqd2FVbmM2TDhrSldFT0xRN1FBN2ZNalBFa1RkVnJLaUxnSVZVNW13LW91X3FfNl9NcnZiQ1FTZkdkVGdUU3pOZlJwV2VQckRqWVd5QXcyeTVXSDk1RQ?oc=5",
+"source": "EconomyNext",
+"published": "2026-12-10T10:12+05:30",
+"why": "Reports daily market performance and investor sentiment affecting the Colombo Stock Exchange.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+{
+"id": "fbf3eab16a09",
+"title": "Sri Lanka rupee at 333.10/15 to US dollar spot, bond yields steady to higher",
+"link": "https://economynext.com/sri-lanka-rupee-at-333-10-15-to-us-dollar-spot-bond-yields-steady-to-higher-292613/",
+"source": "EconomyNext",
+"published": "2026-12-10T09:49+05:30",
+"why": "Exchange rate movements and rising bond yields directly affect borrowing costs, financial sector asset valuations, and market liquidity.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+},
+{
+"code": "DF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
 {
 "id": "b193740416f4",
 "title": "CBSL relaxes regulatory sandbox entry rules to encourage fintech innovation in Sri Lanka",
@@ -1004,94 +1083,6 @@
 "source": "EconomyNext",
 "published": "2026-12-08T09:41+05:30",
 "why": "A 15 percent increase in tax revenues strengthens government fiscal stability and deficit reduction targets.",
-"impact": "pos",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "69c11d17ec14",
-"title": "Sri Lanka’s official reserve assets climb to US$ 7.25 billion in November",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQTc2V3FPNWV5MUwxbVpFaTJBWUFkX19EVFA4MFVYbmdvQWFreC1paS1MUjQxZWZPbzVtSzRZR1dFQmdSOEF6RmtIdl8zLS1IQ0pfMFA2bmdka01GWUVWczE4N2JpQmk1cXBOcGJhQ1NlUkhQaDVaQUpTV3BmVVQya0lRQWZ5LUxZVFpxWWRNcGhiVzNXQ0QtX2NyMUdqZHNIXzhDbVFnQjdzVW9FOGp5TGhna182Zw?oc=5",
-"source": "Hiru News",
-"published": "2026-12-08T09:01+05:30",
-"why": "Higher official reserve assets enhance foreign exchange liquidity and bolster rupee exchange rate stability.",
-"impact": "pos",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "f93774d8f4f2",
-"title": "Sri Lanka plans economic census as mineral policy faces implementation test",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTlUtX0p2TXpOTVJ6aVUyRExtUTlJd1lSRjBTTUNQdUVjMDlWZGNfMWZpQ1VfT2dOWGUyZ2Y1d2R4bmdsbkx3Ti11NFlzSTFzY3lmcW13V29sUi1iTWp0Sy1Gbmp4bEtuUFVkbDdSZjdBZEhMOUZHbmpVSkRNWHQ3VUNicFRYQ0s0NW5EMmRpdzV1WGgwdy11WmpPVDFZWXY1?oc=5",
-"source": "Sri Lanka Guardian",
-"published": "2026-12-08T07:02+05:30",
-"why": "Government plans for an economic census and challenges in mineral policy implementation affect economic data tracking and the mining sector.",
-"impact": "mixed",
-"sectors": [
-{
-"code": "MAT",
-"dir": "neg"
-}
-],
-"stocks": []
-},
-{
-"id": "1752082434bb",
-"title": "Sri Lanka stocks close down 0.38-pct on Dialog, Distilleries losses",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOG1xY2o1b3BjZ2lXRkdvVDMtSDN3U1ZmZ3BubFppTnVEaFNjWEVVenNKbnBLZWY5VWtFaE5kZ2hVRDdqZEVLYXU1NEc5cFh0cE5lMTZVdGhtX1gyeF81d3VYRi1HZ3E1NlI5d3RmUV84Q1FVZklOaDFXVmVsZFVSZ1hOTmhzWmZBb0hNeUVHWjlLZXdtb29kdGh3VzFIcE0?oc=5",
-"source": "EconomyNext",
-"published": "2026-12-08T03:26+05:30",
-"why": "Price drops in major listed firms Dialog Axiata and Distilleries dragged down overall CSE stock indices.",
-"impact": "neg",
-"sectors": [
-{
-"code": "TEL",
-"dir": "neg"
-},
-{
-"code": "FBT",
-"dir": "neg"
-}
-],
-"stocks": [
-{
-"sym": "DIAL.N0000",
-"dir": "neg"
-},
-{
-"sym": "DIST.N0000",
-"dir": "neg"
-}
-]
-},
-{
-"id": "178c7959e6f0",
-"title": "Sri Lanka risks scaring away graphite investors with abrupt value-addition rules, high costs: Harsha",
-"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYUNjQWJFUUEtbHpXdGhxNkV1Mll5VUJrRFhYMmp1dTBSNkZSbWhJNDJLZnlPMnFRRXRQYk5tWlZ5WkNWTWY1ci1FZE9VMmYtdDMycXdGSjY3U1VaQ2tENXByeThNbkxndDlsZklxV2xZcktKWEFxdWhYRERCcVBxVnVfQXhCZE9HcHQ4MXlQSG80WnZnUldPNU9tcTJYSzlOWFBPcnpEMEtuS0ZaZVZIU2xnUzZ2ZlBiOWhhcUZyMlEtUWhVY0VDOFJ3?oc=5",
-"source": "EconomyNext",
-"published": "2026-12-08T00:51+05:30",
-"why": "Policy uncertainty and high costs in the graphite sector could negatively affect investment and revenue for domestic graphite producers.",
-"impact": "neg",
-"sectors": [
-{
-"code": "MAT",
-"dir": "neg"
-}
-],
-"stocks": [
-{
-"sym": "BOGA.N0000",
-"dir": "neg"
-}
-]
-},
-{
-"id": "7a51cbbe2fa9",
-"title": "Sri Lanka Customs outperforms revenue goal for 11th successive month in November",
-"link": "https://economynext.com/sri-lanka-customs-outperforms-revenue-goal-for-11th-successive-month-in-november-292246/",
-"source": "EconomyNext",
-"published": "2026-12-07T18:03+05:30",
-"why": "Strong customs revenue collection boosts government revenue and helps lower fiscal deficit risks.",
 "impact": "pos",
 "sectors": [],
 "stocks": []
