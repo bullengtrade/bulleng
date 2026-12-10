@@ -24256,5 +24256,132 @@
 "ec2e72df3373": {
 "relevant": false,
 "v": 2
+},
+"b193740416f4": {
+"relevant": true,
+"v": 2,
+"why": "Relaxing sandbox rules encourages fintech innovation, potentially boosting digital banking and financial services efficiency.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+},
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b1173c48ba40": {
+"relevant": false,
+"v": 2
+},
+"7a5d1902377f": {
+"relevant": true,
+"v": 2,
+"why": "Implementing Sri Lanka's digital identity framework accelerates national digitalization, benefiting digital commerce, banking, and government efficiencies.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"001c6a74d8a9": {
+"relevant": true,
+"v": 2,
+"why": "Progress on Sri Lanka's digital identity project advances national digitalization, improving financial inclusion and economic formalization.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"19ed93bccb2b": {
+"relevant": true,
+"v": 2,
+"why": "Signing the digital identity agreement progresses Sri Lanka's e-governance infrastructure, enhancing efficiency across financial and digital services.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"049c5b7eb94e": {
+"relevant": true,
+"v": 2,
+"why": "Severe storm damage, evacuations, and landslide risks can disrupt local economic activity, agricultural output, and infrastructure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "INS",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"cef458e07315": {
+"relevant": false,
+"v": 2
+},
+"a2cb55094fc3": {
+"relevant": true,
+"v": 2,
+"why": "Movement in the exchange rate and steady bond yields directly influence interest rate expectations, import costs, and financial markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"3bc0fc99aafe": {
+"relevant": true,
+"v": 2,
+"why": "Severe cyclone threats can disrupt regional tourism, agriculture, and coastal operations, causing potential economic damage.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CS",
+"dir": "neg"
+},
+{
+"code": "INS",
+"dir": "neg"
+}
+],
+"stocks": []
 }
 }
