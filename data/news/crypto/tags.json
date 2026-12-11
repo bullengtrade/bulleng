@@ -125901,5 +125901,747 @@
 }
 ],
 "stocks": []
+},
+"c51e7eb4be66": {
+"relevant": true,
+"why": "Major exchange consolidation and M&A activity involving FalconX impacts market infrastructure and sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"a8d7f2c54e8e": {
+"relevant": false
+},
+"d62dc5060213": {
+"relevant": true,
+"why": "Federal Reserve monetary policy changes combined with price movements directly impact Dogecoin valuations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "meme-token",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "DOGE",
+"dir": "neg"
+}
+]
+},
+"ccbacd334983": {
+"relevant": true,
+"why": "Institutional tokenization initiatives in Abu Dhabi highlight growing real-world asset adoption amid market shifts.",
+"impact": "pos",
+"sectors": [
+{
+"code": "real-world-assets-rwa",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6cc57960192e": {
+"relevant": true,
+"why": "Central bank regulatory measures and asset inventories in the UAE impact regional crypto adoption and compliance.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"c8d3dd399263": {
+"relevant": true,
+"why": "Major financial institution target revisions and quantum concerns directly affect Bitcoin market valuations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"8c4f25d500db": {
+"relevant": true,
+"why": "Regulatory enforcement targeting unlicensed platforms impacts market integrity and compliance costs.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"39cfc2afdbd2": {
+"relevant": true,
+"why": "Layer-1 protocols upgrading for quantum resistance impacts long-term network security and relative valuations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HBAR",
+"dir": "pos"
+},
+{
+"sym": "SUI",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"f8fd1f2aac8b": {
+"relevant": false
+},
+"6e9701b09174": {
+"relevant": true,
+"why": "Macroeconomic pressure from the Fed and severe Bitcoin price drops dictate overall crypto market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"01d3c55da5bc": {
+"relevant": true,
+"why": "Macro inflation prints and dollar strength correlate directly with downward pressure on Bitcoin prices.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"15ae43e253d5": {
+"relevant": true,
+"why": "Significant market capitalization liquidations as Bitcoin drops below key price thresholds impact market liquidity.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"5f4a2af0b83d": {
+"relevant": true,
+"why": "Expansion of onchain perpetuals and Wall Street integration drive structural developments in decentralized finance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "decentralized-finance-defi",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"2d17c455a934": {
+"relevant": true,
+"why": "Technological upgrades regarding quantum resistance directly impact Bitcoin's underlying protocol security.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"c5bbc6cb8b8c": {
+"relevant": true,
+"why": "Bitcoin price movements and questions regarding macro market bottoms drive immediate retail and institutional trading.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"31945336ab8d": {
+"relevant": true,
+"why": "Broader market technical analysis provides key insights into Bitcoin price trends and exchange liquidity.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"784eeeb80b4d": {
+"relevant": true,
+"why": "Protocol-level cryptography updates affect the foundational security and adoption outlook for Bitcoin.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"d89f9aa9bc0d": {
+"relevant": true,
+"why": "Quantum threat discussions prompt planned protocol upgrades affecting crypto investment products and market stability.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0a21a9ab173c": {
+"relevant": true,
+"why": "Macroeconomic rate hikes and foreign exchange strength drive sell-offs across the cryptocurrency sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"194470ba1eda": {
+"relevant": true,
+"why": "Bitcoin ETFs recorded approximately 17,400 BTC in net inflows following a month of selling.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"3e46d7730d82": {
+"relevant": true,
+"why": "Argentina proposed financial reform legislation to permit cryptoassets as collateral for loan agreements.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"6a534e49f859": {
+"relevant": true,
+"why": "Major cryptocurrencies on Solana and Bitcoin experienced price drops.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "SOL",
+"dir": "neg"
+},
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"d6036b11fd37": {
+"relevant": true,
+"why": "Block accelerated post-quantum security developments while evaluating Bitcoin developer upgrade proposals.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0cbc22297fd2": {
+"relevant": true,
+"why": "Bitcoin dropped 7% during a selloff while Ether outperformed.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"27ef9ac537cd": {
+"relevant": false
+},
+"656e67a702e0": {
+"relevant": true,
+"why": "Bitcoin options open interest reached 126% relative to futures market open interest.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"7e2126ab8586": {
+"relevant": false
+},
+"50226bbb01e9": {
+"relevant": true,
+"why": "Ethereum scheduled its Glamsterdam network upgrade for January 26.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"ba37ea1f43c4": {
+"relevant": true,
+"why": "Ledger confirmed a Taproot vulnerability and advised users to move their Bitcoin.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"691fd4c57604": {
+"relevant": true,
+"why": "Bitcoin is approaching a record sequence of consecutive price losses.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"9c5e406d514b": {
+"relevant": true,
+"why": "CryptoQuant data shows Bitcoin ETFs added 17,400 BTC following net monthly redemptions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"04695e8a2688": {
+"relevant": true,
+"why": "Bitcoin leverage levels rebounded despite recent historic liquidations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"3b87bc02b216": {
+"relevant": true,
+"why": "TD Cowen reduced its 2027 Bitcoin price target following a market selloff driven by quantum concerns.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"157d96a2aaad": {
+"relevant": true,
+"why": "Market analysis examines whether Bitcoin has established a price bottom.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"4c9e4a17e3ed": {
+"relevant": false
+},
+"fa3f4e973f0b": {
+"relevant": false
+},
+"31dcdcdd1997": {
+"relevant": true,
+"why": "An expert stated that Bitcoin recovery depends on massive quantitative easing policy.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"002ee080fd1b": {
+"relevant": false
+},
+"fc889da9d85e": {
+"relevant": false
+},
+"e6e382f07594": {
+"relevant": false
+},
+"bf0e81233655": {
+"relevant": false
+},
+"d966812a2b4f": {
+"relevant": true,
+"why": "Robinhood reports a sharp decline in crypto trading volumes, indicating reduced retail market activity.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"52870a942e4a": {
+"relevant": true,
+"why": "Ledger identified a vulnerability in older Bitcoin app versions affecting Taproot users, posing security risks.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"efb0cf6f7e6e": {
+"relevant": true,
+"why": "Bitcoin ETFs face outflows while major altcoins benefit from substantial RWA growth.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "real-world-assets-rwa",
+"dir": "pos"
+},
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "SOL",
+"dir": "pos"
+},
+{
+"sym": "XRP",
+"dir": "pos"
+}
+]
+},
+"233ecc3d0012": {
+"relevant": true,
+"why": "Institutional crypto investment flows are analyzed in relation to broader US dollar liquidity conditions.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"7c2f73afa2ac": {
+"relevant": true,
+"why": "Ethereum roadmap maintains its upgrade schedule while shifting technical focus toward quantum resistance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"d105dee4baad": {
+"relevant": true,
+"why": "Bitcoin is trading significantly below its long-term trend during a broader market drawdown.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"d07a64b6b8e1": {
+"relevant": false
+},
+"c4090c77f0e8": {
+"relevant": true,
+"why": "Concerns over quantum computing threats to Satoshi's dormant Bitcoin fortune weigh on market sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"c5ed9d4f21ce": {
+"relevant": true,
+"why": "MicroStrategy shares drop heavily amid a broader Bitcoin market rout.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"679cda3e171b": {
+"relevant": true,
+"why": "Zcash implements post-quantum addresses on testnet and freezes older Sapling deposits.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "ZEC",
+"dir": "pos"
+}
+]
+},
+"e2fb6d484050": {
+"relevant": true,
+"why": "A large queue of 1.5 million ETH waiting to unstake signals potential selling pressure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"519357450ccc": {
+"relevant": true,
+"why": "Binance introduces tokenized stocks as margin collateral, expanding real-world asset utility on the exchange.",
+"impact": "pos",
+"sectors": [
+{
+"code": "real-world-assets-rwa",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BNB",
+"dir": "pos"
+}
+]
+},
+"960f870b0d26": {
+"relevant": true,
+"why": "Bitcoin hits oversold RSI levels while CoinShares dismisses quantum computing risks as overstated.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"cc0d4d9fb37b": {
+"relevant": true,
+"why": "Tony G Corp announced a corporate treasury purchase of Bitcoin.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"77c9ea87a345": {
+"relevant": false
+},
+"3df3bb80a90e": {
+"relevant": true,
+"why": "MetaMask launches stablecoin payment functionality in Brazil and the United States, boosting adoption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8436ef3cd6a2": {
+"relevant": false
+},
+"54b9eb2ba98a": {
+"relevant": true,
+"why": "Volatility Shares launched a 3x leveraged Bitcoin fund, expanding institutional investment products.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
 }
 }

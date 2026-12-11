@@ -24559,5 +24559,311 @@
 "7d54f47c0c2d": {
 "relevant": false,
 "v": 2
+},
+"85ae0688fa4a": {
+"relevant": false,
+"v": 2
+},
+"bf9ddd0af6d0": {
+"relevant": true,
+"v": 2,
+"why": "Potential policy or valuation issues regarding Sri Lanka's $1B mineral sand resources affect government revenues and materials sector prospects.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "MAT",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"a014e4c76dcd": {
+"relevant": true,
+"v": 2,
+"why": "Indian grant funding of Rs 25 billion boosts Sri Lanka's fiscal inflows and aids digital infrastructure modernization.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"b889530dc072": {
+"relevant": true,
+"v": 2,
+"why": "Plans to double direct taxes affect disposable income, corporate earnings, and overall fiscal policy stability.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"89207b37ed71": {
+"relevant": true,
+"v": 2,
+"why": "Expansion of the main international airport enhances tourism and trade infrastructure capacity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+},
+{
+"code": "TRP",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"81097e93a3b5": {
+"relevant": true,
+"v": 2,
+"why": "Positive CSE market performance led by banks signals improving investor sentiment in financial stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b098d53d2476": {
+"relevant": true,
+"v": 2,
+"why": "Yield caps on Treasury bills influence market interest rates, government borrowing costs, and banking yields.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9b4c1c077c32": {
+"relevant": true,
+"v": 2,
+"why": "A projected $1.5bn financing gap and yield management issues create risks for debt sustainability and interest rates.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+},
+{
+"code": "DF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"a25466033b45": {
+"relevant": false,
+"v": 2
+},
+"c96de5d4b3d4": {
+"relevant": true,
+"v": 2,
+"why": "Bilateral trade and investment MoUs can spur foreign capital inflows and expand export markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"e45c0205114b": {
+"relevant": true,
+"v": 2,
+"why": "Digital payment adoption rates reflect financial sector formalization and expansion opportunities for fintech and banking services.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ae16b4dc1839": {
+"relevant": false,
+"v": 2
+},
+"a4c08b42b117": {
+"relevant": false,
+"v": 2
+},
+"893849a040af": {
+"relevant": true,
+"v": 2,
+"why": "Treasury bill post-auction absorption reflects government funding dynamics and domestic liquidity conditions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e58ffd5c6a3c": {
+"relevant": true,
+"v": 2,
+"why": "Exterminators PLC's business expansion into facility management represents a new revenue stream for the listed company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CPS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "EXT.N0000",
+"dir": "pos"
+}
+]
+},
+"2894ab9149ad": {
+"relevant": true,
+"v": 2,
+"why": "Sunshine Holdings increases its controlling stake through a major Rs2.7bn transaction, expanding consolidated earnings potential.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "SUN.N0000",
+"dir": "pos"
+}
+]
+},
+"af70424e06ec": {
+"relevant": false,
+"v": 2
+},
+"e4ecdf74b7a7": {
+"relevant": true,
+"v": 2,
+"why": "Daily stock market uptick led by heavyweights Dialog and LOLC drives overall CSE indices.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TEL",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DIAL.N0000",
+"dir": "pos"
+},
+{
+"sym": "LOLC.N0000",
+"dir": "pos"
+}
+]
+},
+"433fa35eb6ce": {
+"relevant": false,
+"v": 2
+},
+"a43e9da9a44a": {
+"relevant": false,
+"v": 2
+},
+"c6d059a1e2a5": {
+"relevant": false,
+"v": 2
+},
+"fb951cf2c127": {
+"relevant": true,
+"v": 2,
+"why": "High taxes on maize and VAT on chicken elevate feed and production costs for listed poultry firms, impacting profitability.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FBT",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "GRAN.N0000",
+"dir": "neg"
+},
+{
+"sym": "BFL.N0000",
+"dir": "neg"
+},
+{
+"sym": "TAFL.N0000",
+"dir": "neg"
+}
+]
+},
+"d0411fef9948": {
+"relevant": true,
+"v": 2,
+"why": "A study highlighting the tobacco industry's Rs. 181 billion tax contribution underscores its vital role in government revenue and stability for CTC.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FBT",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CTC.N0000",
+"dir": "pos"
+}
+]
+},
+"682160341716": {
+"relevant": false,
+"v": 2
+},
+"d2489a1d75f6": {
+"relevant": false,
+"v": 2
+},
+"b3babe8434d1": {
+"relevant": false,
+"v": 2
+},
+"cddcc754ae57": {
+"relevant": true,
+"v": 2,
+"why": "A $15 million US grant to strengthen Sri Lanka's digital infrastructure provides non-repayable funding, benefiting domestic telecommunication and IT sectors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TEL",
+"dir": "pos"
+},
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SLTL.N0000",
+"dir": "pos"
+},
+{
+"sym": "DIAL.N0000",
+"dir": "pos"
+}
+]
 }
 }
