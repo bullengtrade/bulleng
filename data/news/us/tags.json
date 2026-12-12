@@ -89867,5 +89867,390 @@
 "impact": "neg",
 "sectors": [],
 "stocks": []
+},
+"dfb9cd7bbeaf": {
+"relevant": true,
+"why": "Warnings over AI valuations and record margin debt point to potential risks for the technology sector and broader markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"804c90a17e7b": {
+"relevant": true,
+"why": "Discussion of US economic growth pace and its underlying risks directly relates to macroeconomic performance and markets.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"753ea2046ad4": {
+"relevant": false
+},
+"1658f4e31d41": {
+"relevant": true,
+"why": "Warnings about AI risks to the financial system from a Fed official can impact the financial sector and regulatory expectations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"7f55f6614ffc": {
+"relevant": true,
+"why": "A reversal in oil prices drives disinflation expectations, potentially impacting energy stocks and broader market sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"fd2c90291724": {
+"relevant": false
+},
+"c7cb8616a46c": {
+"relevant": false
+},
+"4f547e1bc2bb": {
+"relevant": false
+},
+"6f8b9a14221a": {
+"relevant": true,
+"why": "Reports on Berkshire Hathaway's governance and potential activist exposure directly affect the company's stock.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BRK-B",
+"dir": "neg"
+}
+]
+},
+"3d17239c0895": {
+"relevant": true,
+"why": "Discussion of US tax policy and threats to market gains directly affects broader US equity market expectations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"1aad81d57a83": {
+"relevant": false
+},
+"720cd0ad061c": {
+"relevant": false
+},
+"91eefeaf888f": {
+"relevant": false
+},
+"1ba64a975568": {
+"relevant": true,
+"why": "Public sentiment regarding inflation and policy impacts broader consumer expectations and economic confidence.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"1114b67f2b46": {
+"relevant": true,
+"why": "Wall Street halts a sell-off due to falling oil prices and stabilizing tech shares, affecting equities broadly.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"64bb14765139": {
+"relevant": true,
+"why": "Amazon's robotics development efforts highlight long-term product innovation and technology prospects for the company.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AMZN",
+"dir": "pos"
+}
+]
+},
+"5eebbdf1736c": {
+"relevant": false
+},
+"6ae96eb7856a": {
+"relevant": false
+},
+"00536e3186ac": {
+"relevant": false
+},
+"969c7315b2e7": {
+"relevant": true,
+"why": "High market concentration within the S&P 500 poses systemic and diversification risks to US equity markets.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"1ec0c40a1fe1": {
+"relevant": false
+},
+"3940b2f90418": {
+"relevant": false
+},
+"2f28e94f8af9": {
+"relevant": false
+},
+"a34b1139c7b8": {
+"relevant": false
+},
+"b7d2a7056a2a": {
+"relevant": false
+},
+"89faac5d1dd1": {
+"relevant": false
+},
+"2c1ebc4ac9ce": {
+"relevant": false
+},
+"7ff63dbc4a7b": {
+"relevant": false
+},
+"77121481d48b": {
+"relevant": false
+},
+"90e82c3162ca": {
+"relevant": false
+},
+"543046316373": {
+"relevant": false
+},
+"40daced8e465": {
+"relevant": false
+},
+"af3a26b69f5b": {
+"relevant": false
+},
+"af65c2a3c56f": {
+"relevant": false
+},
+"b856933e4f32": {
+"relevant": true,
+"why": "The Federal Reserve raised interest rates and signaled further policy tightening, which increases borrowing costs across the economy.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"7299bba12fe1": {
+"relevant": false
+},
+"c90e18e8f28f": {
+"relevant": false
+},
+"00d874a7721f": {
+"relevant": false
+},
+"c14d509577b4": {
+"relevant": false
+},
+"5f54df7f1ae3": {
+"relevant": false
+},
+"db7c9d66116c": {
+"relevant": true,
+"why": "Wall Street recovered as falling oil prices and stabilizing tech/AI shares halted a global sell-off.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"2dd256fe3c9d": {
+"relevant": false
+},
+"d1b5699bf74c": {
+"relevant": true,
+"why": "US markets experienced a turbulent week driven by interest rate pressures and AI stock volatility.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"0c8a9badb544": {
+"relevant": true,
+"why": "CPI inflation data contributed to a weekly decline in the S&P 500 index.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"2069f53e8a17": {
+"relevant": false
+},
+"79c72e5c1339": {
+"relevant": true,
+"why": "Federal Reserve interest rate hikes pressured US financial markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"030de3e9548f": {
+"relevant": true,
+"why": "Senate approval of a funding bill prevents a federal government shutdown, reducing economic uncertainty.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"128985eabaf7": {
+"relevant": false
+},
+"3c0c9ccea26a": {
+"relevant": true,
+"why": "Hawkish Federal Reserve actions dampened investor sentiment on Wall Street.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"6835d4215fa2": {
+"relevant": true,
+"why": "US stock benchmarks climbed as tech selling paused and crude oil prices dropped.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"e5c51dfafbe9": {
+"relevant": false
+},
+"0987cd3fe079": {
+"relevant": false
+},
+"663fe07d25ba": {
+"relevant": false
+},
+"aa175b327972": {
+"relevant": true,
+"why": "SEC regulatory changes to short-selling disclosure rules impact US market trading practices and brokerages.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"aa1af4c15225": {
+"relevant": false
+},
+"d6db55069cf6": {
+"relevant": true,
+"why": "Federal Reserve monetary tightening and elevated financing costs are straining US market liquidity and stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"64676ba67570": {
+"relevant": true,
+"why": "Netflix secured US streaming rights to the World Cup, outbidding rivals Amazon and Fox.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+},
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NFLX",
+"dir": "pos"
+},
+{
+"sym": "AMZN",
+"dir": "neg"
+},
+{
+"sym": "FOXA",
+"dir": "neg"
+}
+]
+},
+"1525573b3d99": {
+"relevant": false
+},
+"757f96943b85": {
+"relevant": true,
+"why": "The S&P 500 closed below its 50-week moving average, indicating technical market weakness.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"75b85732de5b": {
+"relevant": true,
+"why": "A hawkish Federal Reserve stance is creating uncertainty across US commodity and financial markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLB",
+"dir": "pos"
+}
+],
+"stocks": []
 }
 }
