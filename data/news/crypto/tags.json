@@ -127309,5 +127309,653 @@
 "dir": "pos"
 }
 ]
+},
+"3baf454c94c7": {
+"relevant": false
+},
+"5100b357c7ec": {
+"relevant": false
+},
+"964f8aac60e2": {
+"relevant": true,
+"why": "Bitcoin rebounds slightly amid prevailing extreme market fear.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"aae0a39acaea": {
+"relevant": true,
+"why": "Reports on Russia's massive Tether usage heighten regulatory scrutiny and risks for stablecoins.",
+"impact": "neg",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "USDT",
+"dir": "neg"
+}
+]
+},
+"111a5685233b": {
+"relevant": false
+},
+"b4fbe747a464": {
+"relevant": true,
+"why": "Bitcoin whales sell off nearly $2B in assets, creating heavy selling pressure and market uncertainty.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"e6d3c55e42ed": {
+"relevant": true,
+"why": "Vitalik Buterin reaffirms commitment not to sell ETH and expresses confidence in Ethereum's cyber resilience.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"03e95dec00f8": {
+"relevant": false
+},
+"98e066eacfdd": {
+"relevant": true,
+"why": "Coinbase is upgrading cold wallet infrastructure to mitigate potential quantum computing security threats to Bitcoin.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"b1da13f6db78": {
+"relevant": false
+},
+"7eeb175f2a9e": {
+"relevant": true,
+"why": "South Korea grants regulatory approval to its first crypto OTC brokerage provider, boosting institutional adoption.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"a7df1450a146": {
+"relevant": true,
+"why": "Adam Back supports cryptography upgrades to protect Bitcoin from AI and quantum security risks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"eff410d6527d": {
+"relevant": true,
+"why": "Australian crypto app Bamboo halts user withdrawals, affecting 10,000 customers.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"ea86209e0335": {
+"relevant": false
+},
+"12fec5fc1714": {
+"relevant": false
+},
+"76ac70869fd1": {
+"relevant": true,
+"why": "Bitcoin developers are divided over proposals to upgrade the network against quantum computing risks.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0916f7739b70": {
+"relevant": false
+},
+"e431a24712de": {
+"relevant": false
+},
+"5380ef6099a7": {
+"relevant": true,
+"why": "A flaw affecting Ledger Taproot accounts triggers warnings for users to move their Bitcoin.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"ab931bfdfce0": {
+"relevant": true,
+"why": "Adam Back advocates for an upgrade to protect Bitcoin against emerging quantum and AI threats.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"fc08dd59c9fd": {
+"relevant": true,
+"why": "South Korea's regulatory clearance for institutional off-exchange crypto brokerage expands market access.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"18407090e002": {
+"relevant": true,
+"why": "A massive volume of ETH seeking to exit staking indicates potential upcoming sell pressure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"7521815eec37": {
+"relevant": true,
+"why": "Optimism from a major tech executive about Bitcoin's resilience against quantum threats supports market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"291a9a1feef5": {
+"relevant": false
+},
+"4a4dfeb3cc2e": {
+"relevant": true,
+"why": "Whale sell-offs amounting to nearly $2 billion are stalling Bitcoin's price momentum despite ETF inflows.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"e757c105b55a": {
+"relevant": false
+},
+"0b04170bf887": {
+"relevant": false
+},
+"2469b051ba27": {
+"relevant": true,
+"why": "A potential Labor Department rule enabling crypto in 401(k) retirement plans could drive substantial new capital inflows.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"e5b4ab6d3890": {
+"relevant": false
+},
+"5e7510edbd28": {
+"relevant": true,
+"why": "Ethereum's plan to implement post-quantum security by Q1 addresses long-term protocol security concerns.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"4560225b898a": {
+"relevant": false
+},
+"6d73c736b18c": {
+"relevant": true,
+"why": "Major Bitcoin miners selling BTC amid a sharp 50% price drop signals elevated market distress.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"175ceaf973ec": {
+"relevant": true,
+"why": "Quantum computing fears trigger extreme market panic, sending the fear index to record lows and BTC down.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"2c2dd1b1180c": {
+"relevant": true,
+"why": "Bitcoin ETFs broke a six-week outflow streak with $570M in inflows, while Ethereum funds faced continued outflows.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"f1b94afc8b17": {
+"relevant": true,
+"why": "Bitcoin experiencing a 45% crash alongside poor gold performance highlights broad asset declines.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"ba539f292ae7": {
+"relevant": true,
+"why": "Bearish outlook on BlackRock's Bitcoin ETF points to continuing losses for crypto investors.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"df699c009d13": {
+"relevant": true,
+"why": "Bitcoin struggles below $48K while Bitway and Pi Network show strong weekly performance.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "BTW",
+"dir": "pos"
+},
+{
+"sym": "PI",
+"dir": "pos"
+}
+]
+},
+"9debb0c0f7b4": {
+"relevant": true,
+"why": "Litecoin outperforms in market analysis while Bitcoin struggles with downward or stagnant price action.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "LTC",
+"dir": "pos"
+}
+]
+},
+"593cf9c9b035": {
+"relevant": false
+},
+"b67f0251f3c6": {
+"relevant": false
+},
+"f6088eac15c4": {
+"relevant": true,
+"why": "Bitcoin's MVRV metric indicates the average holder is currently at an unrealized loss, reflecting bearish market conditions.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"8b7779233095": {
+"relevant": false
+},
+"c7344554c392": {
+"relevant": true,
+"why": "Wall Street Bitcoin ETF holdings reached a record high before a sharp selloff, highlighting institutional positioning.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a3875ef4b8c0": {
+"relevant": false
+},
+"c17342b33167": {
+"relevant": true,
+"why": "Key Asian regulatory updates include national blockchain policies and potential crypto tax exemptions for family offices.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"85d1f26d9743": {
+"relevant": true,
+"why": "Major crypto exchanges are taking technical measures to safeguard Bitcoin assets against future quantum computing risks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0995143a90ac": {
+"relevant": false
+},
+"3a430790688b": {
+"relevant": false
+},
+"ce5c2ca6b677": {
+"relevant": false
+},
+"d68c68a55f83": {
+"relevant": true,
+"why": "Federal Reserve remarks reflect skepticism toward the decentralized finance sector and its founding vision.",
+"impact": "neg",
+"sectors": [
+{
+"code": "decentralized-finance-defi",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"9545b3a11ba4": {
+"relevant": true,
+"why": "Block's quantum security initiatives aim to bolster security for Bitcoin and digital payment infrastructures.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"d1c495898c0e": {
+"relevant": true,
+"why": "A Bitcoin staking protocol suffered a massive drop in TVL and deposits, signaling weakness in Bitcoin DeFi.",
+"impact": "neg",
+"sectors": [
+{
+"code": "decentralized-finance-defi",
+"dir": "neg"
+},
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"2056276b1c68": {
+"relevant": true,
+"why": "A developer warning regarding private key hack vulnerabilities raises security concerns for Bitcoin.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"0c28b4e31c39": {
+"relevant": true,
+"why": "Altcoin momentum has surged to a multi-year high while Bitcoin continues to lead weekly performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"cbba4042b3a5": {
+"relevant": true,
+"why": "Circle executive discusses regulatory legislation and the technical maturation of the stablecoin sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "USDC",
+"dir": "pos"
+}
+]
+},
+"6cefc13be33a": {
+"relevant": true,
+"why": "A newly launched leveraged Bitcoin ETF tumbled heavily on debut, highlighting high volatility and wipeout risks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"9df49cc1fb75": {
+"relevant": true,
+"why": "Coinbase is moving quickly to protect the majority of its stored crypto reserves against quantum computing threats.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"ad817b14d729": {
+"relevant": true,
+"why": "CoinShares reports massive stablecoin transaction volumes reaching $33 trillion alongside issuer reserve interest revenue.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4bf810f16c68": {
+"relevant": false
+},
+"adf49b5f77bc": {
+"relevant": false
 }
 }
