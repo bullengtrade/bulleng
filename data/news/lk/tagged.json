@@ -1,6 +1,100 @@
 {
-"updated": "2026-12-13T19:30+05:30",
+"updated": "2026-12-14T20:34+05:30",
 "items": [
+{
+"id": "1d3bced5f693",
+"title": "Sri Lanka parliament passes 2027 budget",
+"link": "https://economynext.com/sri-lanka-parliament-passes-2027-budget-293043/",
+"source": "EconomyNext",
+"published": "2026-12-14T19:09+05:30",
+"why": "The national budget sets fiscal policy, taxation, and government expenditure, directly impacting overall market liquidity and corporate earnings.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+{
+"id": "4af9df5572ee",
+"title": "Sri Lanka President backs Central Bank’s independence citing political interference",
+"link": "https://economynext.com/sri-lanka-president-backs-central-banks-independence-citing-political-interference-293033/",
+"source": "EconomyNext",
+"published": "2026-12-14T17:38+05:30",
+"why": "Central Bank independence ensures consistent monetary policy and inflation control, which stabilizes interest rates and investor confidence.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "COMB.N0000",
+"dir": "pos"
+},
+{
+"sym": "SAMP.N0000",
+"dir": "pos"
+}
+]
+},
+{
+"id": "f4eb5c15a89d",
+"title": "Sri Lanka’s 11-month worker remittances hit record high; up 1.4-pct in Nov",
+"link": "https://economynext.com/sri-lankas-11-month-worker-remittances-hit-record-high-up-1-4-pct-in-nov-293024/",
+"source": "EconomyNext",
+"published": "2026-12-14T14:13+05:30",
+"why": "Higher worker remittances boost foreign exchange reserves and consumer purchasing power, supporting retail and banking sectors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "RET",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HNB.N0000",
+"dir": "pos"
+},
+{
+"sym": "SINS.N0000",
+"dir": "pos"
+}
+]
+},
+{
+"id": "854dc63ab02f",
+"title": "New cranes at Hambantota strengthen Sri Lanka’s transhipment hub ambitions",
+"link": "https://www.lankabusinessonline.com/2026/12/14/new-cranes-at-hambantota-strengthen-sri-lankas-transhipment-hub-ambitions/",
+"source": "Lanka Business Online",
+"published": "2026-12-14T12:26+05:30",
+"why": "Improved port infrastructure enhances logistics and trade efficiency, directly benefiting transport and import-export operations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TRP",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HAYL.N0000",
+"dir": "pos"
+},
+{
+"sym": "JKH.N0000",
+"dir": "pos"
+}
+]
+},
 {
 "id": "da5758fef961",
 "title": "Sri Lanka poultry firm launches antibiotic-free chicken pledge",
@@ -1004,70 +1098,6 @@
 "dir": "pos"
 }
 ]
-},
-{
-"id": "c87e034fbf78",
-"title": "Sri Lanka signs Infosys deal to build national digital ID system",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWd6a1RobWpwX0NhcFBfaEhIb1FDWTBrZ0czbkZCWTdadDNYVjZMZHBpOGtOVHBzMFVuV0RuV0RJTTNjTmlvY1h6c09naU1SQ2pRTHJlMW5maWlucWhoN3o2b21Hdjhsdi1qdWtIQmN4aFJNdzF0aUptSEZKVU5ORlZRWm5ZeWhTOGtTOTZtejNoX3ZxamV1MXA2b1VJczVUN2RYVmJSdTF0LVFXX2lOSDZ1UVc?oc=5",
-"source": "Ceylon Daily News",
-"published": "2026-12-11T01:32+05:30",
-"why": "The national digital ID rollout advances public infrastructure modernization and government tech procurement.",
-"impact": "pos",
-"sectors": [
-{
-"code": "S&S",
-"dir": "pos"
-}
-],
-"stocks": []
-},
-{
-"id": "ade41534719a",
-"title": "Sri Lanka stocks close down 0.17-pct, insurance sector leads turnover",
-"link": "https://economynext.com/sri-lanka-stocks-close-down-0-17-pct-insurance-sector-leads-turnover-292767/",
-"source": "EconomyNext",
-"published": "2026-12-10T15:23+05:30",
-"why": "Colombo shares closed slightly lower reflecting daily market sentiment, with heavy trading activity focused on insurance stocks.",
-"impact": "neg",
-"sectors": [
-{
-"code": "INS",
-"dir": "neg"
-}
-],
-"stocks": []
-},
-{
-"id": "2c68496e7376",
-"title": "Sri Lanka’s Janashakthi buys 25.44-pct stake in Amana Takaful for Rs2.2bn",
-"link": "https://economynext.com/sri-lankas-janashakthi-buys-25-44-pct-stake-in-amana-takaful-for-rs2-2bn-292702/",
-"source": "EconomyNext",
-"published": "2026-12-10T12:20+05:30",
-"why": "Janashakthi acquiring a significant stake in Amana Takaful signals consolidation and strategic investment within the listed insurance sector.",
-"impact": "pos",
-"sectors": [
-{
-"code": "INS",
-"dir": "pos"
-}
-],
-"stocks": [
-{
-"sym": "ATL.N0000",
-"dir": "pos"
-}
-]
-},
-{
-"id": "2ec3e1ed2713",
-"title": "India increases grant for Sri Lanka digital identity project to over Rs. 25 Bn",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGdjbXRPVGJjRm51SC1Ed2NubmFCd0xjT3dwdmIzbWE4VHVTakt2eWdxQzBncXZjX3d0dDRZekdKTDNSbjNlR3UzeU9uX0hJR2VUcmpVTDlqQmo0U3l3OW9UY0Y3b2RfUHpyX2N6akp0cVVuRkczTGxNRkhKU2VYbTMtWWdyem5SWWZRcmlib1lSX1lsN0tmWWQ3RE5jX0M0MnRBMDRtWjZrZFZuZW9kenJnYlk0dw?oc=5",
-"source": "Hiru News",
-"published": "2026-12-10T12:10+05:30",
-"why": "An increased grant of over 25 billion rupees from India bolsters Sri Lanka's fiscal position and foreign financing for public infrastructure.",
-"impact": "pos",
-"sectors": [],
-"stocks": []
 }
 ]
 }

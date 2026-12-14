@@ -127957,5 +127957,719 @@
 },
 "adf49b5f77bc": {
 "relevant": false
+},
+"77e55592e0c7": {
+"relevant": false
+},
+"3d057549ec89": {
+"relevant": true,
+"why": "Market analysis of Bitcoin's price recovery timeline directly impacts investor sentiment and market expectations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"7f6271505943": {
+"relevant": true,
+"why": "Macroeconomic factors like Fed rate hikes are primary drivers of Bitcoin price volatility.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"09b8b2cd7da0": {
+"relevant": true,
+"why": "Corporate accumulation of Bitcoin signals institutional demand and affects circulating supply dynamics.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"9116195c5fa6": {
+"relevant": true,
+"why": "Broad market downturns driven by Bitcoin's performance are essential indicators for crypto market health.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"c644f31af455": {
+"relevant": true,
+"why": "Large-scale regional crypto adoption and investment data provide insight into market liquidity and regulatory interest.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"97de8f202aee": {
+"relevant": true,
+"why": "Security upgrades and infrastructure improvements like post-quantum migration are critical for long-term blockchain adoption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"b7e7414b47d4": {
+"relevant": true,
+"why": "Institutional trials of stablecoin payments indicate growing real-world adoption and utility.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c7c3e2bc9ccc": {
+"relevant": true,
+"why": "New payment gateways facilitating stablecoin settlement increase the utility and adoption of crypto assets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7d56e470b1a2": {
+"relevant": true,
+"why": "Infrastructure security updates are vital for maintaining trust and stability in Bitcoin's network.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"c80cd099f052": {
+"relevant": true,
+"why": "Macro-economic concerns regarding AI infrastructure debt impacting Bitcoin price action are relevant to market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"e4bd547dd87d": {
+"relevant": false
+},
+"ee14f19a4bc0": {
+"relevant": true,
+"why": "Continued institutional Bitcoin buying reinforces market support levels and supply scarcity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"c7c9dce9122a": {
+"relevant": true,
+"why": "General market analysis regarding Bitcoin price drivers is essential for crypto market participants.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"40143be72f51": {
+"relevant": true,
+"why": "Large-scale accumulation of Ethereum by a single entity significantly impacts market supply and price dynamics.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"91f82228ce63": {
+"relevant": true,
+"why": "Large outflows from Ethereum staking protocols can signal decreased network confidence and potential price volatility.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"99a75aab0c42": {
+"relevant": true,
+"why": "Stablecoin integration for remittances highlights practical blockchain adoption and utility in global finance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"5c8dec5af281": {
+"relevant": true,
+"why": "Corporate buybacks and accumulation of Bitcoin serve as a bullish signal for market liquidity and price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"2512da108ca7": {
+"relevant": true,
+"why": "Significant accumulation of Ethereum by institutional-scale entities affects market supply and investor sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"7f94c7d04483": {
+"relevant": true,
+"why": "Market analysis regarding Bitcoin's price trajectory and institutional outlook is highly relevant to crypto investors.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"8b46988070fc": {
+"relevant": true,
+"why": "The development of index-based bitcoin futures in Brazil expands institutional access and market infrastructure for cryptoassets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8da09789d3c0": {
+"relevant": true,
+"why": "MicroStrategy's continued large-scale accumulation of Bitcoin signals strong institutional confidence and reduces circulating supply.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8584de7ba1be": {
+"relevant": false
+},
+"da9f1f275b57": {
+"relevant": true,
+"why": "Continued institutional buying activity during price dips highlights ongoing demand for Bitcoin despite market volatility.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"36a974f0e7b7": {
+"relevant": true,
+"why": "The integration of Bitcoin into income-generating investment products reflects evolving financial adoption and institutional interest.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"fda19465e90e": {
+"relevant": false
+},
+"853ff46bcc59": {
+"relevant": true,
+"why": "New regulatory rules for bank-issued stablecoins impact the operational landscape and legitimacy of the stablecoin sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7b6ebf965b22": {
+"relevant": true,
+"why": "Shifts in exit strategies for crypto firms indicate changing market maturity and M&A trends within the industry.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"077053527d73": {
+"relevant": true,
+"why": "Rising security threats and record-breaking hacks pose significant risks to market stability and investor confidence.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"097804df689f": {
+"relevant": true,
+"why": "Suspension of withdrawals by a crypto platform raises liquidity concerns and potential contagion risks for users.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"d1aace981019": {
+"relevant": true,
+"why": "The challenging IPO environment for crypto firms suggests a trend toward consolidation and M&A activity in the sector.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"15faf8c6785b": {
+"relevant": false
+},
+"d08962c0bb0c": {
+"relevant": true,
+"why": "Data showing high stablecoin usage in swaps highlights their critical role as the primary liquidity layer in crypto markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"22c2e7623add": {
+"relevant": true,
+"why": "Government-led tokenization roadmaps represent significant progress in blockchain adoption for traditional financial securities.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"c492b5008532": {
+"relevant": true,
+"why": "Discussions regarding quantum security and privacy features directly impact the long-term value proposition of privacy-focused assets.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ZEC",
+"dir": "pos"
+}
+]
+},
+"629af041113f": {
+"relevant": true,
+"why": "Continued institutional accumulation of Bitcoin during price drops reinforces market support levels.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"c1482c416501": {
+"relevant": false
+},
+"f6f044f350a9": {
+"relevant": true,
+"why": "The launch of a new blockchain focused on private payments expands the utility and ecosystem of the BNB Chain.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BNB",
+"dir": "pos"
+}
+]
+},
+"a39476286296": {
+"relevant": true,
+"why": "Chainlink's integration with the Canton Network enhances the infrastructure for stablecoin assessment and institutional blockchain adoption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LINK",
+"dir": "pos"
+},
+{
+"sym": "CC",
+"dir": "pos"
+}
+]
+},
+"a0cb2886f319": {
+"relevant": true,
+"why": "The practical application of Bitcoin for business settlement demonstrates real-world adoption and utility beyond speculation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"7bed04ac98aa": {
+"relevant": true,
+"why": "MicroStrategy's continued accumulation of Bitcoin is a significant market signal for institutional adoption.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8dcfe54e9b61": {
+"relevant": true,
+"why": "Market price movements of Bitcoin are fundamental indicators for the broader crypto market.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"2e1096905cef": {
+"relevant": true,
+"why": "MicroStrategy's ongoing Bitcoin acquisition strategy remains a key driver for market sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"fae853aad464": {
+"relevant": false
+},
+"5b44c9e5a65d": {
+"relevant": true,
+"why": "MicroStrategy's purchase of Bitcoin is a notable institutional event that impacts market sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"16bef28ea125": {
+"relevant": true,
+"why": "MicroStrategy's continued Bitcoin buying despite paper losses highlights institutional commitment to the asset.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a96c1133d50d": {
+"relevant": false
+},
+"a5571655090e": {
+"relevant": true,
+"why": "MicroStrategy's acquisition of Bitcoin is a major market event influencing investor confidence.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5fa705a6d6f3": {
+"relevant": false
+},
+"8125650a604c": {
+"relevant": true,
+"why": "Vitalik Buterin's proposal regarding transaction reversals addresses core blockchain functionality and security.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"48bf0a87ec4e": {
+"relevant": true,
+"why": "Regulatory approval under MiCA for crypto services indicates increasing institutional adoption and compliance.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"7aef8ca7566c": {
+"relevant": true,
+"why": "Cross-border stablecoin testing between major financial institutions signals progress in blockchain adoption for payments.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"37da76dda3f9": {
+"relevant": false
+},
+"09be787cd3d3": {
+"relevant": false
+},
+"0eec5096f717": {
+"relevant": true,
+"why": "Changes in investor sentiment toward crypto ETFs can significantly impact market liquidity and price action.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"d3af8e00a27f": {
+"relevant": true,
+"why": "Government inquiries into stablecoins and tokenization represent significant regulatory developments for the crypto industry.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e59945de18cd": {
+"relevant": true,
+"why": "Security vulnerabilities in hardware wallets pose a direct risk to user assets and market confidence.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"ea6abcae8a87": {
+"relevant": true,
+"why": "The launch of new stablecoins on Ethereum expands the ecosystem and utility of the network.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"533a0116095e": {
+"relevant": true,
+"why": "On-chain metrics like realized price are key indicators used by market participants to gauge Bitcoin's valuation.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"cf26f2ce73e1": {
+"relevant": true,
+"why": "Concerns regarding AI-driven cryptography threats to Bitcoin are relevant to the long-term security and value proposition of the asset.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
 }
 }

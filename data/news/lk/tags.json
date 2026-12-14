@@ -25460,5 +25460,95 @@
 "dir": "neg"
 }
 ]
+},
+"1d3bced5f693": {
+"relevant": true,
+"v": 2,
+"why": "The national budget sets fiscal policy, taxation, and government expenditure, directly impacting overall market liquidity and corporate earnings.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"4af9df5572ee": {
+"relevant": true,
+"v": 2,
+"why": "Central Bank independence ensures consistent monetary policy and inflation control, which stabilizes interest rates and investor confidence.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "COMB.N0000",
+"dir": "pos"
+},
+{
+"sym": "SAMP.N0000",
+"dir": "pos"
+}
+]
+},
+"f4eb5c15a89d": {
+"relevant": true,
+"v": 2,
+"why": "Higher worker remittances boost foreign exchange reserves and consumer purchasing power, supporting retail and banking sectors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "RET",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HNB.N0000",
+"dir": "pos"
+},
+{
+"sym": "SINS.N0000",
+"dir": "pos"
+}
+]
+},
+"a6d6376850eb": {
+"relevant": false,
+"v": 2
+},
+"854dc63ab02f": {
+"relevant": true,
+"v": 2,
+"why": "Improved port infrastructure enhances logistics and trade efficiency, directly benefiting transport and import-export operations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TRP",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HAYL.N0000",
+"dir": "pos"
+},
+{
+"sym": "JKH.N0000",
+"dir": "pos"
+}
+]
+},
+"f6d8bde162e7": {
+"relevant": false,
+"v": 2
 }
 }

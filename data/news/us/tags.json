@@ -90612,5 +90612,610 @@
 }
 ],
 "stocks": []
+},
+"e209adefdac2": {
+"relevant": true,
+"why": "Performance of major US cinema stocks relative to the S&P 500 provides market sentiment and sector-specific economic data.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"510b6b5afd7b": {
+"relevant": false
+},
+"b8cb85def8a0": {
+"relevant": false
+},
+"cec796303167": {
+"relevant": true,
+"why": "Analysis of AI enterprise adoption and associated risks directly impacts investor sentiment toward major technology firms.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"fb41f5c66c79": {
+"relevant": true,
+"why": "Institutional price targets for the S&P 500 influence market expectations and investor behavior.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"519326cdb479": {
+"relevant": false
+},
+"4e2c2186b907": {
+"relevant": true,
+"why": "Daily market movements and recovery trends are essential information for US equity investors.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"d497756ce6e1": {
+"relevant": false
+},
+"a53ea867c7c2": {
+"relevant": true,
+"why": "Service outages at major tech companies can negatively impact stock prices and operational efficiency.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLC",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "META",
+"dir": "neg"
+},
+{
+"sym": "MSFT",
+"dir": "neg"
+}
+]
+},
+"4380c3542cf7": {
+"relevant": true,
+"why": "Lockup expirations create supply pressure on shares, directly affecting stock price performance.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"45597ca8d7f6": {
+"relevant": true,
+"why": "Projections regarding AI infrastructure spending ceilings impact capital expenditure expectations for the technology sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "JPM",
+"dir": "neg"
+}
+]
+},
+"5e97d04bef6d": {
+"relevant": true,
+"why": "Export controls and trade disputes involving critical semiconductor supply chains significantly impact US tech stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"fdecc546b927": {
+"relevant": true,
+"why": "Institutional earnings optimism for the S&P 500 provides a fundamental outlook for the US market.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"ad9a1d8f1b62": {
+"relevant": true,
+"why": "Potential leadership changes at a major consumer staples company are material events for shareholders.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLP",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "PEP",
+"dir": "pos"
+}
+]
+},
+"202a4ba091c4": {
+"relevant": false
+},
+"d84ba6a10bd1": {
+"relevant": false
+},
+"d1ad96b0c21f": {
+"relevant": false
+},
+"c0db89e05a35": {
+"relevant": true,
+"why": "Analyst calls on specific stocks provide actionable market information for investors.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLU",
+"dir": "pos"
+},
+{
+"code": "XLV",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DTE",
+"dir": "pos"
+},
+{
+"sym": "MDT",
+"dir": "pos"
+}
+]
+},
+"bc6b8ef8681f": {
+"relevant": true,
+"why": "Daily market focus on major US indices is fundamental for tracking economic and market health.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"0eb3b1ea94f4": {
+"relevant": true,
+"why": "Market futures and economic data expectations are primary drivers of daily US stock market activity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b51ebb62ff42": {
+"relevant": true,
+"why": "Investors are focusing on upcoming earnings reports from Micron and Oracle to gauge market direction.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "pos"
+},
+{
+"sym": "ORCL",
+"dir": "pos"
+}
+]
+},
+"eab9afdb0268": {
+"relevant": true,
+"why": "Treasury yield spreads are narrowing due to expectations of further interest rate hikes by the Federal Reserve.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"983236f2a9f3": {
+"relevant": false
+},
+"613540571617": {
+"relevant": true,
+"why": "Micron is projected to potentially exceed Nvidia's profit growth rate within the S&P 500.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "pos"
+},
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"03d02f73e14a": {
+"relevant": false
+},
+"165803f11857": {
+"relevant": true,
+"why": "New Federal Reserve rules provide capital relief for major Wall Street banks, potentially increasing their lending capacity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1ae323da9735": {
+"relevant": true,
+"why": "US equity markets are stabilizing and showing slight gains after a period of selling pressure.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"8dbae9a27fcc": {
+"relevant": false
+},
+"27c90b18cb23": {
+"relevant": true,
+"why": "A Federal Reserve official suggests the US economy can withstand higher interest rates, hinting at hawkish policy.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"1d69b084476a": {
+"relevant": true,
+"why": "Report highlights stocks experiencing significant price movement before the US market opens.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"54f496da5369": {
+"relevant": true,
+"why": "Analysis predicts a recession and bear market by 2027 driven by the bursting of an AI bubble.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"4d2d2565bd2c": {
+"relevant": true,
+"why": "Dow futures are rising as investors attempt to bounce back from concerns regarding AI sector financing.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0f87b7363b98": {
+"relevant": true,
+"why": "Major financial institutions issued new ratings and price targets for several large-cap US stocks.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLC",
+"dir": "pos"
+},
+{
+"code": "XLY",
+"dir": "pos"
+},
+{
+"code": "XLV",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+},
+{
+"sym": "META",
+"dir": "pos"
+},
+{
+"sym": "AMZN",
+"dir": "pos"
+},
+{
+"sym": "AAPL",
+"dir": "pos"
+},
+{
+"sym": "ABT",
+"dir": "pos"
+}
+]
+},
+"d9bf0c7a4903": {
+"relevant": true,
+"why": "US stock futures are gaining despite hints of renewed trade or geopolitical tensions.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"95eb8d1bb461": {
+"relevant": true,
+"why": "Current market patterns are showing similarities to the significant downturn seen in late 2018.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"6c33d3b87b0b": {
+"relevant": false
+},
+"db694cc9616f": {
+"relevant": true,
+"why": "Government policy or regulatory decisions in Washington are expected to be the primary driver for Nvidia's stock.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"227c048897b4": {
+"relevant": true,
+"why": "Comments from a potential Fed chair candidate have caused concern among stock market investors.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"b1ae474fe66b": {
+"relevant": true,
+"why": "An industry expert highlights that resilient consumer spending continues to support US economic growth.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+},
+{
+"code": "XLP",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4c494eb6d8a3": {
+"relevant": true,
+"why": "Goldman Sachs research indicates AI is primarily driving cost-cutting in back-office operations rather than improving investment performance.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+},
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GS",
+"dir": "pos"
+}
+]
+},
+"5285c0d5967b": {
+"relevant": true,
+"why": "Market outlooks from major financial institutions like Goldman Sachs are significant drivers of investor sentiment and share price movement.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"d53613680961": {
+"relevant": true,
+"why": "Market forecasts regarding the S&P 500 and tech sector valuations directly influence investor allocation and stock performance.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ce8a8af4d700": {
+"relevant": true,
+"why": "Analyst upgrades are key catalysts for stock price movement in the technology sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9962e545c35e": {
+"relevant": true,
+"why": "Service outages for major platforms like Meta can negatively impact user engagement and short-term share price performance.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLC",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "META",
+"dir": "neg"
+}
+]
+},
+"823a2898765d": {
+"relevant": true,
+"why": "Federal Reserve leadership and appointments are critical to monetary policy and market stability.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"d49ef1b76e5b": {
+"relevant": true,
+"why": "US market futures are a primary indicator of daily investor sentiment and expected market direction.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"44c8e3cc80a2": {
+"relevant": true,
+"why": "Central bank rate decisions are fundamental drivers of market volatility and asset pricing.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"53b49fd84c26": {
+"relevant": true,
+"why": "Performance analysis of a specific utility stock relative to the broader market is relevant to investors.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "EXC",
+"dir": "pos"
+}
+]
+},
+"bce07b3ebc81": {
+"relevant": true,
+"why": "Regulatory and political developments involving Federal Reserve officials can impact monetary policy expectations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"2b6f066ebc66": {
+"relevant": true,
+"why": "Sector-specific performance trends provide actionable insights for investors regarding market rotation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"69e85cc39669": {
+"relevant": true,
+"why": "Institutional price targets for the S&P 500 influence market expectations and investment strategies.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"0d593fd76858": {
+"relevant": true,
+"why": "Sector performance analysis helps investors identify market trends and relative strength.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"d3e2e178d0df": {
+"relevant": true,
+"why": "Market movement reports and specific stock performance updates are essential for active trading.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"0f9b4b9d12c7": {
+"relevant": false
+},
+"2add3658c7d5": {
+"relevant": true,
+"why": "Technical analysis of the S&P 500 provides insight into market trends and potential price action.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"6dae86da3d78": {
+"relevant": false
+},
+"0edf41c5d350": {
+"relevant": true,
+"why": "Technical analysis of major indices at critical levels is highly relevant to market participants.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"72269880eb9f": {
+"relevant": false
+},
+"f8623cb2a457": {
+"relevant": false
+},
+"7efbae6896f1": {
+"relevant": true,
+"why": "Large-scale divestment deals by major energy companies significantly impact their balance sheets and market valuation.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": []
 }
 }
