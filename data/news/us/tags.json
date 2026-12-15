@@ -91217,5 +91217,545 @@
 }
 ],
 "stocks": []
+},
+"20215f1e77ec": {
+"relevant": false
+},
+"aab4b61efa7b": {
+"relevant": true,
+"why": "Falling oil prices help lower inflation, easing pressure on the Federal Reserve and supporting U.S. stock markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"92241c68ae84": {
+"relevant": true,
+"why": "JPMorgan lowering its long-term S&P 500 target reflects a pessimistic outlook on U.S. equity market growth.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"fc54ea2e3f0c": {
+"relevant": true,
+"why": "The article discusses the historical market impact of Federal Reserve interest rate hikes on U.S. stocks.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"5da156a7ad11": {
+"relevant": true,
+"why": "Signals from New York Fed President Williams regarding future rate hikes directly influence U.S. monetary policy expectations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"924313c5f438": {
+"relevant": false
+},
+"6a31baf16d91": {
+"relevant": true,
+"why": "A slide in the S&P 500 is driving safe-haven demand into short-term U.S. Treasuries.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"4515bfa13ba3": {
+"relevant": true,
+"why": "Apple has begun shipping domestically manufactured Mac mini computers from Texas, impacting its supply chain and operations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AAPL",
+"dir": "pos"
+}
+]
+},
+"f6f342f06c61": {
+"relevant": true,
+"why": "Prediction markets indicate declining confidence in the S&P 500 ending the year with positive returns.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"42a5fba0e295": {
+"relevant": true,
+"why": "JPMorgan cut its S&P 500 target while endorsing Microsoft as a top stock recommendation.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MSFT",
+"dir": "pos"
+}
+]
+},
+"7b7830a32159": {
+"relevant": false
+},
+"87f1a711123b": {
+"relevant": false
+},
+"834785a6f199": {
+"relevant": true,
+"why": "High trading volume in key S&P 500 components indicates strong investor interest in prominent tech stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+},
+{
+"sym": "ORCL",
+"dir": "pos"
+},
+{
+"sym": "SNDK",
+"dir": "pos"
+}
+]
+},
+"07c42eb2a769": {
+"relevant": false
+},
+"061b6c78d2ae": {
+"relevant": true,
+"why": "JPMorgan reducing its S&P 500 price forecast signals institutional concern over broader stock market performance.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"45c75ba0e10d": {
+"relevant": false
+},
+"dfd0cc631cc0": {
+"relevant": true,
+"why": "Declining 10-year Treasury yields reflect investors fleeing an ongoing sell-off in U.S. equities.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"b5511113bc3c": {
+"relevant": false
+},
+"af3ffaa18118": {
+"relevant": true,
+"why": "Concerns over global debt levels are weighing negatively on the recovery of the U.S. housing market.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLRE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"c9e78d659218": {
+"relevant": true,
+"why": "Positive commentary regarding Intel's stock suggests potential upside for the semiconductor company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "INTC",
+"dir": "pos"
+}
+]
+},
+"519cb4830cb9": {
+"relevant": true,
+"why": "The S&P 500 is approaching the end of the year with modest gains after trading near record highs.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"f5fb3a63604c": {
+"relevant": true,
+"why": "U.S. stock indices wavered as major technology shares remained unstable following a prior sell-off.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ae145403402d": {
+"relevant": false
+},
+"8f0875f81e02": {
+"relevant": true,
+"why": "Oracle shares jumped 10% after analysts praised the company's strong quarterly earnings momentum.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ORCL",
+"dir": "pos"
+}
+]
+},
+"e21fc302ff9e": {
+"relevant": false
+},
+"b99726ffafaa": {
+"relevant": false
+},
+"38792bfd35d0": {
+"relevant": true,
+"why": "The S&P 500 rose following positive earnings from Oracle and mixed U.S. producer price index data.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ORCL",
+"dir": "pos"
+}
+]
+},
+"e3c96221a78b": {
+"relevant": true,
+"why": "Bank of America highlighted upside potential for Disney stock despite its performance matching the S&P 500.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DIS",
+"dir": "pos"
+}
+]
+},
+"6de56a19a874": {
+"relevant": true,
+"why": "The S&P 500 dropped as losses in banking and energy stocks offset gains in technology and Oracle.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+},
+{
+"code": "XLE",
+"dir": "neg"
+},
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ORCL",
+"dir": "pos"
+}
+]
+},
+"d8be48afa215": {
+"relevant": false
+},
+"e9d08dc1b474": {
+"relevant": true,
+"why": "Federal Reserve official John Williams signaled that further U.S. interest rate hikes remain likely.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"3b32c415bf6c": {
+"relevant": true,
+"why": "Tesla shares advanced after the automaker secured European Union regulatory approval for its driver-assist software.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "TSLA",
+"dir": "pos"
+}
+]
+},
+"4081a7fa8e21": {
+"relevant": true,
+"why": "U.S. producer price data heightened Wall Street concerns over sustained high interest rates.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"6aa7cda7d2e2": {
+"relevant": true,
+"why": "U.S. gasoline prices fell to multi-month lows, offering relief to consumers despite remaining elevated.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ec51a24f7660": {
+"relevant": false
+},
+"e4ea84343c8a": {
+"relevant": true,
+"why": "Declines in banking and energy shares pulled the S&P 500 down despite advances in tech stock Oracle.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+},
+{
+"code": "XLE",
+"dir": "neg"
+},
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ORCL",
+"dir": "pos"
+}
+]
+},
+"3dafd40fcb2d": {
+"relevant": false
+},
+"11a245f7dff4": {
+"relevant": false
+},
+"fbe1ca41be70": {
+"relevant": true,
+"why": "Principal Financial restored retirement account services following nearly two weeks of system outages.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "PFG",
+"dir": "pos"
+}
+]
+},
+"ecdaba60e5c6": {
+"relevant": false
+},
+"58ca7203304a": {
+"relevant": false
+},
+"4a0f38ccce09": {
+"relevant": true,
+"why": "Congressional scrutiny over DoorDash's proposed merger creates regulatory uncertainty for the company.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "DASH",
+"dir": "neg"
+}
+]
+},
+"58344244ac71": {
+"relevant": true,
+"why": "Hotter-than-expected core wholesale inflation weighed on markets despite Oracle's earnings-driven stock gains.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ORCL",
+"dir": "pos"
+}
+]
+},
+"bd29408ad08a": {
+"relevant": false
+},
+"f20b98786896": {
+"relevant": false
+},
+"c7d5c42f0aaf": {
+"relevant": false
+},
+"fac010079f25": {
+"relevant": false
+},
+"08e38d85d76f": {
+"relevant": false
+},
+"aa819c23b833": {
+"relevant": true,
+"why": "General Motors promoted key executives amid speculation regarding chief executive officer succession.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GM",
+"dir": "pos"
+}
+]
+},
+"c94fc99b5aa8": {
+"relevant": true,
+"why": "The Lakers accused Charter Communications of potential theft amid threats to terminate their local television agreement.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLC",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "CHTR",
+"dir": "neg"
+}
+]
+},
+"7a2a3aaf3eba": {
+"relevant": false
+},
+"95bd55eb41ff": {
+"relevant": true,
+"why": "Strong artificial intelligence indicators from Oracle boosted its outlook despite broader U.S. stock market declines.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ORCL",
+"dir": "pos"
+}
+]
+},
+"f0ab4939b6db": {
+"relevant": false
+},
+"cf22f34d065e": {
+"relevant": true,
+"why": "Coinbase expanded its trading offerings by launching fifty-seven U.S. stock perpetual futures contracts.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "COIN",
+"dir": "pos"
+}
+]
+},
+"dcf82625b148": {
+"relevant": false
+},
+"3039d88e27d6": {
+"relevant": false
+},
+"bd2d8a87d2b9": {
+"relevant": false
+},
+"cac05d5cd10b": {
+"relevant": false
+},
+"026bf4ea2f69": {
+"relevant": true,
+"why": "U.S. equity markets fluctuated as losses in banking and healthcare stocks countered gains in technology shares and Oracle.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLF",
+"dir": "neg"
+},
+{
+"code": "XLV",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ORCL",
+"dir": "pos"
+}
+]
+},
+"1f783dac156f": {
+"relevant": false
 }
 }

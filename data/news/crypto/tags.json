@@ -128671,5 +128671,759 @@
 "dir": "pos"
 }
 ]
+},
+"6a6758b21c54": {
+"relevant": true,
+"why": "Gemini potentially selling Bitcoin due to plunging share prices creates downward pressure on the asset.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"6e490996a835": {
+"relevant": false
+},
+"1e9b77b23820": {
+"relevant": false
+},
+"801c63506d12": {
+"relevant": false
+},
+"80d6f2e81e2d": {
+"relevant": true,
+"why": "Bitcoin falling below $45,000 reflects ongoing weakness across the cryptocurrency market.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"df7ea27f4d58": {
+"relevant": true,
+"why": "A surging U.S. dollar is pushing down prices for major cryptocurrencies like Bitcoin and Ethereum.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"913f7199a281": {
+"relevant": false
+},
+"3a5164509c93": {
+"relevant": true,
+"why": "Rising U.S. interest rate expectations are dampening investor sentiment and triggering a broad crypto market selloff.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"bb4b1de8326c": {
+"relevant": true,
+"why": "Retail crypto purchases reached a three-month high even as Bitcoin experienced a steep 22.6% price drop.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5b123f6439d5": {
+"relevant": true,
+"why": "Ethereum is testing faster staking exits as $2 billion in ETH awaits withdrawal, raising potential sell-pressure concerns.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"8270987e30d3": {
+"relevant": true,
+"why": "Bitcoin losses are deepening as traders cluster buy orders near the $40,000 support level.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"a21f47dd01ae": {
+"relevant": true,
+"why": "Glassnode warns of a potential market crash retest despite buyers placing $250 million in orders near $40,000.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"baa8ca4d35b5": {
+"relevant": true,
+"why": "Bitcoin remains in a bearish trend as traders monitor price action for signs of a potential reversal.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"afc6e6d206fc": {
+"relevant": true,
+"why": "The OCC has set a five-week deadline for stablecoin issuers to seek regulatory relief under the GENIUS Act.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1c157ea9cae6": {
+"relevant": true,
+"why": "Falling Bitcoin prices below $45,000 triggered a sharp drop in crypto-related equity shares like Coinbase.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"93864175f242": {
+"relevant": true,
+"why": "MicroStrategy faces $25 billion in unrealized losses on its Bitcoin holdings as market prices decline.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"578cfd9a5702": {
+"relevant": true,
+"why": "Bitcoin struggles to maintain $45,000 following $349 million in long position liquidations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"fe82fc195a53": {
+"relevant": true,
+"why": "Upcoming U.S. stablecoin regulations may push issuers like Circle to back their tokens primarily with U.S. Treasuries.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "USDC",
+"dir": "pos"
+}
+]
+},
+"3e080791ba6a": {
+"relevant": true,
+"why": "Concerns over Strategy overissuing stock to finance Bitcoin purchases create market uncertainty.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"b136594c5dc8": {
+"relevant": true,
+"why": "The unwinding of Bitcoin ETF trades is driving prices lower toward major buy orders at $40,000.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"024deb901d4d": {
+"relevant": true,
+"why": "Record high daily realized losses of $5.15 billion reflect intense market capitulation and selling pressure on Bitcoin.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"8295d31a7f7d": {
+"relevant": true,
+"why": "Canada's tax agency rules for 2026 provide regulatory clarity on taxing crypto capital gains versus business income.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"d2f65cf9e208": {
+"relevant": false
+},
+"8691ec459e11": {
+"relevant": true,
+"why": "US producer price data alongside Bitcoin dropping to $44,000 underscores macroeconomic pressure on crypto assets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"0068beaead0f": {
+"relevant": false
+},
+"ea0f7cc328d4": {
+"relevant": true,
+"why": "SEC regulatory relief granted to WisdomTree opens up the traditional ETF market for blockchain asset tokenization.",
+"impact": "pos",
+"sectors": [
+{
+"code": "real-world-assets-rwa",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"41c83e2cc87d": {
+"relevant": true,
+"why": "Google Cloud shutting down its blockchain node services reduces institutional cloud infrastructure support for networks.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"3254a0ee5ee0": {
+"relevant": true,
+"why": "A proposed quantum upgrade framework aims to enhance Bitcoin's long-term network security against quantum computing threats.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"fe54e3fb0c0a": {
+"relevant": true,
+"why": "U.S. Senate scrutiny over World Liberty Financial introduces regulatory and political pressure on the crypto project.",
+"impact": "neg",
+"sectors": [
+{
+"code": "decentralized-finance-defi",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"d7d590fa8ed3": {
+"relevant": true,
+"why": "Coinbase setting quantum-resistant targets for Bitcoin custody improves long-term security expectations for institutional holdings.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"61c229d2a917": {
+"relevant": true,
+"why": "Bitcoin falling 64% from its peak toward the $40,000 support level signals ongoing bearish momentum.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"e932ff9ca6a7": {
+"relevant": true,
+"why": "Marex releasing an outlook report on digital asset integration highlights ongoing institutional interest in crypto markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"67f127671c05": {
+"relevant": true,
+"why": "Bitcoin declining 64% from its all-time high reflects persistent downward market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"cfff24565778": {
+"relevant": true,
+"why": "Coinbase issuing a warning over potential AI threats to Bitcoin highlights security risks to the network.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"44e3fd7c241d": {
+"relevant": true,
+"why": "Bitcoin dropping below $45,000 signals weakening risk appetite across global financial and crypto markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"e6af6f916ed0": {
+"relevant": true,
+"why": "Gemini potentially selling Bitcoin to satisfy yield product redemptions introduces direct sell pressure on the market.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"19b0a17e789d": {
+"relevant": true,
+"why": "On-chain data revealing $250 million in buy orders around $40,000 suggests strong price support for Bitcoin.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"83908ddd099b": {
+"relevant": true,
+"why": "Total crypto hack losses reaching $9.62 billion highlight severe security vulnerabilities impacting market confidence.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"8cc73a55d3c3": {
+"relevant": false
+},
+"8cab048e6636": {
+"relevant": true,
+"why": "OCC opening applications for stablecoin issuers marks progress in establishing formal regulatory frameworks for stablecoins.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"730ed772ad2e": {
+"relevant": true,
+"why": "Bitcoin's price fall below $45,000 is analyzed through market liquidation data.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"de60991c4831": {
+"relevant": true,
+"why": "Market analysis examines whether Bitcoin is approaching a bottom following recent price drops.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"03132007bad1": {
+"relevant": true,
+"why": "Better Markets argues the CFTC lacks authority to self-grant regulatory power over spot crypto transactions.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"4b6a0916d4e4": {
+"relevant": true,
+"why": "Strategy's stock decline during a Bitcoin bear market places pressure on its cryptocurrency reserve model.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"f0734e4404ee": {
+"relevant": true,
+"why": "Flawed digital signatures allowed researchers to recover private keys holding 103 Bitcoin across Taproot addresses.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"45876d694fb2": {
+"relevant": true,
+"why": "Hong Kong extended tax exemptions for funds to cover cryptoassets starting April 2025.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"70b5d421f1be": {
+"relevant": true,
+"why": "The proportion of Bitcoin supply held at a loss hit an 11-year high as prices erased gains.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"34ffc6d282b7": {
+"relevant": false
+},
+"c8e20bbfb343": {
+"relevant": true,
+"why": "The Bank of England finalized stablecoin rules featuring a \u00a340 billion issuance cap.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6010346dd541": {
+"relevant": true,
+"why": "Kraken launched a new service allowing users to borrow USDC collateralized by Bitcoin.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+},
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "USDC",
+"dir": "pos"
+}
+]
+},
+"a85c8bbe6543": {
+"relevant": true,
+"why": "Bitcoin hovering near $45,000 is seen as a key indicator for wider risk assets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"9d4c31d5ab2a": {
+"relevant": true,
+"why": "A crypto market maker indicates Bitcoin needs a weekly close above $51,600 to confirm a bullish trend.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"75efa96b833b": {
+"relevant": false
+},
+"73a2ef7abe02": {
+"relevant": true,
+"why": "ESMA warned European consumers to verify the authorization status of cryptocurrency service providers.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"082082738279": {
+"relevant": true,
+"why": "The Bank of England maintained a \u00a340 billion cap on stablecoin issuance in its final framework.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"aff7de35a87e": {
+"relevant": false
+},
+"a4ab5c49eeca": {
+"relevant": true,
+"why": "Bitcoin spot ETFs recorded $293 million in daily net outflows, totaling $532 million over three days.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"fab9e42fbe24": {
+"relevant": false
+},
+"1a06e956175f": {
+"relevant": false
+},
+"bba0f76dc90c": {
+"relevant": true,
+"why": "The article outlines methods for UK investors to hold exposure to Bitcoin by 2027.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
 }
 }

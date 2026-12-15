@@ -72135,5 +72135,494 @@
 }
 ],
 "stocks": []
+},
+"2f3ec81c9c5c": {
+"relevant": true,
+"why": "The FTSE 100 index fell significantly due to declines in banking and oil sector shares.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+},
+{
+"code": "ENER",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ed1f8e894ed8": {
+"relevant": false
+},
+"da32d043ba7c": {
+"relevant": true,
+"why": "BP announced plans to refocus on fossil fuel production based on long-term demand projections.",
+"impact": "pos",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BP",
+"dir": "pos"
+}
+]
+},
+"a722bdeea361": {
+"relevant": false
+},
+"668fc234fd6f": {
+"relevant": false
+},
+"33396c6cfe0b": {
+"relevant": false
+},
+"a9622c674c94": {
+"relevant": false
+},
+"7bc06fa42bc0": {
+"relevant": true,
+"why": "The FTSE 100 closed lower following losses in banking and energy stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+},
+{
+"code": "ENER",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ef7fc886b363": {
+"relevant": true,
+"why": "Banking and energy majors pulled the UK's main stock index downward.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+},
+{
+"code": "ENER",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"060c7ef22078": {
+"relevant": false
+},
+"c10e8180ce13": {
+"relevant": true,
+"why": "The FTSE 100 fell over one percent as investors anticipated an upcoming UK interest rate decision.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"5b980d20a9c6": {
+"relevant": false
+},
+"d3b566056592": {
+"relevant": false
+},
+"47a9fd324a50": {
+"relevant": false
+},
+"cfcab7c17292": {
+"relevant": true,
+"why": "The FTSE 100 retreated alongside regulatory changes regarding the UK motor finance scheme.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"56a225c4cc6b": {
+"relevant": false
+},
+"b1b18ac974db": {
+"relevant": false
+},
+"54a2195bf399": {
+"relevant": false
+},
+"ea563dc0033a": {
+"relevant": true,
+"why": "UK inflation is projected to reach a new annual high, worsening pressure on households.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"7b6ad599b57f": {
+"relevant": true,
+"why": "Sainsbury's suffered a cyber-attack that compromised customer personal data.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CS",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "SBRY",
+"dir": "neg"
+}
+]
+},
+"ec33e6314285": {
+"relevant": true,
+"why": "The FCA scrapping its car finance compensation scheme reduces major liability risks and potential payout costs for UK banks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LLOY",
+"dir": "pos"
+}
+]
+},
+"c8e20bbfb343": {
+"relevant": false
+},
+"711232ec7828": {
+"relevant": true,
+"why": "Tightening consumer budgets and reduced festive spending highlight broader economic pressures impacting the UK retail sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+},
+{
+"code": "CS",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"44e4f28d6946": {
+"relevant": false
+},
+"227492a0652f": {
+"relevant": true,
+"why": "Uncertainty surrounding the Bank of England's rate decision directly influences UK borrowing costs, currency, and stock markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e8a217bfc644": {
+"relevant": true,
+"why": "Scrapping the mis-sold car finance compensation scheme relieves UK lenders of massive anticipated financial redress liabilities.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LLOY",
+"dir": "pos"
+}
+]
+},
+"79c8da3954fc": {
+"relevant": false
+},
+"082082738279": {
+"relevant": false
+},
+"e9cc1e6d4969": {
+"relevant": false
+},
+"de7934a6a0c5": {
+"relevant": false
+},
+"e6a5eb13f650": {
+"relevant": false
+},
+"cbc126dd5e92": {
+"relevant": false
+},
+"3a7f0a575ace": {
+"relevant": false
+},
+"ae225af91428": {
+"relevant": true,
+"why": "UK-listed Bloomsbury reported higher profits and raised its dividend, supporting its share price outlook.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"68ef720fe8fd": {
+"relevant": true,
+"why": "UK consumer goods firm PZ Cussons announced revenue growth and a dividend increase, signaling solid performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b210c1f092d5": {
+"relevant": true,
+"why": "UK-listed mobile payment provider Boku posted strong revenue growth driven by digital wallet expansion.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"3312378852b1": {
+"relevant": true,
+"why": "Spirax reported improving business momentum and lower net debt, backing its full-year earnings targets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SPX",
+"dir": "pos"
+}
+]
+},
+"f89c1099651c": {
+"relevant": true,
+"why": "UK electronics manufacturer discoverIE achieved record half-year results and order book growth, lifting its earnings outlook.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b22cef0e6b7d": {
+"relevant": true,
+"why": "Axing the car finance redress scheme removes significant regulatory and financial uncertainty for UK banking providers.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LLOY",
+"dir": "pos"
+}
+]
+},
+"507b12ff4b66": {
+"relevant": false
+},
+"7b4dd7303003": {
+"relevant": false
+},
+"9136a074299f": {
+"relevant": true,
+"why": "The Bank of England finalized regulatory rules and a \u00a340 billion cap for sterling stablecoins, establishing guidelines for the UK financial sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f8d3263e0a1e": {
+"relevant": true,
+"why": "Growing doubts over Bank of England interest rate increases influence UK economic sentiment and market expectations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+},
+{
+"code": "RE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"18b937f6834e": {
+"relevant": true,
+"why": "Ofwat ordering water companies to cut bills negatively impacts financial returns for UK listed utilities like Severn Trent and United Utilities.",
+"impact": "neg",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "SVT",
+"dir": "neg"
+},
+{
+"sym": "UU",
+"dir": "neg"
+}
+]
+},
+"7afb6527d619": {
+"relevant": true,
+"why": "Government plans to reduce electric vehicle sales targets affect regulatory strategy and the UK consumer auto market.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e9934961254b": {
+"relevant": false
+},
+"fc33f7d37454": {
+"relevant": true,
+"why": "A data breach at Sainsbury's poses reputational and operational risks to the UK supermarket operator.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CS",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "SBRY",
+"dir": "neg"
+}
+]
+},
+"90d401ba2650": {
+"relevant": true,
+"why": "The Bank of England finalized regulatory rules for sterling stablecoins, setting new standards for the UK financial sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ce79d89f6614": {
+"relevant": true,
+"why": "Expectations that UK jobs data will not prevent a Bank of England rate hike affect borrowing costs and market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+},
+{
+"code": "RE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"e348931df708": {
+"relevant": true,
+"why": "Evidence of a weakening UK labor market drove a decline in the FTSE 100 index.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"ca30c7fb66ff": {
+"relevant": false
+},
+"3a34ef36c693": {
+"relevant": false
+},
+"1c1c71330176": {
+"relevant": false
+},
+"e50c55b33282": {
+"relevant": false
+},
+"7f2d01384082": {
+"relevant": false
+},
+"92e719bc358d": {
+"relevant": false
+},
+"3518fd4f5a26": {
+"relevant": false
+},
+"458121dcf228": {
+"relevant": true,
+"why": "Nomura forecasting three more Bank of England rate hikes impacts expectations for UK borrowing costs and financial markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+},
+{
+"code": "RE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"df80747882d5": {
+"relevant": true,
+"why": "The Bank of England published its final policy statement for sterling systemic stablecoins, establishing UK financial regulations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"aaa4079d3688": {
+"relevant": false
 }
 }
