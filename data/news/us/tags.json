@@ -92171,5 +92171,567 @@
 },
 "e192e5aba4ad": {
 "relevant": false
+},
+"032fb4e10449": {
+"relevant": false
+},
+"538b444a5534": {
+"relevant": true,
+"why": "Broad U.S. market rally led by AI semiconductor stocks drives strong equities performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0105740e044c": {
+"relevant": false
+},
+"8430874e49bb": {
+"relevant": false
+},
+"25557b6f448d": {
+"relevant": true,
+"why": "A trading platform outage at Charles Schwab negatively impacts operations and customer trust.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "SCHW",
+"dir": "neg"
+}
+]
+},
+"6aa1d4ca8c27": {
+"relevant": false
+},
+"e59d80239888": {
+"relevant": false
+},
+"9a2c216047a1": {
+"relevant": true,
+"why": "The S&P 500 heading for a rare fourth consecutive monthly loss indicates broad U.S. market weakness.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"4581e4949663": {
+"relevant": true,
+"why": "Apple agreed to an $8.5 billion memory deal with Micron, directly boosting Micron's business.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AAPL",
+"dir": "pos"
+},
+{
+"sym": "MU",
+"dir": "pos"
+}
+]
+},
+"e4419e5c69f4": {
+"relevant": false
+},
+"dba3382297d2": {
+"relevant": false
+},
+"f39b2f4220c5": {
+"relevant": true,
+"why": "Treasury yields rose as prices pulled back sharply alongside a Wall Street equity market rebound.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"5fece77fbe12": {
+"relevant": false
+},
+"8cab58abadc4": {
+"relevant": true,
+"why": "Principal Financial Group suffered a cyberattack with suspected AI involvement, raising security and financial concerns.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "PFG",
+"dir": "neg"
+}
+]
+},
+"409a097c8b6e": {
+"relevant": false
+},
+"51c69fa1ee42": {
+"relevant": true,
+"why": "Major gains across U.S. equity markets led by the technology sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0b0871af1f96": {
+"relevant": false
+},
+"cc8b676ca133": {
+"relevant": true,
+"why": "Microsoft's CEO commented critically on AI capital expenditures, potentially dampening sentiment across AI tech stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "MSFT",
+"dir": "neg"
+}
+]
+},
+"b47311bd24f8": {
+"relevant": true,
+"why": "A drop in homebuilder confidence signals weakness in the housing sector and broader U.S. economy.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+},
+{
+"code": "XLRE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"aca3f4555e42": {
+"relevant": true,
+"why": "U.S. equities jumped broadly, driven higher by technology stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"64151dbb89bc": {
+"relevant": true,
+"why": "Reports weakening expectations and shrinking forecast gains for the broader S&P 500 benchmark.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"bd0c06e45fd7": {
+"relevant": false
+},
+"05339539e9f9": {
+"relevant": false
+},
+"868fcbd381c5": {
+"relevant": false
+},
+"39365a1d691d": {
+"relevant": false
+},
+"2ddf9f335b7a": {
+"relevant": false
+},
+"ca8a1bec5d99": {
+"relevant": false
+},
+"27db7d366aa7": {
+"relevant": true,
+"why": "Proposed regulatory plans for AI could increase compliance costs and oversight for tech firms.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"750f9c91e739": {
+"relevant": true,
+"why": "Increasing farm debt impacts credit risk and loan balances for agricultural lending banks.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"46900e806dce": {
+"relevant": false
+},
+"b831bbd8e8d8": {
+"relevant": true,
+"why": "A record losing streak pushes the banking industry into a bear market amid rising sector worries.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"4ac02c9fb4a2": {
+"relevant": true,
+"why": "Analyst technical warning indicates rising downside risk for the broader S&P 500 market.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"cbb58272d5ca": {
+"relevant": true,
+"why": "Anticipation of Democratic tax policies targeting business incentives threatens corporate profits.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"bc0490ebccee": {
+"relevant": true,
+"why": "U.S. equities are rising broadly driven by a rebound in the technology sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"353501e32934": {
+"relevant": true,
+"why": "Government tracking of AI's economic effects may shape future regulatory and economic policy.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"079fcd4c58cc": {
+"relevant": true,
+"why": "Four states filing safety lawsuits against major AI leaders introduces legal and financial risks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLC",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "META",
+"dir": "neg"
+},
+{
+"sym": "GOOGL",
+"dir": "neg"
+},
+{
+"sym": "GOOG",
+"dir": "neg"
+}
+]
+},
+"421be20fc781": {
+"relevant": true,
+"why": "Universal's expansion of attractions at its theme park can impact entertainment and media revenues.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CMCSA",
+"dir": "pos"
+}
+]
+},
+"071e485cea6b": {
+"relevant": true,
+"why": "Jabil's stock is leading market gains following a 92% projected growth in AI revenue.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "JBL",
+"dir": "pos"
+}
+]
+},
+"5b3f6558ecde": {
+"relevant": true,
+"why": "Wall Street momentum is slowing relative to overseas markets, signaling potential weakness.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"ddfe78aaa5d6": {
+"relevant": true,
+"why": "A Wall Street analyst downgrade citing mounting growth risks negatively impacts Salesforce shares.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "CRM",
+"dir": "neg"
+}
+]
+},
+"0c52da1926b2": {
+"relevant": true,
+"why": "A Wall Street analyst downgraded or issued a warning on Disney due to poor film reviews, potentially hurting sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLC",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "DIS",
+"dir": "neg"
+}
+]
+},
+"b9bb0ee377f0": {
+"relevant": false
+},
+"a04206cacc6b": {
+"relevant": false
+},
+"4bf766b5e7b5": {
+"relevant": true,
+"why": "U.S. stock markets are gaining ground driven by gains in influential tech stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"2460891ffd20": {
+"relevant": true,
+"why": "A Wall Street analyst warned that the upcoming Marvel movie could diminish the brand, negatively impacting Disney.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLC",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "DIS",
+"dir": "neg"
+}
+]
+},
+"f85049c6d13b": {
+"relevant": true,
+"why": "UnitedHealth issued multi-year earnings guidance that beats Wall Street expectations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLV",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "UNH",
+"dir": "pos"
+}
+]
+},
+"f3ef916c2540": {
+"relevant": false
+},
+"eb7f7c364d56": {
+"relevant": false
+},
+"90adc1206333": {
+"relevant": true,
+"why": "Micron jumped on a deal with Apple, affecting both companies and the broader market.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "pos"
+},
+{
+"sym": "AAPL",
+"dir": "pos"
+}
+]
+},
+"5b89e74e2add": {
+"relevant": true,
+"why": "United Airlines hired an executive to lead its lucrative loyalty program.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLI",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "UAL",
+"dir": "pos"
+}
+]
+},
+"63a5ad120463": {
+"relevant": false
+},
+"805dfad4231b": {
+"relevant": true,
+"why": "Google launched a new Gemini cybersecurity AI model for cybersecurity partners.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GOOGL",
+"dir": "pos"
+},
+{
+"sym": "GOOG",
+"dir": "pos"
+}
+]
+},
+"f1f74e1f9b41": {
+"relevant": false
+},
+"e0da079979f6": {
+"relevant": true,
+"why": "Speculation and discussion around Federal Reserve interest rate hikes influence broader monetary policy expectations and financial markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"2e07ea640165": {
+"relevant": false
+},
+"92f35867538d": {
+"relevant": true,
+"why": "Diverging views among Federal Reserve officials point to uncertainty over future U.S. monetary policy.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"accc5f0f1920": {
+"relevant": false
+},
+"9f53147d6793": {
+"relevant": true,
+"why": "The S&P 500 rose after consecutive negative sessions, reflecting broader U.S. stock market performance.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"4352a2fdb41d": {
+"relevant": true,
+"why": "Cox Automotive forecasts slower sales growth, with GM and Ford losing U.S. market share.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "GM",
+"dir": "neg"
+},
+{
+"sym": "F",
+"dir": "neg"
+}
+]
+},
+"913ce9c916e3": {
+"relevant": true,
+"why": "Technical analysis points to likely further downside pressure for the S&P 500.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
 }
 }

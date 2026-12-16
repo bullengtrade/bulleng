@@ -1,6 +1,644 @@
 {
 "items": [
 {
+"id": "538b444a5534",
+"title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQVRwR1R0MXlYUl9fNnB6TVI1SGZEMzRVRTRQZjRWMVM3UUxNZFppdnU2cnVvb1VDVmU2UmtsV1duMk5ydHhkWDBHTWpLalZsQXZEVk9FM2ItQkVqTm43OThFT2lQc2dCZEhMc2IyN0RPUWthcmY5V05Famt4U2VTcHl2NjBYLTdXZHgtb0VvTmxmLUVyM3FtaWFfcW5jRFNnSF9mTUExZU9tWWVaY0dPQ2hiZ2lnVFJXV1BjVXNFVnlNU0NRU180cFFibUxZZmV6M3VXX1psVGdzRm5tNEJBNEtwS2hjelNlQjRldy1xaw?oc=5",
+"source": "The News-Item",
+"published": "2026-12-16T21:18+00:00",
+"why": "Broad U.S. market rally led by AI semiconductor stocks drives strong equities performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+{
+"id": "25557b6f448d",
+"title": "Charles Schwab's thinkorswim trading platform experiencing outage",
+"link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+"source": "CNBC",
+"published": "2026-12-16T21:06+00:00",
+"why": "A trading platform outage at Charles Schwab negatively impacts operations and customer trust.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "SCHW",
+"dir": "neg"
+}
+]
+},
+{
+"id": "9a2c216047a1",
+"title": "S&P 500 Heads for 4th Monthly Loss, First Since 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnhGXzVyc1dkRTdzWmI1cERYenkwNXhIMnVrQlF1d0pBaXdneHZXZ0tSLWxiVlloSHdSYWNDZkE1bDlfLW4xbnVNbFp3eVVXNnhGWlc0SVVROGx4MDNyRkd4dWR1TXYxcGFLb1FPdXM3dG91Q1puWVo3ZEpFb0JGdFlXQVhOdUxTOXZxWUZlUlowXzBZVDZDN09Jc2ZMSlhxWER2QnZFTDcwZGFYRmc?oc=5",
+"source": "Benzinga",
+"published": "2026-12-16T20:49+00:00",
+"why": "The S&P 500 heading for a rare fourth consecutive monthly loss indicates broad U.S. market weakness.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+{
+"id": "4581e4949663",
+"title": "Apple announces $8.5 billion deal with Micron for memory",
+"link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+"source": "CNBC",
+"published": "2026-12-16T20:48+00:00",
+"why": "Apple agreed to an $8.5 billion memory deal with Micron, directly boosting Micron's business.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AAPL",
+"dir": "pos"
+},
+{
+"sym": "MU",
+"dir": "pos"
+}
+]
+},
+{
+"id": "f39b2f4220c5",
+"title": "Treasuries Pull Back Sharply Amid Rebound On Wall Street",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTk5OOTNqRXFLVzZHV2I4eDJ1aUMzVTFxS296cUlnbENNUEdhcFU0cHREX0o4N0xUTWh4Mk5vUGMtM1RIMXdsVTBjOEJKUENnNVhHb1FibUs2SWl2X1V5ZlFwcE9LdXJDLUI3THloVTJzTTliZU1RakVMaE5CU1NvRU44cG1oQWhacnI3dWNn?oc=5",
+"source": "Nasdaq",
+"published": "2026-12-16T20:37+00:00",
+"why": "Treasury yields rose as prices pulled back sharply alongside a Wall Street equity market rebound.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+{
+"id": "8cab58abadc4",
+"title": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
+"link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+"source": "CNBC",
+"published": "2026-12-16T20:33+00:00",
+"why": "Principal Financial Group suffered a cyberattack with suspected AI involvement, raising security and financial concerns.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "PFG",
+"dir": "neg"
+}
+]
+},
+{
+"id": "51c69fa1ee42",
+"title": "US stocks rise toward their biggest gain since the day after Thanksgiving as tech leads the way",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zZlRGTGNqekg5SkVQUjVGbWExTTdrdW4yTnUtMUZxdTN3MkRrc2VsMDNLWTJGQWYzUnVndi01aGkyTEtKX0s0VmR0MFV4SFVreURxaXBLam9wSHZrd3U3M3cxajlwbU1DOVpyRW1BRXZic00?oc=5",
+"source": "Hartford Courant",
+"published": "2026-12-16T20:22+00:00",
+"why": "Major gains across U.S. equity markets led by the technology sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+{
+"id": "cc8b676ca133",
+"title": "Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFlSc3ZhQXNGZ0VnanB5a0dFWjJuWl9TQ19SeDhLMFhfQkM1b2hfWWhDX1g5TXFENGtUSGdGVkhYR2d4VGlTbVZvTFZqQXJoM1hTcmo0VVo4b2NzMmJNS1lQdy1vZWhWbjNyNjlvRzczWkI2QXNBMGx3dEF2ZFA5SlBLQS1mbTVybl9IVTZINzlqTGVvMHFCNHc4c3h4WHVBdG5PSHZXMnJNcDlUOU1aX2YtbzJ5T3N0c0N2OVBla19QZDg1MmZRaTBOWGVsTjZIVUE?oc=5",
+"source": "24/7 Wall St.",
+"published": "2026-12-16T20:10+00:00",
+"why": "Microsoft's CEO commented critically on AI capital expenditures, potentially dampening sentiment across AI tech stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "MSFT",
+"dir": "neg"
+}
+]
+},
+{
+"id": "b47311bd24f8",
+"title": "Builder confidence drop flashes a wider U.S. economy warning",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUVzFzWjhGWUNrRFExLWtTaExfZDRpODlrcWoxTGdTbXFGVy0zZEl4dEs2eUFsaWUtd3VmelNHaVBoOUVPNGFTLVZuS19BZndMb2tIMkJ1SnNoTERhaTBGRmhwQTM4Y3hPYTB1WDlwZmRvYmtKd0xxanlNamduQVk?oc=5",
+"source": "HousingWire",
+"published": "2026-12-16T20:07+00:00",
+"why": "A drop in homebuilder confidence signals weakness in the housing sector and broader U.S. economy.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+},
+{
+"code": "XLRE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+{
+"id": "aca3f4555e42",
+"title": "US stocks jump, powered by tech shares",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+"source": "Reuters",
+"published": "2026-12-16T19:58+00:00",
+"why": "U.S. equities jumped broadly, driven higher by technology stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+{
+"id": "64151dbb89bc",
+"title": "S&P 500 Faces a Shocking Reality as 2026 Gains Shrink to Just 1%",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSHAyY0QzOVl6UGpid25NakxvTFlOMVFDNzByMDJVa0twczQ2WEs1amtJZmhUaFBBc2ZPUmNCMHZoU1lhdFpmeVlhR1ktcnB6NkN1bGtpT2hWMGNnSU95U0JPQ0NoZnd3LU5OazhQVzQ0TGlRNWxiS3pDVWw3eHBSNVQwY1VsTGJMamFaemxOdGh5RUU1RGlLbQ?oc=5",
+"source": "Yahoo Finance",
+"published": "2026-12-16T19:52+00:00",
+"why": "Reports weakening expectations and shrinking forecast gains for the broader S&P 500 benchmark.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+{
+"id": "27db7d366aa7",
+"title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+"link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+"source": "CNBC",
+"published": "2026-12-16T19:46+00:00",
+"why": "Proposed regulatory plans for AI could increase compliance costs and oversight for tech firms.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+{
+"id": "750f9c91e739",
+"title": "Steady Growth in Farm Debt at Agricultural Banks",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUzk0ME9jZ3JTV1ZPdHdKUlpWNDM4ekR0Q0h5MVduU0RpUzZTLWNJZVdtc1hSVVlYSjhVaVNiSnA4YVZCc28yRlpRQjZDelNqbnk4RzlKZzZRenVIT29uQndFZm9EcTQwaUlCR0hpQW1sNUkzS3NXcFRMTW83alVremd2dkVUczYtYW5KcUhsMmJ1QVBlWEtFQ200R1pQZ3I5dW1iWVA1Ym4xc3hEQ1RzcWlYNFNzRGtjMlFuY0NfN0YyVTdvVkR5YUoyS2pBM0Y2bE5mVS1B?oc=5",
+"source": "Kansas City Fed",
+"published": "2026-12-16T19:43+00:00",
+"why": "Increasing farm debt impacts credit risk and loan balances for agricultural lending banks.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+{
+"id": "b831bbd8e8d8",
+"title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
+"link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+"source": "CNBC",
+"published": "2026-12-16T19:37+00:00",
+"why": "A record losing streak pushes the banking industry into a bear market amid rising sector worries.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+{
+"id": "4ac02c9fb4a2",
+"title": "The ice is getting \u2018thinner and thinner\u2019 for the S&P 500 \u2013 BTIG\u2019s Jonathan Krinsky (SP500)",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMkpEY04xSl9QZWxHUC0zUEtlUUVreS1EOFhGZ1c5VDZtRDVaNlF1NmFkVXFmVWh4NmxJZ21tOUdiQU8tSmptWEd0X2dwaWdSa2lYNnpHRGNHSEctQkg1bGY5OEJ2cnloX1YyWVVMUUlFUnNTU0RQbktiRUpKZU9UYm1GVW1PbXc2UEhKYW9CRXR6eUpRMzd1QmVJMnN3TUdrbUZfTzExWkRLbjFPcUR0bHNFLS1TY3ZVUjkxRw?oc=5",
+"source": "Seeking Alpha",
+"published": "2026-12-16T19:28+00:00",
+"why": "Analyst technical warning indicates rising downside risk for the broader S&P 500 market.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+{
+"id": "cbb58272d5ca",
+"title": "Wall Street braces for blue wave as Dems target business tax incentives",
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wOE5pSmc5MlJaTmtvcVdLSUROU2xMbjEwT25zeEFLSFMySFNNdHFQMDhrOENQbWh3WVg1ZElQYThZMktpT2pLMDFCTm82dTJKUFIzMkY3SEltOWc?oc=5",
+"source": "Fox Business",
+"published": "2026-12-16T19:20+00:00",
+"why": "Anticipation of Democratic tax policies targeting business incentives threatens corporate profits.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+{
+"id": "bc0490ebccee",
+"title": "U.S. Stocks Rise as Tech Bounces Back",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJyU3dWTGtXUjNRYVhmSXdUMGotOE9sNTBUU0lvM2FoWUZjYk1KTjB0Q1NNdlBwdTNfVG9NcEtpSXpMOV80LTE1S2JZUzdGOUFCclFkRnFfNFF2UmV0MTZCTHlRRlVkSFRtOERmcTh1U0oxd2ZCYXVZU2tiYzlzVThhSkIzOEhBOWJaMWhiTUIwOUpxR0pMcldzcFpZMTh4R1V2M21FN2t2aEVNQnM0UXlR?oc=5",
+"source": "WSJ",
+"published": "2026-12-16T19:19+00:00",
+"why": "U.S. equities are rising broadly driven by a rebound in the technology sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+{
+"id": "353501e32934",
+"title": "The Latest: Trump administration begins tracking how AI is transforming the US economy",
+"link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNcFdrMGs1b3JhNTFVNFM0UU5TVnMzWGRRTC01SnBDQlJxS1pVX1VIdDFiamlFV2NyLTh0bWM1U0g1WUhxdWJTVW9BeU9SN2plaTZqYkNpb3V0Q25XZkdYQzBqWTd3ZmNWWk8xT1lva00xM29xOWVQVWFNY1FrTWxyeG9zcFgxYVFJRS1MUkd5RHZ0QWg4SmJzNmItZko4NGMwdW81OGM1eFR2cGZZa0tITG91X0dHWHo2aGRya1pBQUY1Uk1Fd1VKRFN3UHFfUEhGX0dwTGNQUjhTNUF1OWlGTWpUUHdkSzJYS1IxNTRpRmFrOFpGM3lxNk9XZFJEWW5naVdXR004SjE1cE9D?oc=5",
+"source": "Union-Bulletin",
+"published": "2026-12-16T19:17+00:00",
+"why": "Government tracking of AI's economic effects may shape future regulatory and economic policy.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+{
+"id": "079fcd4c58cc",
+"title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+"link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+"source": "CNBC",
+"published": "2026-12-16T19:15+00:00",
+"why": "Four states filing safety lawsuits against major AI leaders introduces legal and financial risks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLC",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "META",
+"dir": "neg"
+},
+{
+"sym": "GOOGL",
+"dir": "neg"
+},
+{
+"sym": "GOOG",
+"dir": "neg"
+}
+]
+},
+{
+"id": "421be20fc781",
+"title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
+"link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
+"source": "CNBC",
+"published": "2026-12-16T19:02+00:00",
+"why": "Universal's expansion of attractions at its theme park can impact entertainment and media revenues.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CMCSA",
+"dir": "pos"
+}
+]
+},
+{
+"id": "071e485cea6b",
+"title": "Jabil Stock Is Today\u2019s Best in S&P 500 as It Expects AI Revenue to Grow 92%",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90bS1HYVJFb1RsSndITHhEZVpaQ1p0dUtvRGRvX2lKZE9wZmg4S1JuNGJ0bWVNTVoyc05xQjZiUkRzSGh3RGRPakZkVVAyTnN3V1FNVF9JTDJwam4wOUZZbDNhemh1eGlROEVsRVRlblBfcW9xVGNCRzFJQQ?oc=5",
+"source": "Barron's",
+"published": "2026-12-16T18:51+00:00",
+"why": "Jabil's stock is leading market gains following a 92% projected growth in AI revenue.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "JBL",
+"dir": "pos"
+}
+]
+},
+{
+"id": "5b3f6558ecde",
+"title": "Wall Street Slows as Europe and Asia Surge into 2027",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbFdzZXhzYnpRcDV3MkdDLVoxdGNENEVLMnMtQjZqSkxyX1JQOFNab3BoQTFibEpPTDFSTzBjc2o3N0toQVNnWUZQVFZpdnVqbTFjUHBNQzBrUGpTdGo1MDJ6N25UN1pLNmNhWGxOcHZVYUlzUE9oMTFra2VoYnNaZVpqS1dKSEpyeUE?oc=5",
+"source": "Briefs Finance",
+"published": "2026-12-16T18:49+00:00",
+"why": "Wall Street momentum is slowing relative to overseas markets, signaling potential weakness.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+{
+"id": "ddfe78aaa5d6",
+"title": "Salesforce Gets a Wall Street Downgrade As Growth Risks Mount",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaVo5WmVscWY1ZnZsaUFuQkc3U29LRlR0bWc1MUE4bnNXd1hON3ROWmNEYUJFNGRfdUt4U1hsVkVCc2p1bTFnT2JXdEl0WUluMXB3UHpyVnE0LVprWXlWVVdSb0R5UWRQQWk1QnlVU28xUGdJV0w5clpSRTU5QVlLTnRkQk5FTFFEcGpldm9kNE5GMDRSSmhRcms5RjdmVjFtUXVPMG9oeVRyX0xwdlVJbUp0a2tTZXFKX1lTbWlvcUpqODljaEI1QVI1QVhUSVU?oc=5",
+"source": "Benzinga",
+"published": "2026-12-16T18:48+00:00",
+"why": "A Wall Street analyst downgrade citing mounting growth risks negatively impacts Salesforce shares.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "CRM",
+"dir": "neg"
+}
+]
+},
+{
+"id": "0c52da1926b2",
+"title": "Wall Street analyst sounds the alarm on Disney after dismal 'Avengers: Doomsday' reviews roll in",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzBDckVBVkN4amxrUGJONVl2cEdpZ3lIdlFhUlZGT3RPNUJXTHU5TldKSGhUT0pnZXlXYVUwMVJPZjhNOG5zWTRicDNQVEg5Q1VmS0FPbG8wOHduNl9xZnFkeFd6MVlqMXBLLTJhNmhNdW1LLWEya3ZxeHZvVmxKV1ZBZ3UzdzQyeGs3YXFCaUtuOUdzUVNNbG96bw?oc=5",
+"source": "Business Insider",
+"published": "2026-12-16T18:47+00:00",
+"why": "A Wall Street analyst downgraded or issued a warning on Disney due to poor film reviews, potentially hurting sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLC",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "DIS",
+"dir": "neg"
+}
+]
+},
+{
+"id": "4bf766b5e7b5",
+"title": "Wall Street gains ground as influential tech stocks lead the market past a turbulent start",
+"link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNOFZTYjFBeGx3VUF0eEpaR2p4Mi1ISklMMGw0aVc2QWs3c1FhbDA0dmY1Rl9LU08zdUlITmY1V3lHa2EyOWhfMThrdU1CQ0ZacVVuUUdBLUVTaVhYQVR1NlA2SW94MXl6NW1hdUtYWlhIU0gtWUJjNEZwS2tKU0NIU1NDcTUydUk3cFFRWk9GamJZdnlsNUtmNVNHUTNKZ1U5TVYyeFltdEFnYXRwbXRkT09pTUNEMTRmcFNlS2x0d1hPYVZzZkxzRFMtRVRjWm9wNmdHNkdNVWlsUzU1RHNSMlgyZENLT2JkLWUyakpmQVVNYWVBXzNNMmh5YjRNY3RzM2xhNEpWeDAxQW9DX19CR2FGWQ?oc=5",
+"source": "Oskaloosa Herald",
+"published": "2026-12-16T18:34+00:00",
+"why": "U.S. stock markets are gaining ground driven by gains in influential tech stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+{
+"id": "2460891ffd20",
+"title": "\u2018Avengers: Doomsday\u2019 A \u201cMisfire\u201d That May \u201cFurther Diminish The Marvel Brand,\u201d Wall Street Analyst Warns",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRWhCcDRydzF4RjlwT3NqbVdZcG9kZEtwbWp0bUw2S3luTzh4TTBtZ3lDV3I4X2RmdU93eFRVV0JQeDBzdHFGMnVhb1ZwOFpma1EyNlBZOEU4VXRwT0ltUWpySnZMdm9RZ3Nwdi1aQ0lkRlhndndjMmFEYzQ3N1FDendubnNId1hvaXVITGxwd0J5MldUNWs0?oc=5",
+"source": "Deadline",
+"published": "2026-12-16T18:30+00:00",
+"why": "A Wall Street analyst warned that the upcoming Marvel movie could diminish the brand, negatively impacting Disney.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLC",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "DIS",
+"dir": "neg"
+}
+]
+},
+{
+"id": "f85049c6d13b",
+"title": "UnitedHealth Sees 2027 Earnings Above $23.50, Ahead of Wall Street",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd0wyRXB3VmxRUGwzQk1uYjkyQ0ltVGxOd1RTUi1QekZKNHV5UmY5M2RwM2JqYVlhZm9jZUR4TE5OYzM5ZEZHTmdmMHIyTGlLRTZ5RnpqWkRGYU5rSmtPcUZNZDQ5OTRzT1RqdmlJaHk3ZWFOTkk4WlU4X3VjZTNZWTlBZm5EYmJWVEdIT2dNU1BUdTdxa1dRbkZaRmhvLVRGT3NHOWlqQWxkcVBv?oc=5",
+"source": "24/7 Wall St.",
+"published": "2026-12-16T18:25+00:00",
+"why": "UnitedHealth issued multi-year earnings guidance that beats Wall Street expectations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLV",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "UNH",
+"dir": "pos"
+}
+]
+},
+{
+"id": "90adc1206333",
+"title": "Stock Market Today: Micron Jumps on Apple Deal as S&P 500 Fights to Stay Green for 2026",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOGFpdWx3SWdzejc2cm5jYnhTZktmT3JvZ053dHRSOVVvTDhXSXBmOGRDMzZnOWc4QUZ5MjhlRlpDbTdBTnRfQ290S1Z2bnVmWmNHdWw4YU9wSi1DQ0R6WDI0N0ZtS05ZNEZBYnVPNEFKS3NMTXkwWDZaalhRZDBHOEtLN3l6N0RUcFk4Y1JTLWFreU9QRFBDcHJ5akJ3bjd5UjJVQ3lVQ0xpUklLOS0ybWFMUGx0emNZS2taanVyQklWMWVfMDV3Rw?oc=5",
+"source": "Benzinga",
+"published": "2026-12-16T18:00+00:00",
+"why": "Micron jumped on a deal with Apple, affecting both companies and the broader market.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "pos"
+},
+{
+"sym": "AAPL",
+"dir": "pos"
+}
+]
+},
+{
+"id": "5b89e74e2add",
+"title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
+"link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
+"source": "CNBC",
+"published": "2026-12-16T17:57+00:00",
+"why": "United Airlines hired an executive to lead its lucrative loyalty program.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLI",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "UAL",
+"dir": "pos"
+}
+]
+},
+{
+"id": "805dfad4231b",
+"title": "Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZVBDQy1RbWZUSG41dlhaNFQ3QnRJMTBhOWYyRVRoWGZsX1l2dW5rT0pyc2FOM1pONXNMaVpzVWl6SWxoZ2c5cnNkLWx1S1ZFY2k2N2EzUmZIanRra3dLSXpIR2ZMWHh5cnRPMUlIbGJQVmVMNDhwU0lGZFQ3YlA1d3RJQ0o0RW5TeThRMV9vNjZGTWFOWV9EaUlIeloyYzlET2hGc2o4ZWNYX0FVT0E?oc=5",
+"source": "WSJ",
+"published": "2026-12-16T17:39+00:00",
+"why": "Google launched a new Gemini cybersecurity AI model for cybersecurity partners.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GOOGL",
+"dir": "pos"
+},
+{
+"sym": "GOOG",
+"dir": "pos"
+}
+]
+},
+{
+"id": "e0da079979f6",
+"title": "The Federal Reserve Plans to Hike Interest Rates Again. What Does That Mean for the Crypto Market in 2027?",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORXRSb2RqR1lKZEo1Wk1ralduRHFHNFN6YUZoemhQN1BVRkw1NnQ0R1RsUHV5ZGNzZGVrZ3lrVUhTWkpoSEdMRENwQmIyVTBtWFUtMEJsaGJTUWNDQWZmR3hXT2owa05ZMHREd1J4VmxObFF6TXEwZWxsZXBuaDdubzE2VHFGOEtRUFNmNEN3bXpTaWFCUU1VRnJUc2pCZnRYT0dmUnhPREJMN05XVUxqRmZLMA?oc=5",
+"source": "Nasdaq",
+"published": "2026-12-16T17:20+00:00",
+"why": "Speculation and discussion around Federal Reserve interest rate hikes influence broader monetary policy expectations and financial markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+{
+"id": "92f35867538d",
+"title": "The Fed's \"family fight,\" in two speeches",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yZFZoV3B1dkd4Z3ZhcWV4UkdCRGxzOW1XT1hENnNaRFRJa1hZTjNPNjRRQm5JUmdzWFpLb3UwS25HWkV0X0RpNlV4RWVIYUxucHNSTTZpZUpZVGVfQXJaRDczNmdUM0d4c2YzVkZjOUZ2b2M?oc=5",
+"source": "Axios",
+"published": "2026-12-16T17:11+00:00",
+"why": "Diverging views among Federal Reserve officials point to uncertainty over future U.S. monetary policy.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+{
+"id": "9f53147d6793",
+"title": "S&P 500 rises after two back-to-back negative sessions, Nasdaq struggles to stay up on the year",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUy1sZFcwNlJfUERJMWRsZ0RPQ0pTZXJYc2RhYS12aUpaLUhxM0xHV0tjN3QxejNDdnlIY2pxQ0o4X2JDY1ZWYzVobXV2V2VlZnQxc0tNTVNVQkhoUkJwR3NPcGw1ZVRIV3lGVU1meDVFblN3U0dDeEpBOFlqbEFHOFpoOXdKcHVhQUE?oc=5",
+"source": "Seeking Alpha",
+"published": "2026-12-16T17:04+00:00",
+"why": "The S&P 500 rose after consecutive negative sessions, reflecting broader U.S. stock market performance.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+{
+"id": "4352a2fdb41d",
+"title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+"link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
+"source": "CNBC",
+"published": "2026-12-16T16:59+00:00",
+"why": "Cox Automotive forecasts slower sales growth, with GM and Ford losing U.S. market share.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "GM",
+"dir": "neg"
+},
+{
+"sym": "F",
+"dir": "neg"
+}
+]
+},
+{
+"id": "913ce9c916e3",
+"title": "S&P 500 Under Pressure, With More Downside Likely: Chart of the Day",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNnBWc3g4N0x5S1BqaU12U2Y1MkZNNEFUTDlXemhicDg2WG1xeGdEZ0JNdklPNElMSDhtQlBqcWFIX3RvSHpHa25RWXJvQUZQaXMyQ3lJZzZ4clpIOGt5YmpCeXJwSG5xd3JUZW9hWTdHNkRmRHFabk9VT1J6QmV3eC1BMHZiZW94SlpoUUxvLUMwUXNKZlQwQWlKWmRLOWM?oc=5",
+"source": "Barron's",
+"published": "2026-12-16T16:39+00:00",
+"why": "Technical analysis points to likely further downside pressure for the S&P 500.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+{
+"id": "bc6b8ef8681f",
+"title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnZaMS13bHR6Um5SWFNRNlVOVGtJd0dpYTRlRGlXVnViOFhHNER2RmFsSnRRU3VEMlh0aTRwX25BWnU4bG02MTR3LUlHcXZTaWVqSDI4NGdxZXdvS3k2b0lITWdCd3QzcGxXc2s4eDRpYU9OUzZubkx4dUlmbnNDYU4zTmhhWGMyd3Vhb1U4TkhXVGZJU1A1MzFzUGE4Z2hxaVFGQ0cwT2hVeTFHcFlSSDVkRG9EQQ?oc=5",
+"source": "24/7 Wall St.",
+"published": "2026-12-16T14:00+00:00",
+"why": "Daily market focus on major US indices is fundamental for tracking economic and market health.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+{
 "id": "cbd4fea4c35e",
 "title": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations",
 "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTmJqcTFOdGlGSXVWbW9hdEtMTEtfb3BXNktFVjdsOUFQcm8zelFNb0VSOTI5RHRJQjhPMG9iUC1NbDU1WVRpbkVnbFJBMExXMUY0VDg0eDRVbEZtMDhJZzJNelVDNk9zZmgzVW15SV8zR3JLWVpGQUl3eDFyNXdkM2Y1MDV0R21qS1Rxd2tvRUluaDBab1FHbklIQzRsVjMycS11UTdNdGRhX2lVQ0x4NWdsSQ?oc=5",
@@ -243,754 +881,6 @@
 }
 ],
 "stocks": []
-},
-{
-"id": "3fe6c3910e28",
-"title": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
-"link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-"source": "CNBC",
-"published": "2026-12-16T07:25+00:00",
-"why": "Allegations and scrutiny regarding Nvidia's CEO can create governance concerns and negatively impact the company's stock price.",
-"impact": "neg",
-"sectors": [
-{
-"code": "XLK",
-"dir": "neg"
-}
-],
-"stocks": [
-{
-"sym": "NVDA",
-"dir": "neg"
-}
-]
-},
-{
-"id": "448f8838be6a",
-"title": "S&P 500 and Nasdaq Eye Relief Rally as Fed and AI Concerns Persist",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdkJJVVpkR0dXaGw1b3FsbVZ4N3BvOG1HMEhjc0V3cUNZajZ4RUFyVm9HRW4yekphbU5ETDc4WEx2bUI1VmVwNVNFRG9uTlhOaHFTZnFOdDhOcUV4cUZyWGJ4NW91YjhEMlE0bEF6SXMwSEhHeWNuRDRzamdkbWpOcm1UbFVsSUhmbGExak96N1NHT0FIaGlqbTdSSGV3bXZNYkJNQW9hTGZJclJTSG0zY3pYZkZEYlk?oc=5",
-"source": "FXEmpire",
-"published": "2026-12-16T07:21+00:00",
-"why": "Major US indices eyeing a relief rally amidst Federal Reserve and AI concerns directly impacts broader market sentiment.",
-"impact": "pos",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "2f7cb580ad06",
-"title": "DJI: Dow Jones Erases 2026 Gains as Wall Street's December Selloff Deepens",
-"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQjBBMldCdk8yTFhkR1djb0ZNbEw0NW4ybFdMTDJXbHpObEVXQ3Y2dFNLSGE1cndoaW5aYXV2UnJqQW94UFhHUGMyRXd4QTU1UTh6YXRDMDF3SFJYMzRrVHBJRVVuVF8yVEUwbUVxU1hqRzdsdEoyVnZrVEpYNTM2Y1VGR2Z3UVhBN05ucngwQlZYRE1DQmgwQWFGbzVsZlgzV1kxaXVTR0MtMm1pb2tNd1I1cE9CQ2d1eExqVGR3bXJ1Mnc4ZHdOZzJsN1dxWk9w?oc=5",
-"source": "TradingView",
-"published": "2026-12-16T07:04+00:00",
-"why": "Wall Street selloff deepening and erasing year-to-date gains directly reports on broad US equity market performance.",
-"impact": "neg",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "8ccc5bd5abe5",
-"title": "S&P 500 Is 48 Points From a Red Year 2 Months After Record High",
-"link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wRldfRzFLMmpEU0RmSG9zNlh6U1JTQlFhR1Y4UFVaeldPSk40U25RM215enRsZFI2S3EtR194U3VQQ0luVzRWNk1ta1d1Yy1KZDBXS2otWkNNRE0zLWtn?oc=5",
-"source": "BeInCrypto",
-"published": "2026-12-16T07:00+00:00",
-"why": "Reports on the S&P 500 approaching negative territory for the year reflect broad US market performance.",
-"impact": "neg",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "beca5100b250",
-"title": "Micron guided revenue to $61.5B \u00b1 $1.5B, and Wall Street expects $61.83B. MU closed at $743.26 (+0.49%) on Tue, Dec 15.",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDlCRzFtekJQUTVXMGxkeTk0QnNTREZkb2tkcENpdk1nV1lhRDBsWTc0WnZRaW1jem92U2JGTmEyUmVMd3FnQ2FkTE1RQmxlWlZVZnVLTUlOdFp1akZFbXc1bF9ycXRERmYzNDNhTFAwWU0zcTR4MTJIOXoyWC1MZU0zSTVfaUxPdjN0R0hKYTg1SWtCaC1XcEtmcXEwcFE?oc=5",
-"source": "Moomoo",
-"published": "2026-12-16T06:53+00:00",
-"why": "Micron provided revenue guidance that slightly missed Wall Street consensus expectations.",
-"impact": "neg",
-"sectors": [
-{
-"code": "XLK",
-"dir": "neg"
-}
-],
-"stocks": [
-{
-"sym": "MU",
-"dir": "neg"
-}
-]
-},
-{
-"id": "f754b5eff254",
-"title": "JPMorgan Cuts Its Target. Why the S&P 500 Could Have Further to Fall.",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPckdVRDZCMUpTcjJxMVJkQUNpcVFhRmFORVZJUHlBV091eFVHbkNZZXpTT21kdVNva29fblNlbnFkdnVRT2t2Rl9FSWIyRWMzbmdDRDlsY01fcDZxb3I2RXBqVzdpVUZqckZDNC1SaDNFOW13cEZoMGo5dzA0NW5lWUJTVUo5LXlWWUltNUVCdERmQTh1aE9JdmZqVHd0TE1fVEE?oc=5",
-"source": "Moomoo",
-"published": "2026-12-16T06:08+00:00",
-"why": "JPMorgan cut its price target on the S&P 500, signaling potential further downside for US equities.",
-"impact": "neg",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "d72e3ab4abba",
-"title": "E-mini S&P 500 futures volume climbed as core PPI rose 0.4%.",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUXNOUjJwTVhFUmZZZ1NtMlFvZzBna2puUG5KY2I5ZHl5UVp1N2IxVmFCTFR2bHNCNEpDNTR0dHM4SktvZ215SFVSS013RFAwelZRQ3dSTVZsZ0d2S2wxaWVGQV8yeUk3Q1I3VVZZd0h3QnMzcjRQNl9rYnJzSTRfWTZWcU1TSEM4NDdjblI1Zmh2Y0dDalFTN3dxLXpCLVpDTTl0eUxuMHhGTzhpRmlV?oc=5",
-"source": "CME Group",
-"published": "2026-12-16T06:00+00:00",
-"why": "US core PPI rising 0.4% signals hotter inflation pressures, driving trading in S&P 500 futures.",
-"impact": "neg",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "15913292cd58",
-"title": "S&P 500 futures bounce again to start the day, but is it a case of d\u00e9j\u00e0 vu?",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQVZMZDI5Nkp3TVJoMTlaZm1oLURrRzAyZmNPN29aSVI3SVpqR0tFdkhxME90NXR1SzF1WlBvNUFJMlFDQ3E0QkRqWnlLYjdvUlE2aGRYbUJtQ042b1o3ZnQ2dGNqcG95eTFyUWNNTXpyZFlUcktQZXJCTWEwTFQyLTFIektDajZ3enVTZjQ3eEZrTHVqMjlnUjJTMnltdlR6S0UwRzdXdDlFdmM?oc=5",
-"source": "investingLive",
-"published": "2026-12-16T05:55+00:00",
-"why": "S&P 500 futures rebounding indicates morning trading sentiment for US equity markets.",
-"impact": "pos",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "93fbd8f23c69",
-"title": "AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTZpdUt5Nmx5YXBnTG5KcE9Hb0xaUXYtcVU5YXRoZ2QzR0pwVzlZeVBTeDNoRjQwaktCSzlybWU0TDR6aFVZYUxCUVpnWEU4ZFB0LUMtZERyV1dkM0czM3NuY3N4VzNnY1FnTE1fZVY4RlVPUXItMUNueXBQUjQtZk0xMUtnQkgtYWpaTUVobnFDck1yV3JjWGw4NUxsb0YwMHd0TE5oTFQtY1o4OWhTN2dR?oc=5",
-"source": "Bloomberg.com",
-"published": "2026-12-16T05:00+00:00",
-"why": "A surge in AI-fueled dealmaking brings strong investment banking fees for major Wall Street financial institutions.",
-"impact": "pos",
-"sectors": [
-{
-"code": "XLF",
-"dir": "pos"
-}
-],
-"stocks": []
-},
-{
-"id": "4b4324a42696",
-"title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeURPNUxiNVk5YlRyY3BjWFc1eXdCektHcERlOXZpUnhxa3piWm00VFRjcHZEd09JRXNUdkhNdUdtWXlQTk5VZWtZUmt2WlFrS2hKY3dVMTR0XzB0OVc5ZnRJaU1na2twSnVWZGg1VXNSN2RwclotQldmWEhkLWUwZUFhLUNZeGV3SHZxRm5qbDdwNy12YXhUX2d2Sy1wd2ZwSmw3eG1NMkFSOExNYlA1a1RXajZUaVlmZ3lZ?oc=5",
-"source": "Reuters",
-"published": "2026-12-16T04:54+00:00",
-"why": "Goldman Sachs bringing forward its forecast for a Federal Reserve rate hike signals tighter monetary policy, pressuring equities.",
-"impact": "neg",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "aa4a06b2857a",
-"title": "Exclusive | New York Attorney General Probes Nvidia Over Huang\u2019s Affairs, Megaspeed Dealings",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWZMSG11dkRZbWpvS0t0UnN4XzN3eWJNNVBidHFJSnUxc1BIeF84MmtSM0J2UVBIelVZaWNoMEtjSUd5em96SkpVVlR0SE1yWUpoRzQ2VC1mS1ppR2VoeUhHa1Rrb2ZrWk9ZMlUtV3dOMktxcGxoRnRybjJfR2JrTktPd1NXS1JnZjRxMm5iWEhnNUJIZ29oMFFFd1ZYekJyc2hlWE5hVTdzTS10UHBkYlFn?oc=5",
-"source": "WSJ",
-"published": "2026-12-16T03:53+00:00",
-"why": "A regulatory probe by the NY Attorney General into Nvidia's CEO and dealings poses significant legal and reputational risks.",
-"impact": "neg",
-"sectors": [
-{
-"code": "XLK",
-"dir": "neg"
-}
-],
-"stocks": [
-{
-"sym": "NVDA",
-"dir": "neg"
-}
-]
-},
-{
-"id": "d7398c3a7be3",
-"title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-"link": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-"source": "CNBC",
-"published": "2026-12-16T03:40+00:00",
-"why": "SEC regulatory approval for tokenizing a core US stock index ETF marks significant regulatory progress for financial markets.",
-"impact": "pos",
-"sectors": [
-{
-"code": "XLF",
-"dir": "pos"
-}
-],
-"stocks": []
-},
-{
-"id": "2ab44e4d460d",
-"title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-"link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-"source": "CNBC",
-"published": "2026-12-16T02:54+00:00",
-"why": "Political discussions between US and Chinese leadership regarding Nvidia's CEO add geopolitical and regulatory scrutiny to the stock.",
-"impact": "neg",
-"sectors": [
-{
-"code": "XLK",
-"dir": "neg"
-}
-],
-"stocks": [
-{
-"sym": "NVDA",
-"dir": "neg"
-}
-]
-},
-{
-"id": "aab4b61efa7b",
-"title": "How falling oil prices can take pressure off the Fed and help stocks",
-"link": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
-"source": "CNBC",
-"published": "2026-12-15T19:55+00:00",
-"why": "Falling oil prices help lower inflation, easing pressure on the Federal Reserve and supporting U.S. stock markets.",
-"impact": "pos",
-"sectors": [
-{
-"code": "XLE",
-"dir": "neg"
-}
-],
-"stocks": []
-},
-{
-"id": "92241c68ae84",
-"title": "JPMorgan Lowers S&P 500 2027 Target to 7,700",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jcV9BdWJ2RkZaVk5ZcHUwc09RVzhnV3pKcVZJaFc4X0diTGJDTEpxbk5FUWVDWkFQRDF1MmI2RF9KNXVtVUluODNvT0k5Wmx1ZGFhVlFUY1hJNk5CSVVyX21jUWtrdmNPdmZOclhESTJqd2YzekhpdHJpWWQ4OGM?oc=5",
-"source": "Briefs Finance",
-"published": "2026-12-15T19:53+00:00",
-"why": "JPMorgan lowering its long-term S&P 500 target reflects a pessimistic outlook on U.S. equity market growth.",
-"impact": "neg",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "fc54ea2e3f0c",
-"title": "Should You Sell Your Stocks in December Now That the Federal Reserve Is Hiking Rates? History Says There's a Clear Answer.",
-"link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYjFWTUVMNmtkNXZ4cVJWdmtmUEd3QlVhdDlreEc3aFBtb1JxaThMa1lSVGg3VmJ4aERDUkdETUhKUWVBc1IwbVhzbFRjZ192dnNmT01MM1JBa1hMVVFOeW1ibHozeHI3NHFhVFkxeGRsVE5aLWVyOGJZNEdhak1CVzc0VnZVN2hRS3J6VG43Tk9rWUhnVkQ2R01WLTBaTnAtTnJ5NllPYlJ4b1ZCYVhoYlc4aW1FUFlXR0NJNHdvU2JteGtFNEVIVDc1cTg2M2ZDVGc1bVFoeWt3ZHFCdmhLNzJ2MXVWazZLWUFXaF85anBqRlp4cUE?oc=5",
-"source": "The Motley Fool",
-"published": "2026-12-15T19:45+00:00",
-"why": "The article discusses the historical market impact of Federal Reserve interest rate hikes on U.S. stocks.",
-"impact": "mixed",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "5da156a7ad11",
-"title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-"link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-"source": "CNBC",
-"published": "2026-12-15T19:39+00:00",
-"why": "Signals from New York Fed President Williams regarding future rate hikes directly influence U.S. monetary policy expectations.",
-"impact": "neg",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "6a31baf16d91",
-"title": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcHUycTdlenNydmVzcG9IMGVHMkFYMTA4VVVMOFkyd1VReE9SeTRWTFN3c3BzSzhDcXc3Sm03Szh1TDlfeEswdW9Jdzh2WUlGRHRCSGVjdlp4d2o1MDZEVUZUdWprRGY2M3VrTXlHQURqQnVEbTBaMUhvUUxCTzJaY1VvdzlmSkNnNzJuUlNqLWluRjJzNFRONnlpOEU5Rm5YQTk2bFZKR3VldUFEMUFmZ3ZBUlA?oc=5",
-"source": "Bloomberg.com",
-"published": "2026-12-15T19:31+00:00",
-"why": "A slide in the S&P 500 is driving safe-haven demand into short-term U.S. Treasuries.",
-"impact": "neg",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "4515bfa13ba3",
-"title": "Apple starts shipping first U.S.-made Mac minis from Houston",
-"link": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
-"source": "CNBC",
-"published": "2026-12-15T19:27+00:00",
-"why": "Apple has begun shipping domestically manufactured Mac mini computers from Texas, impacting its supply chain and operations.",
-"impact": "pos",
-"sectors": [
-{
-"code": "XLK",
-"dir": "pos"
-}
-],
-"stocks": [
-{
-"sym": "AAPL",
-"dir": "pos"
-}
-]
-},
-{
-"id": "f6f342f06c61",
-"title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2luODF6Y25TMWZwWWhnVmNSSGl6NHloSmRnZ0Zsc3B5T0NBVWo0TzdLb0p2VlFzcTFHSlI3ZmswMjNzX3J4LVVkYjJRU1JMVzVNdml1MDJwbS1qMzRxY0wwVEt2bFktMk5JczlCdm9YMTVuNFl0NlBUNURlX0VZU053anM3RV9TNmpr0gGQAUFVX3lxTFBEanpibGdXRXZuLWF2c191NXNKaXdhSU40bktkVU1GRFpPMVQ1cWlqWmk4cWhEX3ZjQXVxR3NMLXg0ZU55RERaYmthcVJzaWlSV2F2Vl9hbXNJejdFQVlKMlUwdTlXa0dzVDNVOGN6YmZlSVpPUFJwSldUaHh3T0hvbnFOZW9yQmJZVG5ORkZ1cA?oc=5",
-"source": "CNBC",
-"published": "2026-12-15T19:25+00:00",
-"why": "Prediction markets indicate declining confidence in the S&P 500 ending the year with positive returns.",
-"impact": "neg",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "42a5fba0e295",
-"title": "JPMorgan Sets Wall Street\u2019s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOGZ4X1VYTDdYVUhmbGlHeDE3SkpmeER2X3BEYU5TTVk3WkJYWF8xYm13MlB3NVA2VHUtekUtWV9SbnNFZzN2QVc5WU9YYV9vUXliTDYxUU55Wl9LWUs2UmJpX2FyY01fSjFONlJmZzZLaENJRWFXand0cGN1TmxhbE9fVHZoM2Rnd2daQUxDNlYtM3dKczczSzJXR0lzZw?oc=5",
-"source": "Yahoo Finance",
-"published": "2026-12-15T19:13+00:00",
-"why": "JPMorgan cut its S&P 500 target while endorsing Microsoft as a top stock recommendation.",
-"impact": "mixed",
-"sectors": [
-{
-"code": "XLK",
-"dir": "pos"
-}
-],
-"stocks": [
-{
-"sym": "MSFT",
-"dir": "pos"
-}
-]
-},
-{
-"id": "834785a6f199",
-"title": "Most Active S&P 500 Stocks on Dec. 15, 2026: NVIDIA, Oracle and Sandisk Lead",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQmlhZGZFaG5QYVd4clhBMFpPQ2tENTdIcVAyenJqWlNMYVJ5THVqR2V4VUtyMzJ2QVNWX2FxeFNQeVY1dGNGR05sc2FZQmhBQk5JYTg1M3JvNUxXVlY0blNtRmlkUWhrTzlsUFdSNU5QNG9hV0NRUFpCUWZGT1o3OVRXN2ZSc293MjBVTmV0cGJPRENEUUJEQlJYQ3h2eGhMVGgtUTFQLTNzcXpxT0Jla1Y2di1pWVBMNWZiOQ?oc=5",
-"source": "ChartMill",
-"published": "2026-12-15T19:05+00:00",
-"why": "High trading volume in key S&P 500 components indicates strong investor interest in prominent tech stocks.",
-"impact": "pos",
-"sectors": [
-{
-"code": "XLK",
-"dir": "pos"
-}
-],
-"stocks": [
-{
-"sym": "NVDA",
-"dir": "pos"
-},
-{
-"sym": "ORCL",
-"dir": "pos"
-},
-{
-"sym": "SNDK",
-"dir": "pos"
-}
-]
-},
-{
-"id": "061b6c78d2ae",
-"title": "JPMorgan Slashes S&P 500 Target to Street-Low 7,700 for 2027",
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWmRsUURFemhwbmJpMmRxQnFrVEQwUEdEZENRYy1QZ0FIS25yZllNbXBiakhWb0g1WVItOWg0S0d3VU93OWpFRVhPZVhFaUtaQ2t6SDExemdnX255aEU0ZnUyb3ZpbzJuMEdDWXIwTTZjVnlweVhkYmFNOTU1b0xLVENxOVZSNnQ1b1VQQjB3OFdLOUJsNll0dlZMUnVGTXRXZ1JtUDVGTFJRQVUzR1lCTA?oc=5",
-"source": "Bloomberg.com",
-"published": "2026-12-15T19:03+00:00",
-"why": "JPMorgan reducing its S&P 500 price forecast signals institutional concern over broader stock market performance.",
-"impact": "neg",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "dfd0cc631cc0",
-"title": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
-"link": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
-"source": "CNBC",
-"published": "2026-12-15T19:00+00:00",
-"why": "Declining 10-year Treasury yields reflect investors fleeing an ongoing sell-off in U.S. equities.",
-"impact": "neg",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "af3ffaa18118",
-"title": "Global debt crisis haunts housing recovery from Washington to Wall Street",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeWhheUZoUWFnQjZpVXJkVFk4eDNQdlNOSFpaZXc0cm1mRnVOQUZ0ek5vckxsb1FpeUlVc01oNHpVRGN0eDM4SWQ0QmVMZGo5TFlPRXJkUmYwUmotYlJVVzFSaUdtdWR0WkhvLUVKNE11djE3ekNOYnJQZ0RRcExrdFBnLU5QRGRiandCX3pWVldRZzJhc1BwazdYMFl5Wk5PdEpZYXlyX2RweE0tYVE?oc=5",
-"source": "Scotsman Guide",
-"published": "2026-12-15T18:48+00:00",
-"why": "Concerns over global debt levels are weighing negatively on the recovery of the U.S. housing market.",
-"impact": "neg",
-"sectors": [
-{
-"code": "XLRE",
-"dir": "neg"
-}
-],
-"stocks": []
-},
-{
-"id": "c9e78d659218",
-"title": "Intel Stock Could Have a Second Chance at Becoming a Wall Street Favorite",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeElBN0t0TTB4T1R5X3JoR2d3V1IwZVRuNjNDMzJpelY5QV9nRHBxanJCRVB3dGdWOXpDdWhTTmJ6eVlhWWVWNzFPVGJKSHl1ZGJHVVpHRzlwQ1Z5Z0U2dDhiU0tVU0U5OVc4U0lkUDU3UzZlVzFvTnZSOFFRS0IyYjR2dkVpYjl1blFmRFpxVk4ycnZFRG12d2RoTF9mUEg4SXFwQzdDV0RNZ0hwczNfeGsyVHVkU3Et?oc=5",
-"source": "24/7 Wall St.",
-"published": "2026-12-15T18:46+00:00",
-"why": "Positive commentary regarding Intel's stock suggests potential upside for the semiconductor company.",
-"impact": "pos",
-"sectors": [
-{
-"code": "XLK",
-"dir": "pos"
-}
-],
-"stocks": [
-{
-"sym": "INTC",
-"dir": "pos"
-}
-]
-},
-{
-"id": "519cb4830cb9",
-"title": "From record high to rounding error: S&P 500 nears year-end with modest gain",
-"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUlFmYjRXUHlTTVZ3eGQxa0NuOGpEQ3UyaWlPZEN6MkpDOUxveW40Wi1jaThSTmh5MElXeXBXRHlENlhmZ2ZOTDgzSFRjQzV5cGlZOUVOcV9taDBRNkN4ZGxEMGVNczh0a04ydUc0RWx5WHFaWmdIQ3liSk4wTlQ2Z2FHQ3dtN2ZJQllnYmxycmhuaUlLNkdYSmVkVzZJZVEycGsyRXhIQ2dENmdKYnZ0OXpiRmpsT2xWbU95WVdWR201ZW9KY3BmTUdrR2x4UWlJWWhBVkt4aHpQNEY2?oc=5",
-"source": "TradingView",
-"published": "2026-12-15T18:43+00:00",
-"why": "The S&P 500 is approaching the end of the year with modest gains after trading near record highs.",
-"impact": "mixed",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "f5fb3a63604c",
-"title": "Stocks waver on Wall Street as Big Tech remains unsteady following Monday\u2019s slide",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUk4ZHhfOGFCcG5ncmd5Yl8wcVA3cmZoOFVfcVlGa2lVVWlfTFN5UHZ0U3NGNTVDMDJtMlpad0FfZXJ4WUVZTnQxZ3J6WWQyajc0LUY3QVhCaWVCVHlvU3VVZFl0b09UY3BRT21FV2RjTE8tdEdncFhlUmk0WHZPaVdTZndNNXd0WDR3SC01Mm9paGs?oc=5",
-"source": "AP News",
-"published": "2026-12-15T18:38+00:00",
-"why": "U.S. stock indices wavered as major technology shares remained unstable following a prior sell-off.",
-"impact": "neg",
-"sectors": [
-{
-"code": "XLK",
-"dir": "neg"
-}
-],
-"stocks": []
-},
-{
-"id": "8f0875f81e02",
-"title": "Oracle pops 10% as analysts applaud earnings momentum",
-"link": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
-"source": "CNBC",
-"published": "2026-12-15T18:30+00:00",
-"why": "Oracle shares jumped 10% after analysts praised the company's strong quarterly earnings momentum.",
-"impact": "pos",
-"sectors": [
-{
-"code": "XLK",
-"dir": "pos"
-}
-],
-"stocks": [
-{
-"sym": "ORCL",
-"dir": "pos"
-}
-]
-},
-{
-"id": "38792bfd35d0",
-"title": "S&P 500 Forecast: SPX rises after Oracle earnings & mixed PPI data",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTXQ2VEc4N1ByLTZRbDRwRTVLUzE1MXNQYWQySFZTSmVCdjhyRDgtbXJ3N0lKcTkxM0RIbDMzUjFndTI1SWdnM3lPakh2RXpqUnUyQTBSU21BelZVX1ktenJzbEZlMG1iNTBQLWNwek90aVZ3aHMyR1hDNGdOV2V5djNSMzFWMWNsbkxHQjVwUThCbUpER21INF9ORjh2V3FRcTQxQ0hQWjE3ZkhWLVI4Zm1nWUVya0E?oc=5",
-"source": "Forex.com",
-"published": "2026-12-15T18:24+00:00",
-"why": "The S&P 500 rose following positive earnings from Oracle and mixed U.S. producer price index data.",
-"impact": "pos",
-"sectors": [
-{
-"code": "XLK",
-"dir": "pos"
-}
-],
-"stocks": [
-{
-"sym": "ORCL",
-"dir": "pos"
-}
-]
-},
-{
-"id": "e3c96221a78b",
-"title": "Disney trades in line with the S&P 500, but BofA sees room for more",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcUVzYUxWWm8zcU9EQ0V2RzRRSVBlYmRuRjMxYlZLM2N0UXc0SEU3OEpyYmlfdkVpX2xNc2dSamc5RXVjOTYxUDdZOUhrd3VwckdkYWxYU0UwS0Fsci11aDEtNkY2LXM3RmQwclNQYTFYMktpb3VsLXNCdzJjTWh1R2pqNHlGZnFyWUZOaFFicE15SUE?oc=5",
-"source": "Yahoo Finance",
-"published": "2026-12-15T18:23+00:00",
-"why": "Bank of America highlighted upside potential for Disney stock despite its performance matching the S&P 500.",
-"impact": "pos",
-"sectors": [
-{
-"code": "XLC",
-"dir": "pos"
-}
-],
-"stocks": [
-{
-"sym": "DIS",
-"dir": "pos"
-}
-]
-},
-{
-"id": "6de56a19a874",
-"title": "S&P 500 tumbles as bank, energy losses blunt AI gains; Oracle rises By Reuters",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNkIzWWk4X2tQUDBHcWZ5RnNPMF95MjUycGhBWGdYUEVPemJYbVBVY3RyNWcta1lCdk8yZnYxOXprb05LeUlKQWc3UTFwdXJDZ01QcEo2VXZST2ZUcmNua1k3TlhrN0hha09tN1U0bThnc0pOOTdVNDVLZjloMEx0VF96Tl9lWUxLNW9QMU8wSTNIV1YzWFItc3VrbUpJelZHcFZ3d200WW9NVFZja1BDaUR1Rmc4MlRUS0E?oc=5",
-"source": "Investing.com",
-"published": "2026-12-15T18:22+00:00",
-"why": "The S&P 500 dropped as losses in banking and energy stocks offset gains in technology and Oracle.",
-"impact": "neg",
-"sectors": [
-{
-"code": "XLF",
-"dir": "neg"
-},
-{
-"code": "XLE",
-"dir": "neg"
-},
-{
-"code": "XLK",
-"dir": "pos"
-}
-],
-"stocks": [
-{
-"sym": "ORCL",
-"dir": "pos"
-}
-]
-},
-{
-"id": "e9d08dc1b474",
-"title": "Fed's Williams says 'some further tightening' of US monetary policy likely",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlA4MENFb1liVlhCNmgtLXZ3VUxBNDhoVG9tWHl2MnFFQ1JlQ3lfeUlxMjVNTjE1UGRock9Wd1J0ZF9HZEJoQW5RWm80eUZVa3h4amhNX1d3RlhUU0ZCMFlfM181XzFqZjRWRmZZdVBZVWxUbWtjeFlucjJTN3ltdXVkbmlKREpmS2I1dEFuc19yd2FEQThHbXFHdFBiMERyOVE3RXNMcUtva0Z2T2xVcER0UQ?oc=5",
-"source": "Reuters",
-"published": "2026-12-15T18:16+00:00",
-"why": "Federal Reserve official John Williams signaled that further U.S. interest rate hikes remain likely.",
-"impact": "neg",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "3b32c415bf6c",
-"title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-"link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-"source": "CNBC",
-"published": "2026-12-15T18:11+00:00",
-"why": "Tesla shares advanced after the automaker secured European Union regulatory approval for its driver-assist software.",
-"impact": "pos",
-"sectors": [
-{
-"code": "XLY",
-"dir": "pos"
-}
-],
-"stocks": [
-{
-"sym": "TSLA",
-"dir": "pos"
-}
-]
-},
-{
-"id": "4081a7fa8e21",
-"title": "Producer price data adds to Wall Street's rate worries",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbjUyNk9vOS0yLWpibC01RklsdC1RZTd2UThiXzI5TmpsVm9hUDBmdE1jc0ZaQ2dqSEZ5czAyV2JmSHFMOUVZNGxVR0haT1R5WkxtQUhPaDc4RFFPYXZnOVZvTWJpY1cyOThvajFXbjdGUENTWVR3QThzTHVTUGktZ295ekdUTW5hM2toN0FPQUlYOHdPUk1OYi13?oc=5",
-"source": "Yahoo Finance",
-"published": "2026-12-15T18:04+00:00",
-"why": "U.S. producer price data heightened Wall Street concerns over sustained high interest rates.",
-"impact": "neg",
-"sectors": [],
-"stocks": []
-},
-{
-"id": "6aa7cda7d2e2",
-"title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-"link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-"source": "CNBC",
-"published": "2026-12-15T18:04+00:00",
-"why": "U.S. gasoline prices fell to multi-month lows, offering relief to consumers despite remaining elevated.",
-"impact": "pos",
-"sectors": [
-{
-"code": "XLE",
-"dir": "neg"
-}
-],
-"stocks": []
-},
-{
-"id": "e4ea84343c8a",
-"title": "S&P 500 tumbles as bank, energy losses blunt AI gains; Oracle rises",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5",
-"source": "Reuters",
-"published": "2026-12-15T17:38+00:00",
-"why": "Declines in banking and energy shares pulled the S&P 500 down despite advances in tech stock Oracle.",
-"impact": "neg",
-"sectors": [
-{
-"code": "XLF",
-"dir": "neg"
-},
-{
-"code": "XLE",
-"dir": "neg"
-},
-{
-"code": "XLK",
-"dir": "pos"
-}
-],
-"stocks": [
-{
-"sym": "ORCL",
-"dir": "pos"
-}
-]
-},
-{
-"id": "fbe1ca41be70",
-"title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-"link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-"source": "CNBC",
-"published": "2026-12-15T17:26+00:00",
-"why": "Principal Financial restored retirement account services following nearly two weeks of system outages.",
-"impact": "pos",
-"sectors": [
-{
-"code": "XLF",
-"dir": "pos"
-}
-],
-"stocks": [
-{
-"sym": "PFG",
-"dir": "pos"
-}
-]
-},
-{
-"id": "4a0f38ccce09",
-"title": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYk9kelBJNmFWS1hQbks0YVRrOHNvbUd0MFFIXzlSS2VnNnlEVHRfc3Z5ZERBNWp0UmluNG1EWVBxRi1YT29NOF92Q2xRV0tGcnEzaVlodk5ZZ0JiM2RrYmVGWllOUlhDYlVwd3VmeWpuakY3T2l3Z0Y3bVRNNTRjSFBsUDJkdVZOUFJLakZnazF0WTZ6VnZoOHVEUk9BY2E2SUE?oc=5",
-"source": "WSJ",
-"published": "2026-12-15T17:08+00:00",
-"why": "Congressional scrutiny over DoorDash's proposed merger creates regulatory uncertainty for the company.",
-"impact": "neg",
-"sectors": [
-{
-"code": "XLY",
-"dir": "neg"
-}
-],
-"stocks": [
-{
-"sym": "DASH",
-"dir": "neg"
-}
-]
-},
-{
-"id": "58344244ac71",
-"title": "Wall Street is mixed after hotter-than-expected core PPI, Oracle's earnings-led gains (SP500)",
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWmg3SWhJZzVRM3c5b1JxOHVCTGRfVXBLVEtWai0tTm9mNGxEaG1PX3JxaFlqQ2RpbEc2a1hhalJnWmxtelJIdlNZWFliWXA4c2tWNEF5eXN6czRLdEREenI2eGc4d1pPWTlkTXczS2RGaEtkWC1KamlxU3lMZF91TjNwLVNPTENXcFdTT2RSSzZ4bVhqT1FOUDJlM2JWMkJscEFnZXN1VXp1OS1DQXEyTmJrOXB3V0Q0cldQVW53?oc=5",
-"source": "Seeking Alpha",
-"published": "2026-12-15T17:02+00:00",
-"why": "Hotter-than-expected core wholesale inflation weighed on markets despite Oracle's earnings-driven stock gains.",
-"impact": "mixed",
-"sectors": [
-{
-"code": "XLK",
-"dir": "pos"
-}
-],
-"stocks": [
-{
-"sym": "ORCL",
-"dir": "pos"
-}
-]
-},
-{
-"id": "aa819c23b833",
-"title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-"link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-"source": "CNBC",
-"published": "2026-12-15T16:54+00:00",
-"why": "General Motors promoted key executives amid speculation regarding chief executive officer succession.",
-"impact": "mixed",
-"sectors": [
-{
-"code": "XLY",
-"dir": "pos"
-}
-],
-"stocks": [
-{
-"sym": "GM",
-"dir": "pos"
-}
-]
-},
-{
-"id": "c94fc99b5aa8",
-"title": "Lakers accuse Charter of possible \u2018theft\u2019 after company threatens to shut down TV deal: Read the letter",
-"link": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
-"source": "CNBC",
-"published": "2026-12-15T16:53+00:00",
-"why": "The Lakers accused Charter Communications of potential theft amid threats to terminate their local television agreement.",
-"impact": "neg",
-"sectors": [
-{
-"code": "XLC",
-"dir": "neg"
-}
-],
-"stocks": [
-{
-"sym": "CHTR",
-"dir": "neg"
-}
-]
-},
-{
-"id": "95bd55eb41ff",
-"title": "Oracle\u2019s AI Signal Was Strong, But Wall Street Still Slipped",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVE1nM2RJODJFUGtScEY5amhVV3ZKUVoyZlVsS0E1TElKZEMwaWpwckdyMjQ4bEdpOVk5WWhtWHQ4emMxalA3VG5ZdUpWZUpYTXBnb1BkTktmbDRrUGMza3Q4OVZUY19neG8xX0IyTkJ5YWplajRHdDJQRTJTcWJJdmw1SzRIdnc2SHkwdXFzU3Q?oc=5",
-"source": "Finimize",
-"published": "2026-12-15T16:48+00:00",
-"why": "Strong artificial intelligence indicators from Oracle boosted its outlook despite broader U.S. stock market declines.",
-"impact": "mixed",
-"sectors": [
-{
-"code": "XLK",
-"dir": "pos"
-}
-],
-"stocks": [
-{
-"sym": "ORCL",
-"dir": "pos"
-}
-]
-},
-{
-"id": "cf22f34d065e",
-"title": "Coinbase Takes on Wall Street With 57 US Stock Perpetuals",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNby1GX01fNkF1ZkxCaU45dWxqMjBXeFZURzZzYkFSVWFiVXdGYkFPMnhIWGtLVVlCanl6WDl3dkpCcGp5dURCSGtHNXhPZVJ4U1FmNzE1MFpfSTV3YkNZZjMxeGJmNG1sR1NxcHRMZG1NVXVHa2JERVFja09KMmZqX2FaY0FIZ2szZjBudlFTM2R5N0ZCdjRaV3lmbW9yRzhjR1poRUpRb1g1T0o5NmNxaGZoMTNLdw?oc=5",
-"source": "TradingView",
-"published": "2026-12-15T16:35+00:00",
-"why": "Coinbase expanded its trading offerings by launching fifty-seven U.S. stock perpetual futures contracts.",
-"impact": "pos",
-"sectors": [
-{
-"code": "XLF",
-"dir": "pos"
-}
-],
-"stocks": [
-{
-"sym": "COIN",
-"dir": "pos"
-}
-]
 }
 ]
 }
