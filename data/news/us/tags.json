@@ -93245,5 +93245,590 @@
 }
 ],
 "stocks": []
+},
+"ba6567609c10": {
+"relevant": false
+},
+"cac908d099b9": {
+"relevant": false
+},
+"c7a49dd551f4": {
+"relevant": true,
+"why": "The S&P 500 performance is a major indicator of U.S. market health and directly impacts share prices.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"4748fb0a87ab": {
+"relevant": false
+},
+"0a0237ecc447": {
+"relevant": false
+},
+"df574dec39b4": {
+"relevant": true,
+"why": "Analyst calls on major U.S. companies like Nvidia, Wells Fargo, Microsoft, and Oracle can directly move share prices.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+},
+{
+"sym": "WFC",
+"dir": "pos"
+},
+{
+"sym": "MSFT",
+"dir": "pos"
+},
+{
+"sym": "ORCL",
+"dir": "pos"
+}
+]
+},
+"76b37379ee77": {
+"relevant": true,
+"why": "Broad market direction driven by AI optimism directly affects U.S. stock prices.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6760682f5564": {
+"relevant": false
+},
+"52a7ce4c3d40": {
+"relevant": false
+},
+"b6c406e97c57": {
+"relevant": true,
+"why": "Legislative bans on foreign automakers impact the U.S. automotive industry and trade policy.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "F",
+"dir": "pos"
+},
+{
+"sym": "GM",
+"dir": "pos"
+}
+]
+},
+"e4b925885906": {
+"relevant": true,
+"why": "U.S. stock futures rallies indicate broader market direction and affect share prices.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"db7a5b4ac6e4": {
+"relevant": true,
+"why": "Market performance of the S&P 500 reflects U.S. economic and stock market health.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"71a6e8d60944": {
+"relevant": false
+},
+"c2c9e76efefd": {
+"relevant": true,
+"why": "Box office competition between major media companies can influence their share prices.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DIS",
+"dir": "pos"
+}
+]
+},
+"9eaa49dfed3b": {
+"relevant": true,
+"why": "Municipal legislation affecting a major U.S. corporation like Amazon can impact its operations and share price.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AMZN",
+"dir": "pos"
+}
+]
+},
+"20e73318da07": {
+"relevant": true,
+"why": "Clinical trial results for major pharmaceutical companies directly impact their stock prices.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLV",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MRNA",
+"dir": "pos"
+},
+{
+"sym": "MRK",
+"dir": "pos"
+}
+]
+},
+"2c90df37895d": {
+"relevant": true,
+"why": "Comments on Federal Reserve interest rate policies directly affect U.S. markets and borrowing costs.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"22ad41db7aad": {
+"relevant": true,
+"why": "The S&P 500's ongoing monthly decline indicates general weakness in U.S. equities.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"aa8593f12fa6": {
+"relevant": false
+},
+"94db4744baef": {
+"relevant": false
+},
+"d792a9079863": {
+"relevant": false
+},
+"a9a231528ed3": {
+"relevant": true,
+"why": "Market movement in S&P 500 futures and specific stock performance directly impacts investor sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "MRNA",
+"dir": "pos"
+}
+]
+},
+"0a6c5bf6ea07": {
+"relevant": false
+},
+"6959bebceb9e": {
+"relevant": false
+},
+"fe06fcd08a49": {
+"relevant": false
+},
+"ec9ee2d72c45": {
+"relevant": false
+},
+"537f747c212b": {
+"relevant": false
+},
+"b7296a7bb4e1": {
+"relevant": true,
+"why": "Accenture's earnings beat provides insight into the health of the IT services sector and market expectations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ACN",
+"dir": "pos"
+}
+]
+},
+"2c42ddec8a51": {
+"relevant": false
+},
+"f520c0b6f238": {
+"relevant": true,
+"why": "Frequent price revisions by companies are a key indicator of persistent inflation, which influences monetary policy.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"554b4f15169b": {
+"relevant": false
+},
+"d2222ff8b647": {
+"relevant": true,
+"why": "The capital intensity of AI infrastructure and financing challenges are critical themes for market valuation and sector growth.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "APO",
+"dir": "pos"
+}
+]
+},
+"e856557e0ef3": {
+"relevant": false
+},
+"da76b975e06b": {
+"relevant": true,
+"why": "Nvidia's valuation and growth expectations are major drivers for the broader technology sector and market indices.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"ca0fb27191ee": {
+"relevant": false
+},
+"c9e54fe6d5f5": {
+"relevant": true,
+"why": "Analyst revisions for Micron ahead of earnings are significant indicators for the semiconductor industry's performance.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "pos"
+}
+]
+},
+"dfae08b2a74c": {
+"relevant": false
+},
+"6c654ee65903": {
+"relevant": false
+},
+"0e47b7e66315": {
+"relevant": true,
+"why": "Financing developments in the AI sector involving major players like Nvidia impact market capital allocation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"7fc45ccf8ebd": {
+"relevant": false
+},
+"ef56af32d56f": {
+"relevant": true,
+"why": "Market sentiment is shifting positively ahead of key earnings reports from Micron, a major semiconductor company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "pos"
+}
+]
+},
+"876266722cff": {
+"relevant": true,
+"why": "Coinbase is expanding its product offerings by tokenizing financial assets, which directly impacts its business model and market valuation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "COIN",
+"dir": "pos"
+}
+]
+},
+"c719736d43a2": {
+"relevant": true,
+"why": "Positive market sentiment driven by AI investment news and anticipation of Micron's earnings report.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "pos"
+}
+]
+},
+"63635068e07b": {
+"relevant": true,
+"why": "Market futures are rising on news of an expanded AI accord, with specific focus on key stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "pos"
+},
+{
+"sym": "LEN",
+"dir": "pos"
+},
+{
+"sym": "NKE",
+"dir": "pos"
+}
+]
+},
+"ef6347e78826": {
+"relevant": true,
+"why": "Market futures are rising on news of an expanded AI accord, with specific focus on key stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "pos"
+},
+{
+"sym": "LEN",
+"dir": "pos"
+},
+{
+"sym": "NKE",
+"dir": "pos"
+},
+{
+"sym": "XOM",
+"dir": "pos"
+}
+]
+},
+"132e0b11f854": {
+"relevant": false
+},
+"0a09db40da2a": {
+"relevant": true,
+"why": "Market futures are reacting negatively to Federal Reserve interest rate policy decisions.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0694c62c868f": {
+"relevant": false
+},
+"71b545adbefa": {
+"relevant": false
+},
+"1bd5b950d410": {
+"relevant": true,
+"why": "Discrepancy between market pricing and economic forecasts regarding recession risk can influence investor behavior and market volatility.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"d7f58652d1ff": {
+"relevant": true,
+"why": "General market sentiment is positive as investors look to sustain a rebound.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"a96d1ec32bf9": {
+"relevant": true,
+"why": "Performance analysis of a specific listed company relative to the broader market index.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "TDY",
+"dir": "pos"
+}
+]
+},
+"cce01a3c7fcb": {
+"relevant": true,
+"why": "Significant international trade developments can impact global supply chains and US-listed companies with international exposure.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLI",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"bacdf88637be": {
+"relevant": true,
+"why": "Analyst commentary predicting a further decline in the S&P 500 index can influence market sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"174d385101af": {
+"relevant": true,
+"why": "New 52-week lows for multiple S&P 500 stocks indicate negative momentum for those specific companies.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"5114244a1a07": {
+"relevant": true,
+"why": "A major capital investment by a large-cap energy company impacts its long-term strategy and financial outlook.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "XOM",
+"dir": "pos"
+}
+]
+},
+"b17eec70849b": {
+"relevant": false
+},
+"f5765a968643": {
+"relevant": true,
+"why": "Reporting on specific stock movers provides insight into sector-specific performance and market volatility.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "JBL",
+"dir": "pos"
+},
+{
+"sym": "CIEN",
+"dir": "pos"
+},
+{
+"sym": "P",
+"dir": "pos"
+},
+{
+"sym": "LVS",
+"dir": "neg"
+},
+{
+"sym": "CMG",
+"dir": "neg"
+}
+]
+},
+"d49583d6c78b": {
+"relevant": true,
+"why": "AI-related stock performance is a primary driver of current market gains.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4b173996effd": {
+"relevant": true,
+"why": "Global market trends and Federal Reserve outlooks are key factors influencing US market sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
 }
 }

@@ -26368,5 +26368,129 @@
 "dir": "pos"
 }
 ]
+},
+"d08aad468b2b": {
+"relevant": true,
+"v": 2,
+"why": "Bumper harvests driving down rice prices can ease food inflation while impacting revenue for agricultural producers and food suppliers.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FBT",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"50256e771d17": {
+"relevant": true,
+"v": 2,
+"why": "A 0.77% drop in the key stock index indicates broad negative sentiment across Sri Lanka's equity market.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"57d120c2a7ff": {
+"relevant": false,
+"v": 2
+},
+"9e124bc95768": {
+"relevant": false,
+"v": 2
+},
+"0dd5a5ea3ff8": {
+"relevant": true,
+"v": 2,
+"why": "Slower GDP growth during the peak festive season may curb retail sales and consumer demand across consumer-facing sectors.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RET",
+"dir": "neg"
+},
+{
+"code": "FBT",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"4e73aa973987": {
+"relevant": false,
+"v": 2
+},
+"e3796dc6bd8c": {
+"relevant": false,
+"v": 2
+},
+"f34fe49e7b89": {
+"relevant": false,
+"v": 2
+},
+"769d2652b020": {
+"relevant": false,
+"v": 2
+},
+"2baa02b517f4": {
+"relevant": true,
+"v": 2,
+"why": "Listed companies Ambeon and Myland participating in an FDI mineral development model could enhance earnings and investment in the sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "RE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "TAP.N0000",
+"dir": "pos"
+},
+{
+"sym": "GREG.N0000",
+"dir": "pos"
+},
+{
+"sym": "MDL.N0000",
+"dir": "pos"
+}
+]
+},
+"8345bc41f042": {
+"relevant": false,
+"v": 2
+},
+"0c6cca84ab67": {
+"relevant": false,
+"v": 2
+},
+"fa4de46a9777": {
+"relevant": false,
+"v": 2
+},
+"eedabfa7a905": {
+"relevant": false,
+"v": 2
+},
+"cde3bc7a275a": {
+"relevant": false,
+"v": 2
+},
+"143efc8a8801": {
+"relevant": true,
+"v": 2,
+"why": "A $98 million ADB loan supports government finances and funds digital economy initiatives, bolstering foreign capital inflows.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"76fd845b788e": {
+"relevant": true,
+"v": 2,
+"why": "Economic growth of 2.6% signals recovering macroeconomic health, positively influencing investor sentiment across listed sectors.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
 }
 }
