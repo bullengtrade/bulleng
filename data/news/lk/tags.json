@@ -26236,5 +26236,137 @@
 "fb150b3ced1f": {
 "relevant": false,
 "v": 2
+},
+"62e4c20b6d61": {
+"relevant": true,
+"v": 2,
+"why": "Government debt dispute legal challenges can impact sovereign risk ratings and macroeconomic stability.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+},
+{
+"code": "DF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"b49f6e448a91": {
+"relevant": false,
+"v": 2
+},
+"1a64da243e9e": {
+"relevant": true,
+"v": 2,
+"why": "Environmental projects focusing on alternatives to plastics can affect local packaging and manufacturing companies.",
+"impact": "pos",
+"sectors": [
+{
+"code": "MAT",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ALUM.N0000",
+"dir": "pos"
+}
+]
+},
+"c3009b6c974a": {
+"relevant": true,
+"v": 2,
+"why": "Export mentoring programs support women-led businesses, potentially boosting export earnings and economic activity.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"69a7ea91abd9": {
+"relevant": true,
+"v": 2,
+"why": "Economic integration and manufacturing ties between India and Sri Lanka can enhance cross-border trade and industrial growth.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"379d0ec2907a": {
+"relevant": false,
+"v": 2
+},
+"27821d805479": {
+"relevant": true,
+"v": 2,
+"why": "Slowing GDP growth indicates a softening domestic economy, which can impact corporate earnings across various sectors.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CG",
+"dir": "neg"
+},
+{
+"code": "BNK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"74ba6a72fdae": {
+"relevant": false,
+"v": 2
+},
+"4795e8ce4367": {
+"relevant": false,
+"v": 2
+},
+"459514579dca": {
+"relevant": true,
+"v": 2,
+"why": "Slowing quarterly economic growth signals weaker macroeconomic performance, impacting investor sentiment and corporate profitability.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+},
+{
+"code": "CG",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"f0f21b0a187b": {
+"relevant": false,
+"v": 2
+},
+"f057f8a292b4": {
+"relevant": false,
+"v": 2
+},
+"59627aac346e": {
+"relevant": true,
+"v": 2,
+"why": "A major ADB loan for digital transformation supports technological infrastructure and benefits tech service providers.",
+"impact": "pos",
+"sectors": [
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HBS.N0000",
+"dir": "pos"
+}
+]
 }
 }

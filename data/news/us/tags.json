@@ -92733,5 +92733,517 @@
 "impact": "neg",
 "sectors": [],
 "stocks": []
+},
+"3057b2356ac1": {
+"relevant": false
+},
+"f874b3e700aa": {
+"relevant": false
+},
+"f79b33e4f215": {
+"relevant": false
+},
+"b2b59403f488": {
+"relevant": false
+},
+"dd8f0fb27443": {
+"relevant": false
+},
+"18ea027d7db6": {
+"relevant": false
+},
+"ef204b92805b": {
+"relevant": false
+},
+"279ece070221": {
+"relevant": false
+},
+"b4ca6195ec00": {
+"relevant": false
+},
+"6a8154c42779": {
+"relevant": false
+},
+"b26909d4c2f7": {
+"relevant": true,
+"why": "Wall Street analysts are turning bullish on Coherent, which could drive positive momentum for the stock.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "COHR",
+"dir": "pos"
+}
+]
+},
+"562b4fd3420c": {
+"relevant": false
+},
+"507a716d8088": {
+"relevant": true,
+"why": "Coinbase is expanding into stock perpetuals, potentially boosting revenue and trading activity on its platform.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "COIN",
+"dir": "pos"
+}
+]
+},
+"8de79de0ce43": {
+"relevant": false
+},
+"fdf9829f4632": {
+"relevant": true,
+"why": "U.S. equity futures are rising following a tech rebound, highlighting key U.S. stocks in focus.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLF",
+"dir": "pos"
+},
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LEN",
+"dir": "pos"
+},
+{
+"sym": "JBL",
+"dir": "pos"
+},
+{
+"sym": "SCHW",
+"dir": "pos"
+},
+{
+"sym": "SNDK",
+"dir": "pos"
+}
+]
+},
+"4c396f974fcd": {
+"relevant": false
+},
+"82c4809aabf4": {
+"relevant": false
+},
+"db0d1167a3cb": {
+"relevant": false
+},
+"5abd25939d6c": {
+"relevant": false
+},
+"83623747f411": {
+"relevant": false
+},
+"a4fe92e3073f": {
+"relevant": true,
+"why": "Wall Street analysts project stock market gains but lower their forecasts due to growing economic risks.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"c657c53601c8": {
+"relevant": true,
+"why": "Federal Reserve officials delivered testimony to Congress regarding banking supervision and financial regulations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1f3e1adcfe3f": {
+"relevant": true,
+"why": "A strong rally in artificial intelligence chip stocks pushed major US stock indexes sharply higher.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"a7893beebf02": {
+"relevant": false
+},
+"f76e255e87e6": {
+"relevant": true,
+"why": "Global stock markets advanced following positive momentum on Wall Street ahead of upcoming central bank decisions.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"35e3b4f099a0": {
+"relevant": false
+},
+"337ef2dc95d0": {
+"relevant": false
+},
+"e72e36515b0d": {
+"relevant": false
+},
+"5b8ca9c927e5": {
+"relevant": true,
+"why": "Microsoft and Amazon agreed to join a voluntary government framework focused on artificial intelligence safety.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MSFT",
+"dir": "pos"
+},
+{
+"sym": "AMZN",
+"dir": "pos"
+}
+]
+},
+"b9fcb157e461": {
+"relevant": true,
+"why": "US trade policy aims to boost Boeing sales in India, though Indian airlines face capacity constraints.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLI",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BA",
+"dir": "pos"
+}
+]
+},
+"6bb7e42ff447": {
+"relevant": true,
+"why": "A BTIG technical strategist cautioned that the S&P 500 has not reached a market bottom yet.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"48dd03cd1768": {
+"relevant": true,
+"why": "Proposed legislation targeting Amazon's delivery model could create broader regulatory challenges for logistics operations across America.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "AMZN",
+"dir": "neg"
+}
+]
+},
+"ff98eda2b5b2": {
+"relevant": true,
+"why": "A rebound in semiconductor shares lifted Wall Street despite ongoing macroeconomic concerns.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"42c028d35545": {
+"relevant": true,
+"why": "The Senate passed trade legislation blocking Chinese automakers from entering the US domestic market.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b98e05944fdb": {
+"relevant": true,
+"why": "The Dallas Federal Reserve published its quarterly survey detailing economic conditions across the oil and gas industry.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7bfebacf5b0b": {
+"relevant": true,
+"why": "US banking regulators sought public feedback on resolution planning guidelines for large financial institutions.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"5d5933bf251e": {
+"relevant": true,
+"why": "US equity futures rose as key semiconductor and technology stocks gained before the open.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "META",
+"dir": "pos"
+},
+{
+"sym": "NVDA",
+"dir": "pos"
+},
+{
+"sym": "AVGO",
+"dir": "pos"
+}
+]
+},
+"5290be6e75bb": {
+"relevant": true,
+"why": "US stock benchmarks advanced significantly due to strength in major technology shares.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"cd46a82344c5": {
+"relevant": true,
+"why": "Market analysts note that selling pressure on the S&P 500 is beginning to subside.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"a251cbc2e52c": {
+"relevant": true,
+"why": "European central banks are preparing to raise interest rates following monetary tightening policies by the US Federal Reserve.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"1cc8e555ab40": {
+"relevant": false
+},
+"c6bf1db3f58d": {
+"relevant": false
+},
+"8a6480cc74c9": {
+"relevant": false
+},
+"805a51878086": {
+"relevant": true,
+"why": "A GAO report on Federal Reserve stress tests directly impacts regulatory expectations for the banking sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"105a18f9aaed": {
+"relevant": true,
+"why": "Market outlooks from major investment banks like JPMorgan and Goldman Sachs are significant drivers of investor sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"d7aa92fd1fd0": {
+"relevant": true,
+"why": "Analysis of semiconductor sector performance and S&P 500 market gaps provides actionable insight for equity investors.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"02dce06e83f5": {
+"relevant": true,
+"why": "Large-scale capital investment projects by major manufacturers like TSMC significantly impact regional economic development and the technology supply chain.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9c6cbc0d8815": {
+"relevant": false
+},
+"888b352c6ebb": {
+"relevant": false
+},
+"255ba745e4bb": {
+"relevant": false
+},
+"e44f118f4d81": {
+"relevant": true,
+"why": "Market performance updates regarding tech-led rallies are essential for tracking broader equity market trends.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9c047c496856": {
+"relevant": true,
+"why": "Warnings from Federal Reserve officials regarding digital infrastructure vulnerabilities could impact cybersecurity and financial sector valuations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"74aeb82525c8": {
+"relevant": true,
+"why": "U.S. jobs data and Wall Street market movements are primary indicators for economic health and interest rate expectations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"7d9b1ac909aa": {
+"relevant": true,
+"why": "Significant market value fluctuations in the tech sector directly impact investor portfolios and broader market stability.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"933d63f9a9e2": {
+"relevant": true,
+"why": "Company-specific stock performance and competitive pressures in the autonomous vehicle market are material to shareholders.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "UBER",
+"dir": "neg"
+}
+]
+},
+"1e027eebef1b": {
+"relevant": true,
+"why": "Changes in leadership for key congressional committees overseeing banking and agriculture will influence future regulatory and economic policy.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b5b7f551458d": {
+"relevant": true,
+"why": "Broad market rallies led by specific sectors provide critical context for current investor risk appetite.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"3a66622b0132": {
+"relevant": false
+},
+"ee9c2c739b20": {
+"relevant": true,
+"why": "General updates on the U.S. economy are fundamental to market analysis and investment strategy.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"e8e344237d2e": {
+"relevant": true,
+"why": "The inverse relationship between the U.S. dollar and commodity prices is a key indicator of macroeconomic trends.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLB",
+"dir": "neg"
+}
+],
+"stocks": []
 }
 }
