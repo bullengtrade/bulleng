@@ -26654,5 +26654,245 @@
 "dir": "pos"
 }
 ]
+},
+"73491b213cce": {
+"relevant": true,
+"v": 2,
+"why": "The event facilitates networking between startups and investors, potentially boosting capital flow into the tech and innovation sectors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"bd61f5b9a0de": {
+"relevant": true,
+"v": 2,
+"why": "The ADB loan provides essential funding for digital infrastructure, supporting the growth of the digital economy and related service providers.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TEL",
+"dir": "pos"
+},
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d228efc18e5a": {
+"relevant": true,
+"v": 2,
+"why": "Improved data availability for SMEs reduces credit risk, enabling banks to expand their loan portfolios and increase interest income.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"862ff9fb1cb8": {
+"relevant": true,
+"v": 2,
+"why": "Market performance and turnover trends are direct indicators of investor sentiment and liquidity in the CSE.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"cd71064e8076": {
+"relevant": true,
+"v": 2,
+"why": "QR-based lending initiatives aim to increase financial inclusion and credit access for SMEs, benefiting the banking sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"cf6ef2795316": {
+"relevant": true,
+"v": 2,
+"why": "Expanding credit access through digital payments supports SME growth, which is a key driver for banking sector loan expansion.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"94271e759b80": {
+"relevant": true,
+"v": 2,
+"why": "QR-based lending facilitates easier credit access for SMEs, potentially increasing loan volumes for financial institutions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"af133690ede9": {
+"relevant": false,
+"v": 2
+},
+"7e613d7a4ba1": {
+"relevant": true,
+"v": 2,
+"why": "Strong customs revenue performance indicates improved government fiscal health and potential for better trade facilitation.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"dd3751343e12": {
+"relevant": true,
+"v": 2,
+"why": "Low capital expenditure utilization suggests delays in infrastructure projects, which can hinder economic growth and construction sector activity.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CG",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"5aaf1bf3d5e5": {
+"relevant": false,
+"v": 2
+},
+"17ecc653c9e9": {
+"relevant": true,
+"v": 2,
+"why": "Slower economic growth and rising energy costs negatively impact corporate earnings and overall market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "EGY",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"2bed108bf70e": {
+"relevant": true,
+"v": 2,
+"why": "Securing international shipbuilding contracts boosts revenue and operational capacity for the company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TRP",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DOCK.N0000",
+"dir": "pos"
+}
+]
+},
+"04a081f74abb": {
+"relevant": false,
+"v": 2
+},
+"18772f5600ca": {
+"relevant": true,
+"v": 2,
+"why": "Legal defeats regarding sovereign debt impact investor confidence and the country's fiscal risk profile.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"c9202895b9fe": {
+"relevant": true,
+"v": 2,
+"why": "Economic policy shifts in response to legal challenges affect investor sentiment and the broader macroeconomic outlook.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"497b17ddbaaa": {
+"relevant": false,
+"v": 2
+},
+"1d141f6471d1": {
+"relevant": true,
+"v": 2,
+"why": "Changes to Central Bank independence impact monetary policy stability, inflation expectations, and interest rate outlooks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"39b1f3047a34": {
+"relevant": true,
+"v": 2,
+"why": "Expansion of retail and medical facilities indicates growth in the company's operational footprint and revenue streams.",
+"impact": "pos",
+"sectors": [
+{
+"code": "RET",
+"dir": "pos"
+},
+{
+"code": "HES",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SHL.N0000",
+"dir": "pos"
+}
+]
+},
+"14fe3b3b6769": {
+"relevant": true,
+"v": 2,
+"why": "Market movements in capital goods and telecommunications reflect sector-specific investor confidence and economic activity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+},
+{
+"code": "TEL",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ecca691f1099": {
+"relevant": false,
+"v": 2
 }
 }

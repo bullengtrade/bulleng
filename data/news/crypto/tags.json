@@ -132740,5 +132740,782 @@
 "impact": "mixed",
 "sectors": [],
 "stocks": []
+},
+"0397cce7381c": {
+"relevant": true,
+"why": "Surging crash protection premiums driven by quantum risk concerns signal heavy downside hedging and bearish sentiment for Bitcoin.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"3cbdebd160fd": {
+"relevant": true,
+"why": "Discussion of potential long-term recovery factors for Bitcoin highlights key technical hurdles and institutional ETF dependence.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"3a36b4c32a87": {
+"relevant": false
+},
+"b64f70b3236a": {
+"relevant": true,
+"why": "Massive increases in crypto theft undermine confidence in the security of the broader digital asset ecosystem.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"b839fb113e64": {
+"relevant": false
+},
+"bc977de931c5": {
+"relevant": true,
+"why": "Adoption of stablecoin subscriptions by a major bank for tokenized funds expands institutional real-world asset use.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+},
+{
+"code": "real-world-assets-rwa",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c63b7670f4a2": {
+"relevant": true,
+"why": "Technical analysis of critical support levels for Bitcoin directly impacts trader sentiment and price expectations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"7df5f534d11b": {
+"relevant": true,
+"why": "Speculation regarding Satoshi Nakamoto's Bitcoin holdings raises governance and supply overhang concerns for the market.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"4cba7342f3a7": {
+"relevant": true,
+"why": "Significant unrealized paper losses indicate widespread market capitulation and severe bearish pressure on Bitcoin.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"4e3e07a53b1a": {
+"relevant": true,
+"why": "Dormant Bitcoin whale movements can trigger market fears of imminent supply dump and increased selling pressure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"dadf2329e724": {
+"relevant": true,
+"why": "Circle advocating for quantum-resistant signature standards on Ethereum impacts network security upgrades and developer consensus.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"8f1ccf2c93c6": {
+"relevant": true,
+"why": "Surging stablecoin reserves on Binance amid a severe Bitcoin drawdown reflect high risk aversion and capital flight to cash.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+},
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"7bece5b7900b": {
+"relevant": false
+},
+"47c9cb706bb5": {
+"relevant": true,
+"why": "An acquisition by crypto payments firm Mesh expands crypto-fiat infrastructure and payment adoption in Latin America.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"ac1d2efa02e6": {
+"relevant": true,
+"why": "A recap of sustained price declines for Bitcoin reflects persistent negative market momentum and poor annual performance.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"bcc239a72c34": {
+"relevant": true,
+"why": "Ethereum being evaluated as more resilient against emerging tech threats boosts its relative standing over Bitcoin.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"4cf5da76a1c9": {
+"relevant": true,
+"why": "Partnership between Broadridge and Superstate expands real-world corporate governance onto the blockchain.",
+"impact": "pos",
+"sectors": [
+{
+"code": "real-world-assets-rwa",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6eadf032a1c5": {
+"relevant": true,
+"why": "Launch of a lending vault for EURC provides additional yield utility and adoption for the euro stablecoin.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "EURC",
+"dir": "pos"
+}
+]
+},
+"087e636bea62": {
+"relevant": false
+},
+"3842cf1b869e": {
+"relevant": true,
+"why": "ETF outflows, lowered bank price targets, and security warning flags combine to create heavy downward pressure on Bitcoin.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"d533835c2e78": {
+"relevant": true,
+"why": "The headline reports on Ethereum ETF inflows, which directly impacts market sentiment and liquidity for the asset.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"5f409bf0bb93": {
+"relevant": true,
+"why": "Regulatory developments regarding Tether and large-scale Bitcoin holdings are significant market-moving events.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "USDT",
+"dir": "neg"
+},
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a0599b7ee2eb": {
+"relevant": true,
+"why": "Aave's treasury management and debt resolution decisions directly affect the protocol's governance and financial health.",
+"impact": "pos",
+"sectors": [
+{
+"code": "decentralized-finance-defi",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AAVE",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"b1d173f8a5de": {
+"relevant": true,
+"why": "Large whale movements of Bitcoin can signal potential market shifts or selling pressure.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a9ad04936d5e": {
+"relevant": true,
+"why": "Jurisdictional friendliness toward crypto is a key driver for global blockchain adoption and capital flow.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"20450b5ad52e": {
+"relevant": false
+},
+"9d62b02b9bac": {
+"relevant": true,
+"why": "Market analysis regarding Bitcoin's price trajectory and volatility is relevant to crypto market participants.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"e958ebfb748c": {
+"relevant": true,
+"why": "Technical upgrades concerning quantum resistance are critical for the long-term security and adoption of Bitcoin.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0d49b06ba156": {
+"relevant": true,
+"why": "Institutional buying behavior in Bitcoin ETFs is a primary indicator of market demand.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"85743e3d4407": {
+"relevant": true,
+"why": "EU sanctions targeting crypto networks represent significant regulatory pressure that can impact market liquidity.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"c8ca96ff8469": {
+"relevant": true,
+"why": "Market outlooks for Bitcoin influence investor sentiment and capital allocation strategies.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"2491fc010450": {
+"relevant": true,
+"why": "Macro-level outlooks for the crypto industry help investors assess risk and market cycles.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"4095fef7c41a": {
+"relevant": false
+},
+"160361b94502": {
+"relevant": true,
+"why": "Risk assessments by major financial institutions influence institutional adoption and capital flow into specific blockchains.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+},
+{
+"code": "layer-2",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "SOL",
+"dir": "neg"
+},
+{
+"sym": "ARB",
+"dir": "neg"
+}
+]
+},
+"018492abd366": {
+"relevant": true,
+"why": "Expert commentary on Bitcoin's technical evolution impacts long-term valuation and security perceptions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"b456b684ebde": {
+"relevant": true,
+"why": "Market performance updates for major assets provide context for current investor sentiment and price trends.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+},
+{
+"sym": "XRP",
+"dir": "neg"
+}
+]
+},
+"a0d3cbebdb4a": {
+"relevant": true,
+"why": "New consumer protection legislation in Brazil impacts the regulatory environment for crypto exchanges and users.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"f04c570a135f": {
+"relevant": true,
+"why": "Token migration and supply management are significant events for protocol governance and tokenomics.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-2",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"77b51e1bd3a8": {
+"relevant": true,
+"why": "Macroeconomic factors like Fed policy remain primary drivers for Bitcoin price action.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5388daf4cf15": {
+"relevant": true,
+"why": "Growth in regulated derivatives volume indicates increased institutional participation and exchange health.",
+"impact": "pos",
+"sectors": [
+{
+"code": "exchange-based-tokens",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "OKB",
+"dir": "pos"
+}
+]
+},
+"311fba318b84": {
+"relevant": true,
+"why": "The headline discusses Bitcoin's price action and market sentiment, which directly impacts crypto market participants.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"f8c3c4bd0071": {
+"relevant": false
+},
+"cb03d8475a96": {
+"relevant": true,
+"why": "Significant portfolio losses by high-profile political figures can influence market sentiment and public perception of crypto assets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"3618814402e3": {
+"relevant": false
+},
+"dfce6f38d996": {
+"relevant": true,
+"why": "Reports on Bitcoin's price decline and weak market appetite are directly relevant to crypto market performance.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"8b5193cc3bb2": {
+"relevant": true,
+"why": "ETF outflows and market fear indices are key indicators that influence crypto price movements.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"30917ddf058c": {
+"relevant": true,
+"why": "Concerns regarding quantum security and relative performance between major assets like Ether and Bitcoin affect market dynamics.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"e8b2e9fafcca": {
+"relevant": false
+},
+"8d891e66f3da": {
+"relevant": true,
+"why": "Large-scale losses in crypto holdings associated with prominent figures can impact market confidence.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"4677720d479c": {
+"relevant": true,
+"why": "Large movements of dormant Bitcoin can signal potential sell pressure or changes in long-term holder behavior.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"74af365a438c": {
+"relevant": true,
+"why": "Macroeconomic comparisons between Bitcoin and risk-free assets directly influence investor allocation and price trends.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"0762a72bf716": {
+"relevant": true,
+"why": "Regulatory approval for crypto-related firms in major jurisdictions is a key indicator of blockchain adoption.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"dbd3a104744d": {
+"relevant": true,
+"why": "Bitcoin's price movement in relation to broader financial markets is a primary indicator for crypto traders.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"a13041e749ac": {
+"relevant": true,
+"why": "Security concerns impacting Ethereum's price are directly relevant to crypto market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"0c615803b167": {
+"relevant": true,
+"why": "Large movements of dormant Bitcoin can signal potential sell pressure or changes in long-term holder behavior.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"7cbecf7630eb": {
+"relevant": true,
+"why": "Market pulse updates provide essential context for ongoing crypto market volatility and trends.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"a9055a5e3dbf": {
+"relevant": true,
+"why": "The divergence between traditional tech stocks and Bitcoin is a critical metric for crypto market analysis.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"cff5136831f6": {
+"relevant": true,
+"why": "Regulatory crackdowns and bans on crypto sectors in specific regions significantly impact market access and sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"1b6973fb2ce8": {
+"relevant": true,
+"why": "Government-backed crypto zones represent significant developments in blockchain adoption and regulatory frameworks.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"59ccd1809a15": {
+"relevant": true,
+"why": "Actions by influential figures like CZ regarding Bitcoin and BNB are closely watched by the market.",
+"impact": "pos",
+"sectors": [
+{
+"code": "exchange-based-tokens",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BNB",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
 }
 }
