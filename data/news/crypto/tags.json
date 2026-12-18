@@ -131968,5 +131968,777 @@
 "dir": "pos"
 }
 ]
+},
+"a1e082ed1788": {
+"relevant": true,
+"why": "Europe's regulatory framework and market development significantly impact overall crypto adoption and market sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"232b46cb44fa": {
+"relevant": true,
+"why": "Stablecoin tests and regulatory caps in major Asian and UK markets directly influence stablecoin adoption and liquidity.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9721961aee76": {
+"relevant": true,
+"why": "Institutional adoption of Bitcoin as a treasury reserve asset is a major bullish driver for cryptocurrency valuation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"ad68fba4bd0e": {
+"relevant": true,
+"why": "Bitcoin price movements and market bottom analysis directly affect crypto market sentiment and trading.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"0256385ab0b9": {
+"relevant": false
+},
+"b5010897e42b": {
+"relevant": true,
+"why": "Massive crypto thefts highlight security risks and regulatory pressures that can impact market confidence.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"1eadac9e93c9": {
+"relevant": true,
+"why": "Higher bond yields offer competing macro returns that can draw capital away from risk-on crypto assets like Bitcoin.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"140b7774cc82": {
+"relevant": true,
+"why": "Favorable credit ratings and risk assessments for Ethereum can drive institutional investment and push prices higher.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"676e8e18fc07": {
+"relevant": true,
+"why": "Protocol upgrades addressing long-term quantum security are crucial technical developments for Bitcoin's network health.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a1466f99e19b": {
+"relevant": true,
+"why": "SEC regulatory proposals regarding stablecoins could alter market dynamics and institutional adoption of specific tokens.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0ff70ae399e2": {
+"relevant": true,
+"why": "Technical upgrades and exposure metrics for Bitcoin impact network security and market perception.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"65263305ddde": {
+"relevant": true,
+"why": "ETF outflows and broader market volatility directly drive short-term price pressure and sentiment for Bitcoin.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"aa896c0bb320": {
+"relevant": true,
+"why": "Macroeconomic correlation shifts between Bitcoin and traditional bonds influence institutional portfolio allocation strategies.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"27289a0adf38": {
+"relevant": true,
+"why": "Industry feedback on Ethereum's protocol upgrades directly affects developer consensus and network roadmap implementation.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"5776f2ac1bcf": {
+"relevant": true,
+"why": "Macroeconomic correlation shifts between Bitcoin and traditional bonds influence institutional portfolio allocation strategies.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"74fe44a45695": {
+"relevant": true,
+"why": "ETF flow comparisons and macroeconomic pressures from Federal Reserve policies impact crypto investment product demand.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"2f27993b68b5": {
+"relevant": true,
+"why": "Revised developer proposals for quantum upgrades demonstrate active network governance and security adaptations for Bitcoin.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"2d557be5b84f": {
+"relevant": true,
+"why": "New bank-issued stablecoins expand institutional stablecoin offerings and liquidity within the crypto ecosystem.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"3db37013e66c": {
+"relevant": true,
+"why": "Large-scale deployment and supply fluctuations of stablecoins directly impact liquidity and capital flows in crypto markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+},
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "USD1",
+"dir": "pos"
+}
+]
+},
+"c2734e1bbf71": {
+"relevant": true,
+"why": "Technical price analysis and resistance levels for major assets guide short-term trader expectations and market direction.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "XRP",
+"dir": "pos"
+}
+]
+},
+"83d658bd04a9": {
+"relevant": false
+},
+"504aecb4947e": {
+"relevant": true,
+"why": "Ethereum's planned quantum-resistant upgrade affects the network's long-term security and market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"390fc6a42c83": {
+"relevant": false
+},
+"f2264df9b429": {
+"relevant": true,
+"why": "Significant Bitcoin ETF outflows and relative Ethereum performance directly impact crypto asset market dynamics.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"28d120fd50fe": {
+"relevant": false
+},
+"9b943dd836a2": {
+"relevant": true,
+"why": "Bitcoin trading below key levels and facing weekly losses reflects immediate bearish crypto market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"2d719b2e9205": {
+"relevant": true,
+"why": "Bitcoin reclaiming price levels drives rallies across crypto-linked stocks and market optimism.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"b3f7b945db03": {
+"relevant": true,
+"why": "Coinbase shifting its strategic focus indicates major business model evolution for top crypto exchanges.",
+"impact": "pos",
+"sectors": [
+{
+"code": "exchange-based-tokens",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"acfa0e0391cf": {
+"relevant": false
+},
+"7875cc9ae4aa": {
+"relevant": true,
+"why": "Binance developing quantum protection strategies addresses major security concerns for the crypto exchange sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "exchange-based-tokens",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BNB",
+"dir": "pos"
+}
+]
+},
+"57a638c47654": {
+"relevant": false
+},
+"01c29952781e": {
+"relevant": true,
+"why": "Major cryptoassets climbing despite extreme fear indicates resilience and shifting market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "XRP",
+"dir": "pos"
+},
+{
+"sym": "DOGE",
+"dir": "pos"
+}
+]
+},
+"bdfed8c0a433": {
+"relevant": true,
+"why": "A sudden 8% jump in Bitcoin triggers a broader crypto market rally.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"c1d3b9588308": {
+"relevant": true,
+"why": "Government policy shift toward wider crypto transaction acceptance boosts blockchain adoption and market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"428f3a7454ff": {
+"relevant": true,
+"why": "Record short interest in Bitcoin ETFs driven by quantum fears impacts market positioning and derivatives.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"121a0835f012": {
+"relevant": true,
+"why": "Major crypto exchanges expanding retail perpetual futures offerings increases derivatives market access in Australia.",
+"impact": "pos",
+"sectors": [
+{
+"code": "exchange-based-tokens",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d740fea34df7": {
+"relevant": true,
+"why": "Perceptions of quantum-readiness can shift investor capital between Ethereum and other layer-1 assets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"faefaf5402df": {
+"relevant": true,
+"why": "Expanding crypto loan limits for institutional clients highlights growing institutional engagement on Coinbase.",
+"impact": "pos",
+"sectors": [
+{
+"code": "exchange-based-tokens",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9140ae125830": {
+"relevant": false
+},
+"7b5ed76f32a9": {
+"relevant": true,
+"why": "A major exchange hack and subsequent suspension of withdrawals directly impacts user funds and exchange trust.",
+"impact": "neg",
+"sectors": [
+{
+"code": "exchange-based-tokens",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"8af14a36059c": {
+"relevant": true,
+"why": "Bitcoin and crypto markets are experiencing a sharp price recovery following a broader tech rally.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"e31aeef0a004": {
+"relevant": true,
+"why": "UMX integrates BNY Mellon's clearing network, enhancing institutional infrastructure linking crypto and global equities.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"aadcac9dc402": {
+"relevant": true,
+"why": "Ripple's RLUSD stablecoin has reached significant market adoption with a $3 billion milestone.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "RLUSD",
+"dir": "pos"
+},
+{
+"sym": "XRP",
+"dir": "pos"
+}
+]
+},
+"b6b8896ec9f2": {
+"relevant": false
+},
+"2738d5d82c2b": {
+"relevant": false
+},
+"5f4f00b676bd": {
+"relevant": true,
+"why": "A core developer proposed a Bitcoin upgrade aimed at post-quantum security enhancements.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8d76ede76a51": {
+"relevant": true,
+"why": "Bitcoin holds key levels as the broader crypto rebound encounters potential downside risks.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"6e7ff16a0cf2": {
+"relevant": true,
+"why": "Zcash has implemented opt-in quantum protection ahead of Bitcoin, marking a technological milestone.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ZEC",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"4789cf21a550": {
+"relevant": true,
+"why": "S&P evaluated Ethereum as the safest network for DeFi lending protocols.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+},
+{
+"code": "decentralized-finance-defi",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"d75c956b1d59": {
+"relevant": false
+},
+"3961eeaa24f6": {
+"relevant": false
+},
+"b4275f80789c": {
+"relevant": true,
+"why": "Bitcoin and Ethereum surged following a major SEC regulatory development regarding DeFi.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+},
+{
+"code": "decentralized-finance-defi",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"3b80388bd57f": {
+"relevant": false
+},
+"a08bc891eb79": {
+"relevant": false
+},
+"265ff2392970": {
+"relevant": false
+},
+"4890ffb1f006": {
+"relevant": true,
+"why": "Bitcoin rebounds past $46K, though market analysts caution about potential sell-off risks ahead.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"35d1bdd24db3": {
+"relevant": true,
+"why": "Bitcoin and the broader crypto market are surging in a notable price rebound.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"ea67e7a96870": {
+"relevant": false
+},
+"928d33814960": {
+"relevant": true,
+"why": "The crypto market has suffered a record market rout, causing widespread investor concern.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"904a8572e0db": {
+"relevant": true,
+"why": "The SEC has proposed a new regulatory framework specifically for crypto broker-dealers.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
 }
 }

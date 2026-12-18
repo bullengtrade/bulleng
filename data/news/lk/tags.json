@@ -26492,5 +26492,167 @@
 "impact": "pos",
 "sectors": [],
 "stocks": []
+},
+"42f50eb6b770": {
+"relevant": true,
+"v": 2,
+"why": "EU support for energy management capacity can improve industrial efficiency and reduce operational costs for local manufacturers.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+},
+{
+"code": "UTI",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"91e54a64d100": {
+"relevant": true,
+"v": 2,
+"why": "Slowing GDP growth indicates a cooling economy, which generally negatively impacts corporate earnings and investor sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"ae10fc4c5f47": {
+"relevant": false,
+"v": 2
+},
+"55466e985990": {
+"relevant": true,
+"v": 2,
+"why": "A shift toward an export-driven economy would benefit manufacturing and industrial sectors, though policy implementation remains uncertain.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"016d790ac90c": {
+"relevant": false,
+"v": 2
+},
+"ac294807e01e": {
+"relevant": true,
+"v": 2,
+"why": "Continued foreign divestment from rupee bonds puts downward pressure on the currency and suggests low investor confidence.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"985fb9d33527": {
+"relevant": false,
+"v": 2
+},
+"8bf335c30501": {
+"relevant": true,
+"v": 2,
+"why": "Missing tourism revenue targets negatively impacts foreign exchange inflows and the profitability of the hospitality sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CS",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"70f12c155da9": {
+"relevant": false,
+"v": 2
+},
+"6e121565303e": {
+"relevant": false,
+"v": 2
+},
+"40a3c238c752": {
+"relevant": true,
+"v": 2,
+"why": "Growth in digital payment transaction volumes indicates increased adoption of fintech services, benefiting the financial services sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"750e003d2eca": {
+"relevant": false,
+"v": 2
+},
+"da2dcbb267f0": {
+"relevant": false,
+"v": 2
+},
+"6901afead20a": {
+"relevant": false,
+"v": 2
+},
+"43142a236466": {
+"relevant": false,
+"v": 2
+},
+"e3816e0a7f08": {
+"relevant": true,
+"v": 2,
+"why": "Concerns regarding the transfer of liabilities from housing banks to major state banks pose systemic risks to the banking sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"14dfcad91693": {
+"relevant": true,
+"v": 2,
+"why": "Network expansion increases market reach and potential customer base for the bank.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ABL.N0000",
+"dir": "pos"
+}
+]
+},
+"59053839fe32": {
+"relevant": true,
+"v": 2,
+"why": "Awards for financial inclusion enhance brand reputation and may attract more customers to the institution.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HNB.N0000",
+"dir": "pos"
+}
+]
 }
 }
