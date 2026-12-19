@@ -95932,5 +95932,157 @@
 "dir": "neg"
 }
 ]
+},
+"8a0f6df20469": {
+"relevant": true,
+"why": "Reports on broad US market rally and buy ratings for stocks like CrowdStrike and Tesla.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CRWD",
+"dir": "pos"
+},
+{
+"sym": "TSLA",
+"dir": "pos"
+}
+]
+},
+"7b13e67beb11": {
+"relevant": false
+},
+"414ea62f92a5": {
+"relevant": true,
+"why": "Focuses on potential financial regulatory policies from Elizabeth Warren impacting Wall Street and insurance.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"f27e7f5f3911": {
+"relevant": false
+},
+"63de15f01da0": {
+"relevant": false
+},
+"e4ffb75d1a0e": {
+"relevant": false
+},
+"d3d92648bb29": {
+"relevant": false
+},
+"1f8c756177ad": {
+"relevant": false
+},
+"7657fa4a18d5": {
+"relevant": true,
+"why": "Potential US retirement legislation could affect retirement savings flows and asset managers.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"fcff5d5026b3": {
+"relevant": false
+},
+"9e34c1937ec3": {
+"relevant": true,
+"why": "Reports on historical resilience and performance milestones of the S&P 500 index.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"c70f83c7291c": {
+"relevant": false
+},
+"11607e87368a": {
+"relevant": false
+},
+"5c6ee79d9988": {
+"relevant": true,
+"why": "Examines whether the massive valuation expansion in AI stocks faces a pause or correction, impacting tech markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d3d5bffda4bd": {
+"relevant": false
+},
+"ccb72cb11012": {
+"relevant": false
+},
+"9d4004d1dcdb": {
+"relevant": true,
+"why": "Analyzes macroeconomic theories linking the AI tech boom to the valuation and strength of the US dollar.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ecb89c44edad": {
+"relevant": false
+},
+"df40cf9c9f04": {
+"relevant": false
+},
+"a74bffdef09d": {
+"relevant": false
+},
+"0ac55ee5c12f": {
+"relevant": false
+},
+"71f3645383b6": {
+"relevant": true,
+"why": "Conflicting Wall Street bets on the S&P 500 directly impact US market sentiment and major financial indices.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"4fa12620be5c": {
+"relevant": true,
+"why": "S&P 500 market movements and Federal Reserve policy outlooks directly influence US equities and investor sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"04470245443c": {
+"relevant": true,
+"why": "Broad S&P 500 gains across all sectors indicate strong bullish momentum in US stock markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"701ec0e556c8": {
+"relevant": false
+},
+"af7d6e640183": {
+"relevant": false
 }
 }

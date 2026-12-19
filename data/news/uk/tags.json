@@ -76922,5 +76922,165 @@
 }
 ],
 "stocks": []
+},
+"cc455daaacd5": {
+"relevant": true,
+"why": "Fears over inflation control and central bank policy directly impact UK markets and monetary outlook.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"b3604a75381d": {
+"relevant": false
+},
+"3c4d57ac039f": {
+"relevant": false
+},
+"ec04cdf585d9": {
+"relevant": true,
+"why": "Stagnant UK economic growth driven by high energy prices directly affects market sentiment and share prices.",
+"impact": "neg",
+"sectors": [
+{
+"code": "INDU",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"4594728a7871": {
+"relevant": false
+},
+"ba7ab604bb4a": {
+"relevant": false
+},
+"4aa13427da43": {
+"relevant": false
+},
+"a245b4808af5": {
+"relevant": false
+},
+"7d5adfbbc3ee": {
+"relevant": false
+},
+"5b23fbd3ddeb": {
+"relevant": true,
+"why": "FTSE 100 ETF tracking encompasses major UK listed stocks and influences market wide index performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f6b0478e0b03": {
+"relevant": false
+},
+"58a1a8df8df7": {
+"relevant": true,
+"why": "Discussion of a potential foreign takeover of Melrose Industries directly affects its share price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MRO",
+"dir": "pos"
+}
+]
+},
+"862af27c7907": {
+"relevant": false
+},
+"9081d083efa9": {
+"relevant": true,
+"why": "GBP/EUR exchange rate forecasts affect UK trade economics, corporate earnings, and currency markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e1f0322f93a8": {
+"relevant": false
+},
+"50a98c85cf1e": {
+"relevant": false
+},
+"fc1f9a107cac": {
+"relevant": false
+},
+"621222c84899": {
+"relevant": false
+},
+"8aea8f408333": {
+"relevant": true,
+"why": "Criticism of Bank of England Governor Andrew Bailey over market surprises impacts UK monetary policy and gilts.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"bdfa2749929b": {
+"relevant": true,
+"why": "Pound Sterling price movements against the US dollar influence UK import costs and currency markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"79d0ab1598f4": {
+"relevant": true,
+"why": "A potential rival bid for Melrose Industries could significantly impact its share price and corporate structure.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MRO",
+"dir": "pos"
+}
+]
+},
+"c936c63e7587": {
+"relevant": true,
+"why": "The Bank of England keeping interest rates unchanged directly impacts UK monetary policy and market valuations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8655fbe77ce8": {
+"relevant": false
 }
 }

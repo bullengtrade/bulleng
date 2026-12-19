@@ -134834,5 +134834,785 @@
 "dir": "neg"
 }
 ]
+},
+"71bfacf6d503": {
+"relevant": true,
+"why": "The headline discusses money-laundering failures at Cash App and the security of user Bitcoin holdings.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"80f6b52d1e3a": {
+"relevant": false
+},
+"656488e5c59f": {
+"relevant": true,
+"why": "Ethereum core developers schedule new improvement proposals for the Hegot\u00e1 upgrade, directly impacting Ethereum.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"cacf571a3bda": {
+"relevant": false
+},
+"1d19394bc8ed": {
+"relevant": true,
+"why": "The article discusses Bitcoin's quantum defense proposals, addressing network security and future upgrades.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"3d5098160b28": {
+"relevant": true,
+"why": "Bitcoin developers scale back a quantum upgrade proposal following pushback from the community.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"ae15d0d10d60": {
+"relevant": false
+},
+"90fe4a962587": {
+"relevant": true,
+"why": "Ethereum developers add account-migration proposals to Hegot\u00e1, impacting network architecture and security.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"412db0800f13": {
+"relevant": true,
+"why": "VanEck's research raises doubts about Bitcoin whale accumulation during price dips.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"fbe6532d3412": {
+"relevant": false
+},
+"6526ce733ce5": {
+"relevant": false
+},
+"85c7e80b5a83": {
+"relevant": true,
+"why": "Discussion surrounding Satoshi's massive Bitcoin holdings sparks debate on network governance and supply dynamics.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"49ccaff33917": {
+"relevant": true,
+"why": "France drops a stablecoin tax and introduces a new bill focusing on wallet regulations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6c855e3e3cd0": {
+"relevant": false
+},
+"ae11efea8d3e": {
+"relevant": false
+},
+"4a7b386c01ce": {
+"relevant": false
+},
+"c7ff958047c0": {
+"relevant": true,
+"why": "Ethereum price eyes recovery as weekly inflows return to investment products after months of outflows.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"4d9ae925f965": {
+"relevant": true,
+"why": "Spot Bitcoin ETFs logged massive net outflows over the year 2026.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"1a2604248c04": {
+"relevant": false
+},
+"cc7e89047225": {
+"relevant": true,
+"why": "The Bitcoin Waystone proposal updates its code to add P2MR and drop the tripwire mechanism.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"b71fff149395": {
+"relevant": true,
+"why": "Ethereum and XRP price action and ETF demand directly affect crypto market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "XRP",
+"dir": "pos"
+}
+]
+},
+"9735872ec655": {
+"relevant": true,
+"why": "Changes in Bitcoin open interest and leverage on major exchanges impact market stability and price trends.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"ca439b5889ba": {
+"relevant": true,
+"why": "Macroeconomic factors like a strong US dollar directly influence Bitcoin's valuation.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"25ff57ff9e7e": {
+"relevant": false
+},
+"938f2b35487e": {
+"relevant": true,
+"why": "Layer 2 networks upgrading to quantum-proof security impacts the technical adoption of major scaling solutions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-2",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ARB",
+"dir": "pos"
+}
+]
+},
+"93b9854969ad": {
+"relevant": true,
+"why": "A broad review of crypto stocks and industry challenges impacts overall sector sentiment and valuations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ca19b10f4810": {
+"relevant": true,
+"why": "Movement of dormant Bitcoin whale wallets can signal major shifts in market liquidity and potential selling pressure.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"717c99c35002": {
+"relevant": true,
+"why": "DeFi protocol security flaws and depositor losses directly impact decentralized finance confidence.",
+"impact": "neg",
+"sectors": [
+{
+"code": "decentralized-finance-defi",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"c7ee5794b1f0": {
+"relevant": true,
+"why": "Bitcoin price movements and weekend selling pressure directly affect crypto market valuations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"52c37d580f76": {
+"relevant": true,
+"why": "High levels of shorting on spot Bitcoin ETFs reflect institutional sentiment and influence market direction.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"7134ab895c5f": {
+"relevant": true,
+"why": "Integration of crypto wallets with traditional payment cards highlights blockchain adoption in digital finance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ba7ab604bb4a": {
+"relevant": false
+},
+"7bdf5306277b": {
+"relevant": true,
+"why": "Major Bitcoin selloffs and significant market losses directly impact crypto asset prices and investor confidence.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"323c8834e351": {
+"relevant": false
+},
+"2d1d3545457a": {
+"relevant": true,
+"why": "Outperformance of altcoins like Ethereum and Solana signals shifting capital flows within the crypto market.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "SOL",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8d22d381fe77": {
+"relevant": true,
+"why": "Analyst price targets and market commentary on Bitcoin's recovery influence crypto trading sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"811617e15285": {
+"relevant": true,
+"why": "Downward revisions of Bitcoin price forecasts by analysts impact market outlook and trader sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"ec1bba37b7d2": {
+"relevant": true,
+"why": "Institutional outlooks and technological readiness, such as quantum resistance, affect long-term Bitcoin valuations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"942a0a8e9354": {
+"relevant": true,
+"why": "Ethereum core development updates and protocol upgrades directly influence network adoption and asset value.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"a8f2a4e8e866": {
+"relevant": true,
+"why": "Corporate disclosures regarding major Bitcoin treasury holdings impact stock and crypto market dynamics.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"46cb741704a5": {
+"relevant": true,
+"why": "Bitcoin experienced a significant price jump amid extreme market fear.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a3f0d3903a2f": {
+"relevant": false
+},
+"36418b9724d5": {
+"relevant": true,
+"why": "A crypto market rally pushed Bitcoin over $47,000 and liquidated millions in short positions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"764e94038961": {
+"relevant": true,
+"why": "Ethereum led a broader Saturday crypto market rally with a 9% price jump.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"86937e833d2a": {
+"relevant": true,
+"why": "Tether CEO commented on the fundamental value and utility of major crypto assets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+},
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "USDT",
+"dir": "pos"
+}
+]
+},
+"aaf5137eeb55": {
+"relevant": true,
+"why": "Bitcoin surpassed $47,000, triggering massive short liquidations across the market.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"f668c28a0daf": {
+"relevant": true,
+"why": "Reported losses by Tether on investments raised concerns regarding USDT reserves.",
+"impact": "neg",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "USDT",
+"dir": "neg"
+}
+]
+},
+"12e7d84f5b52": {
+"relevant": true,
+"why": "Bitcoin retook the $47,000 price level as a record fear streak came to an end.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"c452dc568bbc": {
+"relevant": true,
+"why": "Tether addressed reserve scrutiny and its capability to support USDT following asset bets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "USDT",
+"dir": "pos"
+}
+]
+},
+"5f39c4996678": {
+"relevant": true,
+"why": "The total crypto market value increased significantly as Bitcoin climbed back above $47,000.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8aa917819dd2": {
+"relevant": false
+},
+"d5defbcf74eb": {
+"relevant": true,
+"why": "Bitcoin topped $47,000 alongside millions in short liquidations during a crypto rally.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"bc9406463682": {
+"relevant": true,
+"why": "Bitcoin price showed potential recovery signals despite investor hesitation.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"83f89a1f1f89": {
+"relevant": false
+},
+"d97472bcfbf8": {
+"relevant": true,
+"why": "Changes in Texas power regulations impact Bitcoin miners and their operational strategies.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"d234456d83bb": {
+"relevant": true,
+"why": "Dogecoin saw a 10% price rise during a broader crypto market surge.",
+"impact": "pos",
+"sectors": [
+{
+"code": "meme-token",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DOGE",
+"dir": "pos"
+}
+]
+},
+"0220dd12ac2a": {
+"relevant": false
+},
+"233d5c6d5ed7": {
+"relevant": false
+},
+"850604b077ec": {
+"relevant": false
+},
+"5bc4b47eb367": {
+"relevant": true,
+"why": "Seasonal return data for a Bitcoin ETF offers market insights for institutional investors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
 }
 }
