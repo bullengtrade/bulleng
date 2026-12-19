@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18",
+"updated": "2026-12-19",
 "source": "Annual financial statements via Yahoo Finance (yfinance)",
 "stocks": {
 "III": {
@@ -33,6 +33,17 @@
 "fcfps": 120.333,
 "growth": null,
 "rev_cagr": null,
+"bank": false
+},
+"AMC": {
+"fy_end": "2026-03-31",
+"currency": "USD",
+"eps": 10.069,
+"bvps": 15.422,
+"dps": 6.568,
+"fcfps": 22.02,
+"growth": 0.15,
+"rev_cagr": 0.2689,
 "bank": false
 },
 "ALW": {
@@ -110,17 +121,6 @@
 "fcfps": 289.705,
 "growth": 0.15,
 "rev_cagr": 0.1748,
-"bank": false
-},
-"IGG": {
-"fy_end": "2025-05-31",
-"currency": "GBP",
-"eps": 105.1,
-"bvps": 529.141,
-"dps": 47.963,
-"fcfps": 139.58,
-"growth": 0.0,
-"rev_cagr": -0.0113,
 "bank": false
 },
 "LGEN": {
