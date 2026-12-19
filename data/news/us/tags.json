@@ -95422,5 +95422,515 @@
 }
 ],
 "stocks": []
+},
+"afc7f3feee5c": {
+"relevant": false
+},
+"269f2f3f564f": {
+"relevant": true,
+"why": "Reports on the broad US market performance as the S&P 500 nears breaking a multi-month losing streak.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"8c6c3bbbf4ca": {
+"relevant": false
+},
+"f1ec70c3c661": {
+"relevant": true,
+"why": "Discusses Walt Disney's massive $60 billion capital expenditure plan for its theme parks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DIS",
+"dir": "pos"
+}
+]
+},
+"74c344cc2e39": {
+"relevant": true,
+"why": "A deal involving Anthropic and Nvidia provided relief and boosted semiconductor stocks across the market.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"ed268d4b91b0": {
+"relevant": false
+},
+"a141af9aece0": {
+"relevant": true,
+"why": "Discusses market breadth and performance rotation between mega-cap tech stocks and the broader S&P 500.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ebef4326c4fc": {
+"relevant": true,
+"why": "Analyzes the strategic operational direction and franchise monetization strategy of Walt Disney.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DIS",
+"dir": "pos"
+}
+]
+},
+"3e0c3127e14c": {
+"relevant": false
+},
+"5169c76f91bc": {
+"relevant": true,
+"why": "Reports on Oracle stock surging 24% in weekly market trading.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ORCL",
+"dir": "pos"
+}
+]
+},
+"98a49dffa3a7": {
+"relevant": false
+},
+"bd48e18e6875": {
+"relevant": true,
+"why": "Technical and fundamental analysis of broad US equity market weakness in the S&P 500.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"5136b3351d92": {
+"relevant": false
+},
+"69020a36846b": {
+"relevant": true,
+"why": "Reviews annual performance trends and dip-buying strategy outcomes for the S&P 500.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"b00464721e3e": {
+"relevant": false
+},
+"380c8d70fde7": {
+"relevant": false
+},
+"379b65689092": {
+"relevant": false
+},
+"2c3defe18bb2": {
+"relevant": true,
+"why": "Highlights historical market indicators signalling potential downside for the S&P 500.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"8fa11a7817da": {
+"relevant": false
+},
+"d2eaa6f8cf21": {
+"relevant": false
+},
+"42797f1f750a": {
+"relevant": false
+},
+"70a38cc1e5ae": {
+"relevant": false
+},
+"66c08f40a6f7": {
+"relevant": true,
+"why": "Reports an ongoing rally across Wall Street equity markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"1fe2d7caab72": {
+"relevant": true,
+"why": "Summarizes top daily gainers and losers among major S&P 500 stocks.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+},
+{
+"code": "XLY",
+"dir": "pos"
+},
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "APP",
+"dir": "pos"
+},
+{
+"sym": "RDDT",
+"dir": "pos"
+},
+{
+"sym": "NCLH",
+"dir": "pos"
+},
+{
+"sym": "NKE",
+"dir": "neg"
+},
+{
+"sym": "MU",
+"dir": "neg"
+}
+]
+},
+"ee3181ed7111": {
+"relevant": false
+},
+"b26bd4af50f3": {
+"relevant": true,
+"why": "A business warning from Micron stalled the broader semiconductor rally and weighed on market opening.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "neg"
+}
+]
+},
+"bdefa76798be": {
+"relevant": false
+},
+"0d748dfd6813": {
+"relevant": true,
+"why": "Micron's warning negatively impacted semiconductor stocks despite broader market gains.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "neg"
+}
+]
+},
+"921ca806271c": {
+"relevant": true,
+"why": "Wall Street rallied with gains in Nvidia while Micron dropped.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+},
+{
+"sym": "MU",
+"dir": "neg"
+}
+]
+},
+"b60405be683b": {
+"relevant": true,
+"why": "Major US stock indexes experienced significant declines.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"00f3685d34e0": {
+"relevant": false
+},
+"c197835a5374": {
+"relevant": true,
+"why": "Discusses US economic growth outlook and mounting macro risks.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"8533f64b0508": {
+"relevant": false
+},
+"f8406d7b1576": {
+"relevant": true,
+"why": "The S&P 500 completed its strongest three-day rally in months.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"ba57b4f6751d": {
+"relevant": false
+},
+"dea30833d3eb": {
+"relevant": false
+},
+"83a1fac7182f": {
+"relevant": true,
+"why": "Microsoft accelerated its timeline for post-quantum cryptography following a warning from the NSA.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MSFT",
+"dir": "pos"
+}
+]
+},
+"fb58230d7bbd": {
+"relevant": false
+},
+"614efbd2bd6b": {
+"relevant": true,
+"why": "Fed President Williams warned that AI-driven inflation could require higher interest rates.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"fc252a934841": {
+"relevant": false
+},
+"919fda4b5314": {
+"relevant": false
+},
+"7c06d89a3206": {
+"relevant": true,
+"why": "Reports positive positioning for Micron in AI alongside Nasdaq 100 inclusion updates.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "pos"
+}
+]
+},
+"107a590eb831": {
+"relevant": false
+},
+"2a02b145eb89": {
+"relevant": true,
+"why": "Amazon's partnership with Zipline aims to expand its drone delivery operations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AMZN",
+"dir": "pos"
+}
+]
+},
+"ac1a2e00b63f": {
+"relevant": true,
+"why": "Google launches a new Gemini AI model designed to reduce coding expenses.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GOOGL",
+"dir": "pos"
+},
+{
+"sym": "GOOG",
+"dir": "pos"
+}
+]
+},
+"6b958c9e5dbc": {
+"relevant": true,
+"why": "The Federal Reserve's regulatory tailoring directly affects capital and compliance rules for US banks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9e5368182876": {
+"relevant": false
+},
+"a76be33d4d4d": {
+"relevant": true,
+"why": "Micron's weak outlook is weighing on broader market indices and the semiconductor sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "neg"
+}
+]
+},
+"cf28fcd00457": {
+"relevant": true,
+"why": "Broad market reporting on the S&P 500 extending gains by 1.3%.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"20fd674b7b58": {
+"relevant": false
+},
+"8a20c63c38fc": {
+"relevant": true,
+"why": "Macroeconomic data shows slowing US economic growth in December.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"d0acb9ca6c34": {
+"relevant": false
+},
+"cf8259546848": {
+"relevant": true,
+"why": "US stocks and the S&P 500 rally as AI concerns ease.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c8ebe17e8d8c": {
+"relevant": false
+},
+"19842498166f": {
+"relevant": true,
+"why": "Wall Street indices are poised for weekly gains driven by tech sector strength.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"eb38e9cb7089": {
+"relevant": true,
+"why": "Highlights Nvidia's pullback from its market leadership position.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"f6160a0381dd": {
+"relevant": false
+},
+"f70abf7ad7eb": {
+"relevant": true,
+"why": "A massive $7.6 trillion options expiry poses significant volatility risks for the S&P 500.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"3424d46751d9": {
+"relevant": true,
+"why": "US stock markets are trading mixed as recent upward momentum stalls.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"74a189ef65bc": {
+"relevant": true,
+"why": "Micron shares fall following disappointing guidance reported by Wall Street analysts.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "neg"
+}
+]
 }
 }
