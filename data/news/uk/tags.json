@@ -75899,5 +75899,708 @@
 },
 "d92c02684027": {
 "relevant": false
+},
+"817689dc993a": {
+"relevant": true,
+"why": "The Bank of England holding interest rates directly impacts UK borrowing costs, financial sectors, and overall market valuations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8fba9ed16eab": {
+"relevant": true,
+"why": "A strong Christmas shopping surge is vital for UK retail sector performance and listed consumer discretionary and staple stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+},
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1b1a194fd139": {
+"relevant": false
+},
+"f4fbc59a1314": {
+"relevant": true,
+"why": "Higher gas bills increase household cost of living pressures and affect consumer spending power in the UK.",
+"impact": "neg",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+},
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"15d402d9ec52": {
+"relevant": false
+},
+"79942d2e6e3f": {
+"relevant": false
+},
+"5a0d487f53ae": {
+"relevant": true,
+"why": "Movements in the FTSE 100 and oil sector directly reflect UK stock market performance and major listed energy companies.",
+"impact": "pos",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+},
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BP",
+"dir": "pos"
+},
+{
+"sym": "SHEL",
+"dir": "pos"
+}
+]
+},
+"0cd8c50c8637": {
+"relevant": true,
+"why": "Overall UK stock market rallies directly affect market capitalization and investor sentiment for listed companies.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b8c2a4197384": {
+"relevant": true,
+"why": "Bank of England interest rate decisions directly influence UK financial markets, lending rates, and asset valuations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9ca2e1f34b41": {
+"relevant": true,
+"why": "Shifting expectations for UK interest rate hikes by the Bank of England impact borrowing costs and UK equities.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8411d77b84f6": {
+"relevant": true,
+"why": "Resilient UK consumer spending supports retail company revenues and lifts the broader FTSE 100 index.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7d700547fb78": {
+"relevant": true,
+"why": "Stronger-than-expected UK retail sales combined with steady interest rates boost UK equities and retail sectors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+},
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7d5f004aa76d": {
+"relevant": true,
+"why": "Bank of England interest rate decisions directly dictate UK monetary policy and influence local financial markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8394330b465d": {
+"relevant": true,
+"why": "Banking and energy sector gains drive performance on the UK stock exchange, affecting major listed stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+},
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HSBA",
+"dir": "pos"
+},
+{
+"sym": "LLOY",
+"dir": "pos"
+},
+{
+"sym": "BP",
+"dir": "pos"
+},
+{
+"sym": "SHEL",
+"dir": "pos"
+}
+]
+},
+"234d55a29186": {
+"relevant": false
+},
+"33f7e653be6d": {
+"relevant": true,
+"why": "Bank of England policy decisions create spillover effects on currency exchange rates involving the British pound.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ebe4afc19f66": {
+"relevant": true,
+"why": "European and UK market closing figures reflect broad stock valuations and investor sentiment across London-listed firms.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f76f80f1d612": {
+"relevant": false
+},
+"24b84ce025d8": {
+"relevant": true,
+"why": "Close monetary policy votes by the Bank of England indicate changing economic conditions and influence UK market pricing.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ea9675eb02b4": {
+"relevant": true,
+"why": "Bank of England interest rate decisions and voting breakdowns directly affect UK monetary policy expectations and market pricing.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c032e73ee6d4": {
+"relevant": true,
+"why": "Record Christmas retail spending projections directly impact UK consumer discretionary companies and overall retail sector performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+},
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MKS",
+"dir": "pos"
+},
+{
+"sym": "TSCO",
+"dir": "pos"
+},
+{
+"sym": "SBRY",
+"dir": "pos"
+},
+{
+"sym": "NXT",
+"dir": "pos"
+}
+]
+},
+"f5f0f1d8f326": {
+"relevant": false
+},
+"7d5427a658f8": {
+"relevant": false
+},
+"3474694c43ee": {
+"relevant": false
+},
+"f26444e28f6c": {
+"relevant": false
+},
+"6684a210b42c": {
+"relevant": true,
+"why": "A close Bank of England interest rate vote directly affects UK financial markets, borrowing costs, and share prices.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BARC",
+"dir": "pos"
+},
+{
+"sym": "LLOY",
+"dir": "pos"
+},
+{
+"sym": "NWG",
+"dir": "pos"
+}
+]
+},
+"15f73bddbb13": {
+"relevant": false
+},
+"c7cdb957b11e": {
+"relevant": false
+},
+"031137931b45": {
+"relevant": true,
+"why": "Bank of England rate decisions drive UK monetary policy and heavily influence UK banking and broader market equities.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HSBA",
+"dir": "pos"
+},
+{
+"sym": "LLOY",
+"dir": "pos"
+}
+]
+},
+"bbbc6ad6cdef": {
+"relevant": false
+},
+"3efc5cc22b10": {
+"relevant": true,
+"why": "Bank of England interest rate holds and split votes directly move UK borrowing costs, currency, and equity valuations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BARC",
+"dir": "pos"
+},
+{
+"sym": "LLOY",
+"dir": "pos"
+}
+]
+},
+"3c09ed3c739b": {
+"relevant": true,
+"why": "Macroeconomic forecasts for the UK shape investor sentiment and market trends across all listed sectors.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"59307a1461e5": {
+"relevant": true,
+"why": "European and UK stock market movements following central bank decisions directly impact UK equities and financial indexes.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b748037a45ff": {
+"relevant": true,
+"why": "Bank of England policy decisions cause significant volatility in the British Pound, affecting UK exporters and importers.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f880720e258d": {
+"relevant": true,
+"why": "An unexpected Bank of England interest rate hold shifts UK monetary policy expectations and impacts currency and markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BARC",
+"dir": "pos"
+},
+{
+"sym": "LLOY",
+"dir": "pos"
+}
+]
+},
+"888f71302bff": {
+"relevant": false
+},
+"437431fc7418": {
+"relevant": false
+},
+"f9f2916f68c5": {
+"relevant": false
+},
+"bb3d6f7acbc4": {
+"relevant": false
+},
+"c8daed16cfe2": {
+"relevant": true,
+"why": "Citi forecasts regarding Bank of England rate hikes directly influence UK interest rate expectations and financial stock prices.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BARC",
+"dir": "pos"
+},
+{
+"sym": "LLOY",
+"dir": "pos"
+}
+]
+},
+"fa25d7a134ba": {
+"relevant": false
+},
+"b1142583278a": {
+"relevant": true,
+"why": "The article discusses Bank of England policy and broader financial market developments that directly affect UK equities.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7aa8a4697c5a": {
+"relevant": true,
+"why": "It reports on the mid-day movement of the UK's main FTSE 100 index driven by major sectors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+},
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1b37d4702b9c": {
+"relevant": true,
+"why": "UK retail sales beating forecasts directly impacts UK market sentiment and retail stock valuations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"5287c4b31c73": {
+"relevant": true,
+"why": "Record dividend payouts by FTSE 100 companies directly influence investor returns and share prices.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"01707826d5aa": {
+"relevant": true,
+"why": "Diverging terminal rate expectations between the Bank of England and ECB directly affect UK currency and interest rate markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"931c1726024e": {
+"relevant": false
+},
+"d88aa3a6bed4": {
+"relevant": true,
+"why": "Analysis of policy support for UK-listed Centrica can directly influence its share price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CNA",
+"dir": "pos"
+}
+]
+},
+"7a888ba59535": {
+"relevant": true,
+"why": "Evaluation of regulatory frameworks for SSE impacts its valuation and investor outlook.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SSE",
+"dir": "pos"
+}
+]
+},
+"1541ab36a1b9": {
+"relevant": true,
+"why": "Broker sentiment on London-listed Endeavour Mining can move its share price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "EDV",
+"dir": "pos"
+}
+]
+},
+"bf1f0f042eb5": {
+"relevant": true,
+"why": "Bank of England interest rate decisions are crucial drivers of UK monetary policy and asset prices.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"bd6857fffce7": {
+"relevant": true,
+"why": "Dividend yield analysis of Intertek directly impacts income-seeking investors and its share price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ITRK",
+"dir": "pos"
+}
+]
+},
+"3394c4cbf043": {
+"relevant": true,
+"why": "UK retail sales data and broader European market moves directly impact FTSE 100 stock prices.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"b61abfbef89d": {
+"relevant": true,
+"why": "Bank of England policy signals directly move sterling and UK interest rate expectations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"fbc0d8be31b0": {
+"relevant": true,
+"why": "FTSE 100 futures movements reflect changes in UK equity market sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"09d57b2640db": {
+"relevant": true,
+"why": "Bank of England regulatory caps on stablecoins directly impact digital finance policy in the UK.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f891e85b86d8": {
+"relevant": true,
+"why": "Commodity price movements directly drive the share price of UK-listed Antofagasta.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ANTO",
+"dir": "pos"
+}
+]
+},
+"1164692226ca": {
+"relevant": true,
+"why": "Global tech rallies impact the valuation of UK-listed Polar Capital Technology Trust.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "PCT",
+"dir": "pos"
+}
+]
+},
+"781c75c89769": {
+"relevant": true,
+"why": "Brent crude price movements directly affect the share price of UK-listed Ithaca Energy.",
+"impact": "pos",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ITH",
+"dir": "pos"
+}
+]
+},
+"cb0a7f82e91f": {
+"relevant": true,
+"why": "Nasdaq surges and tech sector performance directly influence Scottish Mortgage Investment Trust's share price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SMT",
+"dir": "pos"
+}
+]
 }
 }
