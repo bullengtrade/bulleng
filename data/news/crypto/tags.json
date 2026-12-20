@@ -135614,5 +135614,617 @@
 "dir": "pos"
 }
 ]
+},
+"36cbf2dd5a63": {
+"relevant": true,
+"why": "Discusses stablecoin compliance with regulatory rules in Dubai, directly impacting market assets like RLUSD and USDT.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "USDT",
+"dir": "neg"
+},
+{
+"sym": "RLUSD",
+"dir": "pos"
+}
+]
+},
+"c71e0227b4c9": {
+"relevant": true,
+"why": "Covers macro market sentiment and quantum computing risks affecting South Korea's crypto market.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"1142580383ce": {
+"relevant": true,
+"why": "Analyzes Bitcoin performance compared to traditional assets over a five-year period.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"320657e425ba": {
+"relevant": true,
+"why": "Bitcoin developers proposed a technical upgrade to protect against future quantum computing risks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"817c4ecab959": {
+"relevant": true,
+"why": "Societe Generale's adoption of an in-house stablecoin demonstrates blockchain integration for institutional settlements.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"cb6d0ae63b78": {
+"relevant": false
+},
+"c05d77288326": {
+"relevant": false
+},
+"b3e69dfa50fc": {
+"relevant": true,
+"why": "Spot Bitcoin ETFs experienced substantial weekly outflows led by major fund products.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"d2f9a0f82123": {
+"relevant": true,
+"why": "Evaluates major economic headwinds and tailwinds influencing Bitcoin's market direction.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"335c614b8616": {
+"relevant": true,
+"why": "Reports on historic investor losses and negative return metrics for Bitcoin during market downturns.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"3339f2a6dbd3": {
+"relevant": false
+},
+"69948e2cf418": {
+"relevant": false
+},
+"0d2696c9944a": {
+"relevant": true,
+"why": "Covers weekly price performance and market sentiment shifts for Bitcoin and Ethereum.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"08437d430aca": {
+"relevant": false
+},
+"e8ebbbdaba47": {
+"relevant": false
+},
+"25531f3932b5": {
+"relevant": false
+},
+"477ec3bc70db": {
+"relevant": true,
+"why": "U.S. stablecoin firms collaborate to strengthen anti-money laundering defenses ahead of regulatory deadlines.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"58b20bb05c48": {
+"relevant": false
+},
+"e9c450c160f3": {
+"relevant": false
+},
+"ffde7fd90179": {
+"relevant": false
+},
+"223b89e87d1f": {
+"relevant": true,
+"why": "Dubai grants Bitget a license for crypto exchange and retail margin trading operations.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BGB",
+"dir": "pos"
+}
+]
+},
+"4042073fc758": {
+"relevant": true,
+"why": "Canton Network integrates post-quantum signatures in its mainnet upgrade.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CC",
+"dir": "pos"
+}
+]
+},
+"27684ae6bcfb": {
+"relevant": true,
+"why": "US stablecoin firms enhance financial crime controls ahead of the GENIUS Act implementation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4180f3aee852": {
+"relevant": true,
+"why": "Bitcoin post-quantum upgrade paths face debate over security models.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"628dec23b140": {
+"relevant": true,
+"why": "Base and Arbitrum release post-quantum roadmaps alongside Ethereum core developers setting migration EIPs.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-2",
+"dir": "pos"
+},
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "ARB",
+"dir": "pos"
+}
+]
+},
+"27b131e3e41f": {
+"relevant": true,
+"why": "Bitcoin quantum-resistant upgrade could launch next year as prominent figures express continued buying interest.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"1874ed360b01": {
+"relevant": false
+},
+"f4fa35b88e9e": {
+"relevant": false
+},
+"3f413205e2e9": {
+"relevant": false
+},
+"39d8d1f9b5e0": {
+"relevant": true,
+"why": "Tether addresses reserve debates amid a broader drop in Bitcoin and gold prices.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "USDT",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"07ec46977083": {
+"relevant": true,
+"why": "Details on Calamos Bitcoin Structured Alt Protection ETF prices and holdings are reported.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"df51a785a666": {
+"relevant": true,
+"why": "CryptoQuant CEO notes Bitcoin needs more time to bottom and plans to buy in tranches.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"c886d684f0ec": {
+"relevant": true,
+"why": "Morgan Stanley buys Bitcoin amid the ongoing crypto market downturn.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5193bac8ecc9": {
+"relevant": false
+},
+"bf192583bf7b": {
+"relevant": false
+},
+"ab4cadc754ee": {
+"relevant": false
+},
+"3f7921b38bf1": {
+"relevant": true,
+"why": "Analysis questions if the convergence of AI and crypto contributed to recent market drops.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"5348b0e8d0fd": {
+"relevant": false
+},
+"f9e9660d517c": {
+"relevant": true,
+"why": "Crypto stocks decline as mining operations pivot infrastructure toward AI applications.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"de601d03dd91": {
+"relevant": true,
+"why": "The EU bans transactions with seven Russian crypto firms in a new regulatory sweep.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"755b3cc5c939": {
+"relevant": true,
+"why": "Historical recovery analysis of major assets provides context for current market sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "XRP",
+"dir": "pos"
+},
+{
+"sym": "SOL",
+"dir": "pos"
+}
+]
+},
+"5b6e76bf5cea": {
+"relevant": true,
+"why": "Macroeconomic factors like rate hikes and institutional buying directly influence Bitcoin's price trajectory.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0521bec81727": {
+"relevant": false
+},
+"64fe773ed7cc": {
+"relevant": false
+},
+"b85993205e70": {
+"relevant": true,
+"why": "Regulatory changes regarding crypto taxation in major economies significantly impact market adoption and sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"56cd58b6f016": {
+"relevant": true,
+"why": "Market performance of AI tokens relative to security trends is a key driver for sector-specific investment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "artificial-intelligence",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"5cd30fb96f51": {
+"relevant": true,
+"why": "Changes in central bank policy affecting fiat liquidity have direct implications for crypto market volatility.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ea9332777710": {
+"relevant": true,
+"why": "Large-scale security breaches and theft impact market confidence and regulatory scrutiny.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"cd0e8c172db9": {
+"relevant": false
+},
+"1cdda3afab77": {
+"relevant": false
+},
+"c9d69a55ebd7": {
+"relevant": false
+},
+"7d2c862c721e": {
+"relevant": true,
+"why": "Market-wide sell-offs in crypto-related equities reflect broader investor risk sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"ab990d7b33fc": {
+"relevant": true,
+"why": "Legal discussions surrounding stablecoin payment rights impact the regulatory framework for the sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"5b425845b688": {
+"relevant": true,
+"why": "Order book dynamics and ETF flow data are primary indicators of short-term price pressure.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8be5f46c0eb8": {
+"relevant": true,
+"why": "Integration of compliance technology facilitates institutional adoption of stablecoins.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ea21f54e6bf6": {
+"relevant": false
+},
+"e20287cfda18": {
+"relevant": true,
+"why": "The migration of traditional assets to blockchain is a core driver of long-term adoption for major networks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+},
+{
+"code": "real-world-assets-rwa",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "SOL",
+"dir": "pos"
+},
+{
+"sym": "XRP",
+"dir": "pos"
+}
+]
+},
+"3aa267857e49": {
+"relevant": true,
+"why": "Regulatory decisions on ETF accessibility in Japan affect institutional demand for Bitcoin.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a3c64e2e165d": {
+"relevant": true,
+"why": "Regulatory decisions on ETF accessibility in Japan affect institutional demand for Bitcoin.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0deb55dcfecf": {
+"relevant": true,
+"why": "ETF flow data is a critical metric for monitoring institutional capital movement in Bitcoin.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
 }
 }

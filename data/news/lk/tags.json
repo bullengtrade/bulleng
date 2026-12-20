@@ -27134,5 +27134,97 @@
 "496e7822c6e4": {
 "relevant": false,
 "v": 2
+},
+"87f90f1a3261": {
+"relevant": false,
+"v": 2
+},
+"f2f3e26830a0": {
+"relevant": false,
+"v": 2
+},
+"3ca5d57204bd": {
+"relevant": false,
+"v": 2
+},
+"cdd9f0b247d3": {
+"relevant": true,
+"v": 2,
+"why": "Tight monetary policy maintained by the central bank influences market interest rates, credit growth, and corporate borrowing costs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"6b3f88d95605": {
+"relevant": true,
+"v": 2,
+"why": "Government fiscal constraints limit public spending and wage relief, reflecting tight fiscal policy and subdued consumer demand.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"10ff701b4aeb": {
+"relevant": true,
+"v": 2,
+"why": "A major fuel price hike escalates operating and transport costs across sectors while exerting upward pressure on inflation.",
+"impact": "neg",
+"sectors": [
+{
+"code": "EGY",
+"dir": "pos"
+},
+{
+"code": "TRP",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "LIOC.N0000",
+"dir": "pos"
+}
+]
+},
+"72db25242b52": {
+"relevant": true,
+"v": 2,
+"why": "Debate over monetary policy coordination in Sri Lanka influences market expectations regarding future interest rate trajectories.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6337b1af33df": {
+"relevant": false,
+"v": 2
+},
+"71a5b58d4f6e": {
+"relevant": false,
+"v": 2
+},
+"8166fbcdc2e4": {
+"relevant": false,
+"v": 2
+},
+"bc1df84ad603": {
+"relevant": false,
+"v": 2
+},
+"abfc8b16f144": {
+"relevant": false,
+"v": 2
+},
+"57a638c47654": {
+"relevant": false,
+"v": 2
 }
 }

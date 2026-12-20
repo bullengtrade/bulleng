@@ -77082,5 +77082,224 @@
 },
 "8655fbe77ce8": {
 "relevant": false
+},
+"73034cd966a6": {
+"relevant": true,
+"why": "European bond yields surging after ECB rate decisions directly impacts UK fixed income markets and borrowing costs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"25b604dbfea1": {
+"relevant": true,
+"why": "The Bank of England holding rates unexpectedly affects currency valuations and sterling assets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"6773d45b9bce": {
+"relevant": false
+},
+"a80d291e4b2f": {
+"relevant": false
+},
+"989abbebbdc1": {
+"relevant": false
+},
+"0d813a8db8b5": {
+"relevant": true,
+"why": "The Bank of England holding interest rates is a major monetary policy decision influencing UK financial markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"562b2a6ae646": {
+"relevant": true,
+"why": "The Bank of England's unexpected rate hold directly shifts UK monetary policy expectations and market conditions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c20e1bd22740": {
+"relevant": false
+},
+"26e3b2a6d11c": {
+"relevant": true,
+"why": "Insider buying activity at Rio Tinto provides a direct signal on the valuation of a major UK-listed miner.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "RIO",
+"dir": "pos"
+}
+]
+},
+"059d665c44df": {
+"relevant": true,
+"why": "Bank of England warnings regarding financial stability directly affect market sentiment and banking sector risks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"b73c26cbda0a": {
+"relevant": true,
+"why": "NatWest changing consumer-facing tracking features reflects strategic adjustments impacting the major UK bank.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NWG",
+"dir": "pos"
+}
+]
+},
+"1a5dabd68e34": {
+"relevant": false
+},
+"c255e51d13c8": {
+"relevant": false
+},
+"ae60eef63726": {
+"relevant": false
+},
+"f72615f07f3e": {
+"relevant": false
+},
+"5b595bc53b2e": {
+"relevant": false
+},
+"6781f5bb0f2d": {
+"relevant": false
+},
+"ab2faafaca7a": {
+"relevant": false
+},
+"a4de264a48cc": {
+"relevant": true,
+"why": "HMRC aggressive tax collection practices highlight regulatory and enforcement risks affecting UK personal finance and liquidity.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"8d2f7a2632bb": {
+"relevant": false
+},
+"3db3f88fd38f": {
+"relevant": false
+},
+"deb7482b6a9b": {
+"relevant": false
+},
+"c0b04ddf4def": {
+"relevant": false
+},
+"29ca895f7eb8": {
+"relevant": false
+},
+"a1a2a08bc241": {
+"relevant": false
+},
+"97d2c76bb05c": {
+"relevant": false
+},
+"1275f58e0fd3": {
+"relevant": false
+},
+"25491deeb9db": {
+"relevant": true,
+"why": "Potential takeover interest in Melrose Industries by a German firm could impact its share price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MRO",
+"dir": "pos"
+}
+]
+},
+"7e9d0374a70a": {
+"relevant": false
+},
+"03e452c5f5c5": {
+"relevant": true,
+"why": "UK interest rate expectations directly impact financial markets and borrowing costs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"3e2759eccf42": {
+"relevant": false
+},
+"7def8270493a": {
+"relevant": false
+},
+"eb0a8c4f8461": {
+"relevant": false
+},
+"c7e478f177b8": {
+"relevant": false
+},
+"7069739b0833": {
+"relevant": false
+},
+"11537797f854": {
+"relevant": true,
+"why": "Rising mortgage costs affect consumer spending and UK banking sector asset quality.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+},
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"e018db4e14c3": {
+"relevant": false
 }
 }
