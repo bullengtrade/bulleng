@@ -136873,5 +136873,647 @@
 "dir": "pos"
 }
 ]
+},
+"37ce8cb6625b": {
+"relevant": true,
+"why": "Massive realized losses by Bitcoin holders indicate heavy sell pressure and market stress.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"813e111989fa": {
+"relevant": true,
+"why": "Miners reducing exchange transfers suggests lower immediate selling supply, which is bullish for prices.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"1ad422120a19": {
+"relevant": true,
+"why": "Concerns over corporate treasury stability tied to preferred stock sales impact market confidence in Bitcoin holdings.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"2203f10c2f04": {
+"relevant": true,
+"why": "Persistent Kimchi premium reflects regional market dynamics and retail sentiment in South Korea.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"30f6c59b96af": {
+"relevant": false
+},
+"6f402b2366c4": {
+"relevant": false
+},
+"4c44e17c3c06": {
+"relevant": false
+},
+"8578f829aaaa": {
+"relevant": true,
+"why": "Litecoin's recent rally relative to peers highlights shifting altcoin capital flows and market momentum.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LTC",
+"dir": "pos"
+},
+{
+"sym": "XRP",
+"dir": "pos"
+},
+{
+"sym": "XLM",
+"dir": "pos"
+}
+]
+},
+"81d524afe08a": {
+"relevant": true,
+"why": "Broad plunges in crypto stocks driven by Bitcoin's decline indicate widespread sector weakness.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"ad8fba7e7818": {
+"relevant": true,
+"why": "New utility for XRP in Japanese yen-backed loans creates institutional use cases that can impact valuation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "pos"
+}
+]
+},
+"ade46fa608d6": {
+"relevant": true,
+"why": "Depegging of a prominent stablecoin and subsequent regulatory scrutiny present systemic risks to crypto markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "USD1",
+"dir": "neg"
+}
+]
+},
+"4dc9896aad51": {
+"relevant": false
+},
+"9b33621038de": {
+"relevant": false
+},
+"3483d1d4dda5": {
+"relevant": true,
+"why": "Large options expirations in derivatives markets frequently trigger heightened price volatility for Bitcoin.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"c47b3c1429bf": {
+"relevant": true,
+"why": "Upcoming options expiries over the holidays heighten the risk of near-term market volatility.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"4007ef63a77d": {
+"relevant": true,
+"why": "Sharp price movements indicate active intraday volatility and shifting near-term market direction.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"cfe05e9812b4": {
+"relevant": true,
+"why": "Large derivatives options expiries can cause significant price swings and liquidations in crypto markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5da42cba8aab": {
+"relevant": true,
+"why": "Declining hashrate and mining financialization trends impact the fundamental economic security of the network.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"14465b3d82b6": {
+"relevant": false
+},
+"07afb48d24b5": {
+"relevant": true,
+"why": "Robinhood applying for a national trust bank license expands institutional crypto custody capabilities.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"14fc48753af6": {
+"relevant": true,
+"why": "Concerns over OpenAI potential cryptographic threats create security fears for Bitcoin.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"ed891ecbd5af": {
+"relevant": true,
+"why": "Reports on North Korean exchange hacks highlight ongoing security risks for crypto markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"6d708e1136f4": {
+"relevant": true,
+"why": "MicroStrategy's potential continued Bitcoin accumulation signals positive institutional demand.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"bd1c039fb5a4": {
+"relevant": true,
+"why": "Senate confirmation of financial regulators impacts future oversight for crypto and prediction markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"656dbc41412d": {
+"relevant": true,
+"why": "Analysis of stolen Bitcoin remaining untouched eases immediate sell pressure concerns.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"99101c1baee5": {
+"relevant": true,
+"why": "MicroStrategy hints at further Bitcoin purchases, supporting market confidence.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"468d628d53ef": {
+"relevant": true,
+"why": "New international sanctions and tax revisions affect regional crypto market operations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"ef2a76a8e307": {
+"relevant": true,
+"why": "Reports on unmoved stolen Bitcoin from Coldcard attacks reassure markets about restricted liquidity of hacked funds.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5cb4e4c59e0c": {
+"relevant": false
+},
+"4ea6c63150e8": {
+"relevant": true,
+"why": "Metaplanet postponing a major capital vote impacts its crypto treasury strategy.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"38a5a11e92e9": {
+"relevant": false
+},
+"de0c0471fae2": {
+"relevant": true,
+"why": "Ethereum testing post-quantum security upgrades highlights long-term network development.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"a6e88c8a2140": {
+"relevant": true,
+"why": "France dropping the stablecoin swap tax creates a more favorable regulatory environment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8ae52ce1134e": {
+"relevant": false
+},
+"11e2ef375f1b": {
+"relevant": false
+},
+"5f0c94e8b835": {
+"relevant": true,
+"why": "Proposals for new Bitcoin upgrades aim to enhance network security and addresses.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"403e0c491e93": {
+"relevant": true,
+"why": "Bitcoin price declines due to AI security concerns while altcoins face downward pressure.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"bccc5e192626": {
+"relevant": true,
+"why": "Dismissal of Bitcoin security fears helps counter negative sentiment from recent AI papers.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5c70b40c91a3": {
+"relevant": true,
+"why": "Weekly crypto roundup covers market sentiment, Ethereum rebounds, and institutional altcoin outlooks.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"3a5fb3073e7b": {
+"relevant": true,
+"why": "Slumping leverage demand alongside major Tornado Cash outflows reflects shifting trader positioning.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"ca2a417fd73a": {
+"relevant": false
+},
+"c5d2a05f7bd2": {
+"relevant": false
+},
+"a447ab2d3fe9": {
+"relevant": true,
+"why": "Discusses macroeconomic factors, ETFs, and market liquidations affecting Bitcoin.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"e1492c838ecf": {
+"relevant": true,
+"why": "MicroStrategy's potential Bitcoin purchases directly impact institutional demand and market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"9d5b4a2762f2": {
+"relevant": false
+},
+"bd9601d7b4af": {
+"relevant": true,
+"why": "Proposes a major quantum security upgrade for Bitcoin.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"22a5feb6b408": {
+"relevant": true,
+"why": "MicroStrategy's substantial Bitcoin purchase increases corporate treasury holdings.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5a4d8be71103": {
+"relevant": true,
+"why": "Covers Aave's performance and lending business metrics during market volatility.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "decentralized-finance-defi",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AAVE",
+"dir": "pos"
+}
+]
+},
+"d012f9b63603": {
+"relevant": false
+},
+"905772c61c83": {
+"relevant": false
+},
+"9d67b57ac65e": {
+"relevant": false
+},
+"dd0759a1d450": {
+"relevant": false
+},
+"fb7551265505": {
+"relevant": true,
+"why": "Major crypto exchanges restricting activity due to EU sanctions impacts market liquidity and exchange operations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "exchange-based-tokens",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BNB",
+"dir": "neg"
+},
+{
+"sym": "HYPE",
+"dir": "neg"
+}
+]
+},
+"243d8ee46774": {
+"relevant": false
+},
+"2e2a58325007": {
+"relevant": false
+},
+"c8f890f4eb8b": {
+"relevant": true,
+"why": "Major financial firms working on security solutions addresses critical industry-wide risks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0df4f7b2dbe3": {
+"relevant": true,
+"why": "Large Bitcoin exchange outflows indicate significant accumulation and reduced liquid supply.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"e976e353f569": {
+"relevant": false
+},
+"27a9266c9627": {
+"relevant": false
+},
+"ff6dcc157c62": {
+"relevant": true,
+"why": "Bitcoin price movements and trader sentiment regarding seasonal rallies directly impact short-term market dynamics.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
 }
 }
