@@ -27226,5 +27226,211 @@
 "57a638c47654": {
 "relevant": false,
 "v": 2
+},
+"a45009ee3032": {
+"relevant": true,
+"v": 2,
+"why": "A continued contraction in the agricultural sector dampens overall economic growth and highlights challenges for listed agribusinesses.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FBT",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"70b4f3c2496b": {
+"relevant": false,
+"v": 2
+},
+"720afd8c56dd": {
+"relevant": false,
+"v": 2
+},
+"fa12a24e1d4a": {
+"relevant": true,
+"v": 2,
+"why": "Official data showing a contraction in the agricultural sector indicates headwinds for GDP growth and primary producers.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FBT",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"bd61c24a9e16": {
+"relevant": true,
+"v": 2,
+"why": "Rising credit card debt reflects an expansion in consumer lending and credit activity, directly impacting commercial bank loan portfolios.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b0d92de089bb": {
+"relevant": true,
+"v": 2,
+"why": "MSC's backing of Hambantota's container operations highlights growth in Sri Lanka's maritime and logistics transshipment capacity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TRP",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ed689abef300": {
+"relevant": true,
+"v": 2,
+"why": "Lower CESS on construction materials reduces input costs for building and infrastructure projects, aiding construction activity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+},
+{
+"code": "MAT",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AEL.N0000",
+"dir": "pos"
+}
+]
+},
+"df23a8d5ea55": {
+"relevant": false,
+"v": 2
+},
+"ec1a2ec5ea26": {
+"relevant": true,
+"v": 2,
+"why": "Sustained foreign outflows from local currency debt exert downward pressure on the rupee and government bond yields.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+},
+{
+"code": "DF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ece2632c2641": {
+"relevant": false,
+"v": 2
+},
+"76b384fb5402": {
+"relevant": false,
+"v": 2
+},
+"4098088154f1": {
+"relevant": false,
+"v": 2
+},
+"9f7c5ed044f6": {
+"relevant": false,
+"v": 2
+},
+"6e100cb717aa": {
+"relevant": true,
+"v": 2,
+"why": "A boom in luxury residential developments highlights strong demand in Colombo's real estate sector while bringing infrastructure limits into focus.",
+"impact": "pos",
+"sectors": [
+{
+"code": "RE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"fb159deb373b": {
+"relevant": false,
+"v": 2
+},
+"6fe44589423e": {
+"relevant": false,
+"v": 2
+},
+"40031ce8159a": {
+"relevant": false,
+"v": 2
+},
+"13fc59b481fc": {
+"relevant": false,
+"v": 2
+},
+"e051913d5161": {
+"relevant": false,
+"v": 2
+},
+"7945e7951fac": {
+"relevant": false,
+"v": 2
+},
+"26d345d863f3": {
+"relevant": false,
+"v": 2
+},
+"6aef2e1b6de4": {
+"relevant": false,
+"v": 2
+},
+"c42fd88e866e": {
+"relevant": false,
+"v": 2
+},
+"3593afa355f4": {
+"relevant": false,
+"v": 2
+},
+"2fb6e38e5449": {
+"relevant": true,
+"v": 2,
+"why": "A renewable energy roadmap promising massive savings and investments presents expansion opportunities for local power producers.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTI",
+"dir": "pos"
+},
+{
+"code": "EGY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "WIND.N0000",
+"dir": "pos"
+},
+{
+"sym": "VLL.N0000",
+"dir": "pos"
+},
+{
+"sym": "PAP.N0000",
+"dir": "pos"
+},
+{
+"sym": "HPWR.N0000",
+"dir": "pos"
+}
+]
 }
 }

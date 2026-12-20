@@ -96439,5 +96439,364 @@
 },
 "e3c81ebead02": {
 "relevant": false
+},
+"e47f3d92800c": {
+"relevant": false
+},
+"301646f083e8": {
+"relevant": false
+},
+"507fc219feaa": {
+"relevant": false
+},
+"6420665efb21": {
+"relevant": false
+},
+"c4717723a979": {
+"relevant": true,
+"why": "Berkshire Hathaway increased its stake in Delta Air Lines above 10%, indicating strong institutional backing.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLI",
+"dir": "pos"
+},
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DAL",
+"dir": "pos"
+},
+{
+"sym": "BRK-B",
+"dir": "pos"
+}
+]
+},
+"ddd5ce6166b9": {
+"relevant": true,
+"why": "Nvidia is leading a major decline in AI-related market cap, directly impacting the broader tech sector and S&P 500.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"78da0f40efd3": {
+"relevant": true,
+"why": "Wall Street analysts project significant 30% upside for AMD despite rich valuation metrics.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AMD",
+"dir": "pos"
+}
+]
+},
+"56d78fd5b336": {
+"relevant": false
+},
+"604399c579b3": {
+"relevant": false
+},
+"b084dcf6118d": {
+"relevant": false
+},
+"a091937d79f8": {
+"relevant": false
+},
+"70b3f36f1bd5": {
+"relevant": true,
+"why": "Berkshire Hathaway has made a massive $5.66 billion investment in the pharmaceutical sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLV",
+"dir": "pos"
+},
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BRK-B",
+"dir": "pos"
+}
+]
+},
+"bebad04f6780": {
+"relevant": false
+},
+"7473bb5b0266": {
+"relevant": true,
+"why": "Upcoming economic releases including Q3 GDP and the PCE inflation report will heavily influence US market direction.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"8f4be51d80f9": {
+"relevant": false
+},
+"3532a2efb3a3": {
+"relevant": false
+},
+"54eccf76f621": {
+"relevant": false
+},
+"5d23bea500c1": {
+"relevant": false
+},
+"18e011f8174b": {
+"relevant": false
+},
+"4790511bc63c": {
+"relevant": true,
+"why": "Changes to US healthcare policy under RFK Jr. directly affect the regulatory environment for healthcare companies.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLV",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"97695e7e0184": {
+"relevant": true,
+"why": "A massive AI stock selloff erases trillions from the S&P 500, directly impacting major US technology shares.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"d1e0d280d567": {
+"relevant": true,
+"why": "Broader Wall Street losses driven by AI concerns and interest rate uncertainty affect US markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"e4387144b8a5": {
+"relevant": true,
+"why": "Nike reports falling sales and profits as its turnaround progresses slowly, impacting consumer discretionary stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NKE",
+"dir": "neg"
+}
+]
+},
+"e21ecc15f01f": {
+"relevant": true,
+"why": "Analysis of S&P 500 returns and earnings estimates provides direct insight into US market valuations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"d69a0e5f9368": {
+"relevant": true,
+"why": "Historical S&P 500 performance around midterm elections and current valuations affect US equity markets.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"edc9391731d4": {
+"relevant": true,
+"why": "Market commentary discusses outlook and performance expectations for the S&P 500.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"fefd027e0de5": {
+"relevant": true,
+"why": "Market strategist commentary on bullish signals following a stock rout affects US market sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"5f9165af0615": {
+"relevant": true,
+"why": "Discussion of US political control changes and historical stock market reactions impacts investor sentiment.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"2dba46affede": {
+"relevant": true,
+"why": "High-stakes AI chip investments by major US tech companies influence market sentiment and semiconductor shares.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+},
+{
+"sym": "AMD",
+"dir": "pos"
+}
+]
+},
+"bf49dc3c70b0": {
+"relevant": false
+},
+"20f814b29c4b": {
+"relevant": false
+},
+"837e7c53df0f": {
+"relevant": true,
+"why": "Macroeconomic warnings regarding the 2027 outlook impact US stock market expectations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"89c793a253b4": {
+"relevant": true,
+"why": "Market sentiment analysis questions Wall Street projections for a significant rally.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"38d3d9a1d8fb": {
+"relevant": true,
+"why": "Nasdaq reaches record highs as Wall Street shrugs off war shocks, driving US market gains.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e0fa94f7de9b": {
+"relevant": true,
+"why": "Nasdaq hits record highs as Wall Street shrugs off geopolitical shocks, boosting international and US indices.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b2194ed9a2e2": {
+"relevant": true,
+"why": "Federal Reserve monetary policy and inflation expectations interact with seasonal stock market trends.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"10892f1a7a26": {
+"relevant": false
+},
+"53770b80ca5f": {
+"relevant": true,
+"why": "Nvidia's systemic importance to the AI industry and the broader US economy impacts market valuations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"49e0bbf29a54": {
+"relevant": false
+},
+"bbf218b4ffcd": {
+"relevant": true,
+"why": "Wall Street recovery bets on Chinese stocks falter after significant market declines, affecting sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"74677e1fbc31": {
+"relevant": false
+},
+"012bdb79f2fe": {
+"relevant": false
+},
+"cec1ff391443": {
+"relevant": true,
+"why": "Amazon testing new delivery glasses impacts operational efficiency and potentially share prices.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AMZN",
+"dir": "pos"
+}
+]
+},
+"adb8424c5766": {
+"relevant": false
+},
+"3d45669f99a0": {
+"relevant": false
+},
+"80f6030b29ab": {
+"relevant": false
+},
+"2d755a337d84": {
+"relevant": false
 }
 }
