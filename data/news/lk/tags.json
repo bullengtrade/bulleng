@@ -27529,5 +27529,311 @@
 "ab1a9429ed78": {
 "relevant": false,
 "v": 2
+},
+"8273e5c84c8d": {
+"relevant": true,
+"v": 2,
+"why": "Market performance directly reflects investor sentiment and economic health of listed companies.",
+"impact": "neg",
+"sectors": [
+{
+"code": "DF",
+"dir": "neg"
+},
+{
+"code": "CG",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"8571eaa3b59a": {
+"relevant": true,
+"v": 2,
+"why": "Increased trade ties with Nepal could open new export markets for Sri Lankan businesses.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"fa22a7112af1": {
+"relevant": true,
+"v": 2,
+"why": "Stock market movements are key indicators of investor confidence and economic stability.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"1613b56bb895": {
+"relevant": false,
+"v": 2
+},
+"b3a32b4b1aa0": {
+"relevant": true,
+"v": 2,
+"why": "Legal challenges to PPP legislation create policy uncertainty, affecting potential infrastructure investment and private sector participation.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CG",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"35db0f85e7ae": {
+"relevant": true,
+"v": 2,
+"why": "Rising inflation erodes consumer purchasing power and increases costs for businesses, impacting margins.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FSR",
+"dir": "neg"
+},
+{
+"code": "FBT",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"f02e55121beb": {
+"relevant": false,
+"v": 2
+},
+"1ab3ae757678": {
+"relevant": true,
+"v": 2,
+"why": "Focus on innovation and tech hubs can drive growth in the software and services sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c53e2d861fc6": {
+"relevant": true,
+"v": 2,
+"why": "Allegations regarding government tenders and share sales impact corporate governance and investor trust.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"5e69f956c3d0": {
+"relevant": true,
+"v": 2,
+"why": "Inclusion in the S&P SL20 index typically increases institutional investment and liquidity for these specific stocks.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "CCS.N0000",
+"dir": "pos"
+},
+{
+"sym": "LFIN.N0000",
+"dir": "pos"
+},
+{
+"sym": "OSEA.N0000",
+"dir": "pos"
+}
+]
+},
+"517a44e86dfe": {
+"relevant": true,
+"v": 2,
+"why": "Legal challenges to PPP legislation create policy uncertainty, affecting potential infrastructure investment and private sector participation.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CG",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ebd073a46106": {
+"relevant": true,
+"v": 2,
+"why": "Index rebalancing affects fund flows and trading volumes for the companies involved.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"bba05aa7bb80": {
+"relevant": false,
+"v": 2
+},
+"6b243826ec77": {
+"relevant": true,
+"v": 2,
+"why": "Index rebalancing affects fund flows and trading volumes for the companies involved.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"2e804abf0de9": {
+"relevant": false,
+"v": 2
+},
+"a7b0cde4481e": {
+"relevant": false,
+"v": 2
+},
+"6ffdf76e8fe3": {
+"relevant": false,
+"v": 2
+},
+"6cae63ece579": {
+"relevant": false,
+"v": 2
+},
+"67ed618c101d": {
+"relevant": true,
+"v": 2,
+"why": "Digitalization of public investment planning improves government efficiency and transparency in project execution.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"054fc73591a9": {
+"relevant": false,
+"v": 2
+},
+"65f845f29b19": {
+"relevant": false,
+"v": 2
+},
+"2e30bdc4aba5": {
+"relevant": true,
+"v": 2,
+"why": "Remittances from migrant workers are a critical source of foreign exchange, supporting the rupee and domestic consumption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"48c660e7adcc": {
+"relevant": true,
+"v": 2,
+"why": "Economic slowdown and currency depreciation directly impact corporate earnings and investor sentiment across all sectors.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"06e87d41d88b": {
+"relevant": true,
+"v": 2,
+"why": "Increased trade facilitation and international business partnerships can boost export-oriented companies and foreign investment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"de915e1cb486": {
+"relevant": true,
+"v": 2,
+"why": "Government initiatives to boost the startup ecosystem and digital infrastructure can drive growth for technology-focused listed firms.",
+"impact": "pos",
+"sectors": [
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"18fcb8cee645": {
+"relevant": false,
+"v": 2
+},
+"706564392ef7": {
+"relevant": true,
+"v": 2,
+"why": "Bilateral business council activities facilitate trade and investment, which can benefit listed companies engaged in international commerce.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ad0db38f2a77": {
+"relevant": false,
+"v": 2
+},
+"bd220e0ff6ea": {
+"relevant": true,
+"v": 2,
+"why": "Low capital expenditure utilization indicates slow government investment, which negatively impacts construction and infrastructure-related companies.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CG",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "AEL.N0000",
+"dir": "neg"
+}
+]
+},
+"c244f61a7bc8": {
+"relevant": true,
+"v": 2,
+"why": "Deflation signals weak consumer demand, which can negatively impact retail and consumer-facing company revenues.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RET",
+"dir": "neg"
+},
+{
+"code": "FSR",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"023035befc43": {
+"relevant": false,
+"v": 2
+},
+"9786a77c909d": {
+"relevant": false,
+"v": 2
+},
+"b3924060beaa": {
+"relevant": false,
+"v": 2
+},
+"befa7e5f742a": {
+"relevant": false,
+"v": 2
+},
+"5c4366cf1d40": {
+"relevant": false,
+"v": 2
 }
 }

@@ -97586,5 +97586,594 @@
 "impact": "pos",
 "sectors": [],
 "stocks": []
+},
+"b937cf2bf455": {
+"relevant": true,
+"why": "Rising treasury yields and upcoming inflation data directly impact broader US market sentiment and borrowing costs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"1e84542c21f9": {
+"relevant": true,
+"why": "Federal investments impacting the US economy and port infrastructure can move related transport and industrial stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLI",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"39a7492b1c26": {
+"relevant": true,
+"why": "Analyst commentary on Micron shares provides a potential buying opportunity that could affect its stock price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "pos"
+}
+]
+},
+"541285f0aa1c": {
+"relevant": true,
+"why": "Commercial real estate warnings regarding the US economy can affect real estate and financial sector share prices.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLRE",
+"dir": "neg"
+},
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"7d1e9792d559": {
+"relevant": false
+},
+"0219c8a73c17": {
+"relevant": true,
+"why": "Broad market movement driven by megacap rallies directly impacts US stock market indices and investor sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4d489e0e159f": {
+"relevant": true,
+"why": "Year-end strength and bearish S&P 500 patterns directly impact broad US equity market performance.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"d11b3c177ab5": {
+"relevant": false
+},
+"cf81cfd946f0": {
+"relevant": true,
+"why": "Amazon's new AI shopping deal directly impacts its business operations and could move its share price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AMZN",
+"dir": "pos"
+}
+]
+},
+"f40f0dff1297": {
+"relevant": false
+},
+"ddaac6a0d7d0": {
+"relevant": true,
+"why": "Historical analysis of the Santa Claus Rally affects expectations and sentiment for US equity markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"cea4406c2c63": {
+"relevant": true,
+"why": "Macroeconomic comparisons of the AI boom to historical drops impact broader US market sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"7e12cc80655a": {
+"relevant": true,
+"why": "S&P 500 stocks gapping lower indicates immediate downward price movement across key market constituents.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"5afe72a56944": {
+"relevant": true,
+"why": "Long-term historical performance comparison of Elevance Health relative to the S&P 500 can influence investor sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLV",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ELV",
+"dir": "neg"
+}
+]
+},
+"367decd7da5a": {
+"relevant": false
+},
+"6d668f34b76a": {
+"relevant": true,
+"why": "Wall Street rising due to megacaps indicates positive momentum for major US technology and equity markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0a06b539b404": {
+"relevant": true,
+"why": "Wall Street climbing while weighing AI and inflation risks reflects ongoing shifts in US market valuations.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"3fc5d4328623": {
+"relevant": true,
+"why": "S&P 500 stock movers directly highlight significant daily price changes for tracked US companies.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "HON",
+"dir": "pos"
+}
+]
+},
+"c5b17f70b250": {
+"relevant": true,
+"why": "US stocks ticking higher as Wall Street heads for consecutive gains shows positive near-term market momentum.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"a685742e9602": {
+"relevant": true,
+"why": "Slight rises in Wall Street indexes reflect current positive price action across US equity markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"76d4d5b3d0c1": {
+"relevant": false
+},
+"80da986be065": {
+"relevant": false
+},
+"0b235a24a616": {
+"relevant": false
+},
+"e6fb1f10f665": {
+"relevant": true,
+"why": "The headline reports on a broad market rally driven by large-cap technology stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"377a81826e2f": {
+"relevant": true,
+"why": "Broad market indices are rising, indicating positive investor sentiment and potential momentum for U.S. equities.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"58914ce88761": {
+"relevant": false
+},
+"ff6666d17c5c": {
+"relevant": true,
+"why": "A significant acquisition by a major financial institution directly impacts its stock and market position.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "COF",
+"dir": "pos"
+}
+]
+},
+"c99a13a734ac": {
+"relevant": true,
+"why": "Large outflows from Bitcoin ETFs reflect shifting investor sentiment in U.S. financial markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"e42399ab1f23": {
+"relevant": false
+},
+"c54597c7bfe1": {
+"relevant": true,
+"why": "The deployment of new AI models by a major industry player impacts the competitive landscape for technology stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"25b21e3a6940": {
+"relevant": true,
+"why": "Upcoming economic data releases are key drivers for market volatility and investor decision-making.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"0e7dd650f638": {
+"relevant": true,
+"why": "General market movement during a holiday week provides context for investor sentiment and liquidity.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"ebf3dea326ba": {
+"relevant": true,
+"why": "Performance analysis of a specific listed company relative to the broader market is relevant to investors.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LITE",
+"dir": "pos"
+}
+]
+},
+"91bfc7afed63": {
+"relevant": false
+},
+"88c4435194c7": {
+"relevant": false
+},
+"bbb0399933f9": {
+"relevant": true,
+"why": "Anticipation of PCE data, a key inflation metric, is a primary driver for U.S. market expectations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"b367346d1f25": {
+"relevant": true,
+"why": "Changes to major indices like the Nasdaq-100 and S&P 500 trigger institutional rebalancing and impact stock prices.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "GM",
+"dir": "pos"
+}
+]
+},
+"68b7e13f5e9e": {
+"relevant": false
+},
+"b6def84976f2": {
+"relevant": false
+},
+"7bfe051f5ac8": {
+"relevant": true,
+"why": "Futures data indicates continued positive momentum for U.S. equity markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"4094f4c4ec09": {
+"relevant": true,
+"why": "Analyst dividend calls on major consumer stocks can influence investor sentiment and share prices.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+},
+{
+"code": "XLP",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NKE",
+"dir": "pos"
+},
+{
+"sym": "DRI",
+"dir": "pos"
+},
+{
+"sym": "DG",
+"dir": "pos"
+}
+]
+},
+"c736bffc50e7": {
+"relevant": true,
+"why": "Comments on Federal Reserve interest rate policy directly impact market expectations and stock valuations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"822517d64577": {
+"relevant": true,
+"why": "Analyst price targets for a publicly traded company can influence short-term trading activity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "APP",
+"dir": "pos"
+}
+]
+},
+"96d5193e1d34": {
+"relevant": true,
+"why": "Reporting on premarket stock movers provides immediate insight into market sentiment for specific companies.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLU",
+"dir": "pos"
+},
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "VST",
+"dir": "pos"
+},
+{
+"sym": "ORCL",
+"dir": "pos"
+},
+{
+"sym": "GOOGL",
+"dir": "pos"
+}
+]
+},
+"32d3272f2ffa": {
+"relevant": true,
+"why": "Corporate acquisitions are material events that significantly impact the stock prices of the involved entities.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "COF",
+"dir": "pos"
+}
+]
+},
+"0441ad53ab53": {
+"relevant": false
+},
+"826f9e8b58f3": {
+"relevant": true,
+"why": "Analyst ratings and price targets are key drivers of market activity for the mentioned stocks.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLY",
+"dir": "pos"
+},
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+},
+{
+"sym": "TSLA",
+"dir": "pos"
+},
+{
+"sym": "AAPL",
+"dir": "pos"
+},
+{
+"sym": "DG",
+"dir": "pos"
+}
+]
+},
+"42bb266d3fef": {
+"relevant": true,
+"why": "Investment advice regarding dividend stocks can influence retail and institutional buying patterns.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLP",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9e73a364dbef": {
+"relevant": true,
+"why": "Market movements driven by Federal Reserve policy and inflation data are central to US economic analysis.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"7345b39fd647": {
+"relevant": true,
+"why": "A multi-billion dollar acquisition is a major corporate event that directly impacts the acquiring company's valuation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLI",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "TT",
+"dir": "pos"
+}
+]
+},
+"15305d35000e": {
+"relevant": false
+},
+"a0cb7a282af4": {
+"relevant": true,
+"why": "Regulatory reviews of bank exposure to private credit can impact financial sector stability and stock prices.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"488da34e6d13": {
+"relevant": true,
+"why": "Regulatory oversight of bank credit exposure is a significant factor for the financial sector's risk profile.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0b7e36b86729": {
+"relevant": false
+},
+"5982feddd73a": {
+"relevant": true,
+"why": "Historical market performance analysis provides context for current S&P 500 trends and investor expectations.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"691239bed912": {
+"relevant": true,
+"why": "Upcoming PCE data is a critical economic indicator that influences market volatility and Fed policy expectations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"d54c915e56e9": {
+"relevant": true,
+"why": "Premarket movement reports highlight stocks experiencing significant price action before the opening bell.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"c639554d0dc8": {
+"relevant": true,
+"why": "Strategic asset allocation advice between index weighting methods impacts investment flows.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"708b5afa6d97": {
+"relevant": false
+},
+"e2e39341bead": {
+"relevant": true,
+"why": "Strategic outlooks from Wall Street analysts for the coming year influence institutional and retail investment decisions.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
 }
 }

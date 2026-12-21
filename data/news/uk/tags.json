@@ -78040,5 +78040,775 @@
 }
 ],
 "stocks": []
+},
+"54a26fb0bd4e": {
+"relevant": false
+},
+"1b23b575c670": {
+"relevant": false
+},
+"6ea00f995a51": {
+"relevant": true,
+"why": "A takeover bid for a major UK-listed tobacco company directly impacts its share price and market valuation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IMB",
+"dir": "pos"
+}
+]
+},
+"e504d80ea56c": {
+"relevant": true,
+"why": "The suspension of tariffs on EV exports between the UK and EU significantly impacts trade costs and automotive sector profitability.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"bd74b891cdd7": {
+"relevant": false
+},
+"27709f43588a": {
+"relevant": false
+},
+"940f55911ba4": {
+"relevant": true,
+"why": "The article discusses the financial performance and dividend yield of a company listed on the London Stock Exchange.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BGEO",
+"dir": "pos"
+}
+]
+},
+"6350c37e8fed": {
+"relevant": true,
+"why": "Increased marketing outlook and dividend growth for a major FTSE 100 miner are material events for investors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GLEN",
+"dir": "pos"
+}
+]
+},
+"26ca78a2481e": {
+"relevant": true,
+"why": "Reporting on the half-year returns of a major investment trust provides relevant performance data for UK market participants.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SMT",
+"dir": "pos"
+}
+]
+},
+"337a84920cfc": {
+"relevant": true,
+"why": "Dividend growth and financial performance updates for a FTSE 100 company are directly relevant to shareholders.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DPLM",
+"dir": "pos"
+}
+]
+},
+"375c7718dfb8": {
+"relevant": true,
+"why": "The dividend record of a major investment trust is a key metric for UK income-focused investors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ALW",
+"dir": "pos"
+}
+]
+},
+"de3108a8d1f0": {
+"relevant": true,
+"why": "Reaffirming financial targets and dividend payments for a major utility company impacts its market valuation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SSE",
+"dir": "pos"
+}
+]
+},
+"57e2f2679462": {
+"relevant": true,
+"why": "Upgraded profit guidance for a listed technology company is a significant price-moving event.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CCC",
+"dir": "pos"
+}
+]
+},
+"c45216f9e3ee": {
+"relevant": true,
+"why": "Strategic updates on grid and nuclear infrastructure impact the long-term outlook for UK energy utilities.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b23865dad253": {
+"relevant": false
+},
+"1af4cd8a0dd3": {
+"relevant": true,
+"why": "Regulatory approval for a major telecommunications company's acquisition is a material event for the sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TELE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BT-A",
+"dir": "pos"
+}
+]
+},
+"a1fbb5e43c81": {
+"relevant": false
+},
+"a644c4edb4e9": {
+"relevant": true,
+"why": "Changing consumer spending patterns during the festive season directly impact the retail and hospitality sectors.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CS",
+"dir": "neg"
+},
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"4e5fbc0be0d2": {
+"relevant": false
+},
+"9ea7934eff91": {
+"relevant": false
+},
+"ec463aa91f99": {
+"relevant": true,
+"why": "Cohort has secured a significant new defence contract, which is a material development for the company's financial outlook.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d75e95145e3f": {
+"relevant": true,
+"why": "Rolls-Royce is increasing shareholder returns through dividend growth and a share buyback, which directly impacts investor sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "RR",
+"dir": "pos"
+}
+]
+},
+"4719a0d73a54": {
+"relevant": true,
+"why": "The article discusses Lloyds' share price performance and dividend growth, which are key metrics for investors.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LLOY",
+"dir": "pos"
+}
+]
+},
+"98cd71677198": {
+"relevant": true,
+"why": "The article discusses the impact of a potential takeover on Intertek's dividend and market position.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ITRK",
+"dir": "pos"
+}
+]
+},
+"23508cbd665b": {
+"relevant": true,
+"why": "IHG's business expansion and dividend growth are material factors for its valuation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IHG",
+"dir": "pos"
+}
+]
+},
+"d1a352e85595": {
+"relevant": true,
+"why": "The article provides an update on Intertek's business performance within the FTSE 100 context.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ITRK",
+"dir": "pos"
+}
+]
+},
+"662f9b30b93e": {
+"relevant": true,
+"why": "The FTSE 100 index performance is a primary indicator of UK market health.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"96014e9fc4cd": {
+"relevant": true,
+"why": "Market movements in the FTSE 100 driven by sector-specific trends are highly relevant to investors.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"84d9dd7ee5a8": {
+"relevant": true,
+"why": "Government policy regarding AI clusters and investment impacts the UK technology sector and market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"25834aaaea03": {
+"relevant": true,
+"why": "Lion Finance Group's acquisition is a significant corporate development affecting its growth strategy.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BGEO",
+"dir": "pos"
+}
+]
+},
+"1a5bbb2757fd": {
+"relevant": true,
+"why": "Digitalbox reporting profits ahead of expectations is a material financial update for the company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"233940c6dcb8": {
+"relevant": true,
+"why": "Consumer spending data is a critical macroeconomic indicator for the UK economy and retail stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"55eb5871fc42": {
+"relevant": true,
+"why": "Dividend increases and corporate awards are positive indicators for an investment firm's performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"3269fb4a9bab": {
+"relevant": false
+},
+"b0fe7eb9fd5c": {
+"relevant": true,
+"why": "Market index performance driven by sector rotation between defense and retail is highly relevant.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"a079696169e3": {
+"relevant": true,
+"why": "Midday market movements in the FTSE 100 provide essential context for current investor sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"f0d8399d2c73": {
+"relevant": true,
+"why": "Changes in bank interest rates relative to the Bank of England base rate directly impact financial sector margins.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6076ba18f55e": {
+"relevant": true,
+"why": "Small business price trends serve as a proxy for inflation, which influences Bank of England monetary policy.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"ba20f59e4c8e": {
+"relevant": false
+},
+"b73f77a0fd7a": {
+"relevant": true,
+"why": "FTSE 100 market movements driven by sector performance are key indicators for UK investors.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"183bebbb12f1": {
+"relevant": true,
+"why": "The headline reports on FTSE 100 index movement and specific stock performance for major UK-listed companies.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BM",
+"dir": "neg"
+},
+{
+"code": "CS",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "AAL",
+"dir": "neg"
+},
+{
+"sym": "IMB",
+"dir": "neg"
+}
+]
+},
+"e15720ffcc1b": {
+"relevant": true,
+"why": "The article discusses rental growth and dividend yields for a major UK-listed real estate investment trust.",
+"impact": "pos",
+"sectors": [
+{
+"code": "RE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LAND",
+"dir": "pos"
+}
+]
+},
+"5202dca5ab10": {
+"relevant": true,
+"why": "The article analyzes corporate actions and dividend history for a major UK-listed industrial company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SMIN",
+"dir": "pos"
+}
+]
+},
+"2cd8bd909e96": {
+"relevant": true,
+"why": "The article discusses dividend policy and market conditions for a major UK-listed insurer.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ADM",
+"dir": "pos"
+}
+]
+},
+"c51dc227f6d9": {
+"relevant": true,
+"why": "The article evaluates the sustainability of dividend growth for a major UK-listed tobacco company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BATS",
+"dir": "pos"
+}
+]
+},
+"9cbc586d8e63": {
+"relevant": true,
+"why": "The article covers an earnings upgrade and dividend yield for a major UK-listed utility company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NG",
+"dir": "pos"
+}
+]
+},
+"31e54ba62303": {
+"relevant": true,
+"why": "The article discusses dividend increases and operational recovery for a major UK-listed retailer.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MKS",
+"dir": "pos"
+}
+]
+},
+"a1a4362cb4c5": {
+"relevant": true,
+"why": "The article analyzes share price performance and dividend payouts for a major UK-listed airline group.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IAG",
+"dir": "pos"
+}
+]
+},
+"4c27df53452c": {
+"relevant": true,
+"why": "The article discusses dividend policy and restructuring costs for a major UK-listed education and publishing company.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "PSON",
+"dir": "pos"
+}
+]
+},
+"ff4b59292938": {
+"relevant": true,
+"why": "Currency fluctuations of the British Pound against major global currencies directly impact the UK economy and market sentiment.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"580ace2bfbbf": {
+"relevant": true,
+"why": "The headline reports on FTSE 100 index movement driven by the performance of the defense sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"5e26aaedac05": {
+"relevant": true,
+"why": "The headline reports on FTSE 100 index movement driven by sector-specific performance in defense and healthcare.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+},
+{
+"code": "HC",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"6207c4097d67": {
+"relevant": true,
+"why": "The article discusses the market position of a major UK-listed insurance company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HSX",
+"dir": "pos"
+}
+]
+},
+"9cec4a4eeae1": {
+"relevant": true,
+"why": "The headline reports on FTSE 100 index performance impacted by specific regulatory and legal issues facing a major mining company.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BM",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "AAL",
+"dir": "neg"
+}
+]
+},
+"ff42755923f2": {
+"relevant": true,
+"why": "The headline reports on FTSE 100 index movement driven by sector-specific performance in defense and healthcare.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+},
+{
+"code": "HC",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"5979c518391a": {
+"relevant": true,
+"why": "The article discusses the financial recovery and dividend status of a major UK-listed luxury goods company.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BRBY",
+"dir": "pos"
+}
+]
+},
+"7ca2728d1053": {
+"relevant": true,
+"why": "The article covers revenue guidance upgrades and dividend payout ratios for a major UK-listed healthcare company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "HC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CTEC",
+"dir": "pos"
+}
+]
+},
+"de374c937972": {
+"relevant": true,
+"why": "The article analyzes dividend history and performance for a major UK-listed industrial engineering company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SPX",
+"dir": "pos"
+}
+]
+},
+"88f879121520": {
+"relevant": true,
+"why": "The article discusses dividend increases and fund performance for a major UK-listed financial services company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ICG",
+"dir": "pos"
+}
+]
+},
+"7dcf874eeaec": {
+"relevant": true,
+"why": "The article covers dividend growth and financial recovery for a major UK-listed utility company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CNA",
+"dir": "pos"
+}
+]
 }
 }
