@@ -77644,5 +77644,401 @@
 },
 "acab387c3546": {
 "relevant": false
+},
+"f13f765113f5": {
+"relevant": false
+},
+"a5e01a2caf05": {
+"relevant": true,
+"why": "The headline discusses the impact of Bank of England interest rate policy on regional business conditions.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"319fc6c234ce": {
+"relevant": false
+},
+"4e19ddcc7363": {
+"relevant": false
+},
+"a0710b860142": {
+"relevant": true,
+"why": "This provides market-moving information regarding factors influencing UK stock market performance.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"accb11435b1d": {
+"relevant": false
+},
+"2db30850417a": {
+"relevant": true,
+"why": "Index rebalancing significantly impacts institutional investment flows and share price volatility for the affected company.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"16116afc789b": {
+"relevant": true,
+"why": "Inclusion in the FTSE 100 index typically increases demand for shares from index-tracking funds.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AMC",
+"dir": "pos"
+}
+]
+},
+"1ce09b6af156": {
+"relevant": false
+},
+"4301cd26deb4": {
+"relevant": false
+},
+"73de96b3f86c": {
+"relevant": false
+},
+"349832381318": {
+"relevant": true,
+"why": "The article analyzes the impact of Bank of England interest rate decisions on the financial sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ca880630fe84": {
+"relevant": true,
+"why": "Market analysis of telecommunications sector trends and consumer adoption rates can influence sector valuations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "TELE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"33ca77e3b1a4": {
+"relevant": true,
+"why": "Retail sector performance during the festive period is a key indicator for consumer discretionary and staples stocks.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+},
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9883cb4dc5d4": {
+"relevant": true,
+"why": "Operational updates and management changes at a major wealth manager directly affect investor sentiment and share price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "STJ",
+"dir": "pos"
+}
+]
+},
+"e983e78d48da": {
+"relevant": true,
+"why": "Regulatory changes to energy price caps are critical drivers for the profitability and stock performance of energy companies.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e754b5a44062": {
+"relevant": true,
+"why": "Consumer sentiment regarding personal finances is a leading indicator for retail and consumer-facing stock performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+},
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"966d38241f5e": {
+"relevant": false
+},
+"85c11ed912ba": {
+"relevant": false
+},
+"b63389106289": {
+"relevant": true,
+"why": "Strong order books and leadership updates are fundamental drivers of share price performance for industrial companies.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "WEIR",
+"dir": "pos"
+}
+]
+},
+"fc631e228a84": {
+"relevant": false
+},
+"bac095cdcca3": {
+"relevant": true,
+"why": "The article discusses record cash returns for FTSE 100 companies, which is a significant indicator for UK market performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8f2d00c9356a": {
+"relevant": true,
+"why": "Airtel Africa reported strong revenue growth and increased dividends, directly impacting investor sentiment for the listed company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TELE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AAF",
+"dir": "pos"
+}
+]
+},
+"f2a43bfb94e3": {
+"relevant": true,
+"why": "United Utilities reported record investment and higher dividends, which are key financial metrics for shareholders.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "UU",
+"dir": "pos"
+}
+]
+},
+"bd58b6ab607c": {
+"relevant": false
+},
+"d2506431a939": {
+"relevant": true,
+"why": "The headline discusses a rebound in UK shares driven by an AI rally, impacting market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d9d7c0d0b4e6": {
+"relevant": false
+},
+"ba9d16cd4b96": {
+"relevant": true,
+"why": "Rolls-Royce secured a significant Ministry of Defence contract, which is a major positive catalyst for the company's valuation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "RR",
+"dir": "pos"
+}
+]
+},
+"5a4428ef5766": {
+"relevant": false
+},
+"3f951c3aa0ef": {
+"relevant": false
+},
+"d110debed614": {
+"relevant": true,
+"why": "The article analyzes FTSE 100 performance in the context of Bank of England interest rate policy.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"220b329e5ace": {
+"relevant": false
+},
+"3234d20597c2": {
+"relevant": false
+},
+"c92415a7f859": {
+"relevant": false
+},
+"ad86b9874175": {
+"relevant": false
+},
+"c38c5cdcf9f6": {
+"relevant": false
+},
+"cd07d4ecbafc": {
+"relevant": false
+},
+"81b8b23ae044": {
+"relevant": false
+},
+"32f1d22c2cf3": {
+"relevant": true,
+"why": "The headline discusses market movements ahead of Bank of England interest rate decisions, which directly impacts UK financial markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7438e10ca56b": {
+"relevant": false
+},
+"ee4492a25c86": {
+"relevant": false
+},
+"e70d04a4aba3": {
+"relevant": true,
+"why": "The headline highlights market focus on SSE, which is a major UK-listed utility company.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SSE",
+"dir": "pos"
+}
+]
+},
+"d1e5ffe0ef7f": {
+"relevant": true,
+"why": "The headline focuses on WPP's performance and activity within the London stock market session.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "WPP",
+"dir": "pos"
+}
+]
+},
+"a0bdd0a02e80": {
+"relevant": false
+},
+"ccdc0b9c859c": {
+"relevant": true,
+"why": "The headline highlights market focus on Halma, a significant UK-listed industrial company.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HLMA",
+"dir": "pos"
+}
+]
+},
+"c384c207553d": {
+"relevant": true,
+"why": "The headline discusses Balfour Beatty's performance in the context of broader London market trading trends.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BBY",
+"dir": "pos"
+}
+]
+},
+"f62f322f2e1e": {
+"relevant": true,
+"why": "Concerns over sticky inflation and market sentiment in Europe directly impact UK investor confidence and share prices.",
+"impact": "neg",
+"sectors": [
+{
+"code": "TECH",
+"dir": "neg"
+}
+],
+"stocks": []
 }
 }

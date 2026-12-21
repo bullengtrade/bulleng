@@ -97012,5 +97012,579 @@
 },
 "5b12a4835eca": {
 "relevant": false
+},
+"f13f765113f5": {
+"relevant": false
+},
+"210b83c18138": {
+"relevant": true,
+"why": "Changes in loan terms for major AI firms impact capital availability and market sentiment for the technology sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"7b3fc1d75e34": {
+"relevant": true,
+"why": "Divergence between bond market expectations and Federal Reserve policy is a primary driver of interest rate volatility.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1a01bd40b406": {
+"relevant": true,
+"why": "Market speculation on bond performance directly influences interest rate expectations and capital allocation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"20447ee90111": {
+"relevant": true,
+"why": "Valuation shifts in major AI companies significantly impact broader market sentiment and technology sector performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f7d31cfdf9e5": {
+"relevant": true,
+"why": "Speculation regarding the financial stability of major infrastructure providers can impact market risk appetite.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"eeb21604e98c": {
+"relevant": true,
+"why": "Strategist forecasts for the S&P 500 and specific stock performance influence investor behavior and asset pricing.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NKE",
+"dir": "pos"
+}
+]
+},
+"a52c68de4a9b": {
+"relevant": true,
+"why": "Analyst price targets and sector rotation recommendations directly influence trading activity in major US equities.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+},
+{
+"code": "XLV",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NKE",
+"dir": "pos"
+},
+{
+"sym": "MRK",
+"dir": "pos"
+},
+{
+"sym": "MCD",
+"dir": "pos"
+}
+]
+},
+"c0396891fd13": {
+"relevant": true,
+"why": "US trade restrictions on technology exports impact the revenue outlook for major US semiconductor companies.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"1a4dea788d17": {
+"relevant": true,
+"why": "Index rebalancing forces institutional selling and buying, impacting the share price of the affected company.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLRE",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ARE",
+"dir": "neg"
+}
+]
+},
+"93db828d3904": {
+"relevant": true,
+"why": "Currency market movements against the dollar influence international trade dynamics and US multinational earnings.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"8424523f1203": {
+"relevant": true,
+"why": "Federal Reserve interest rate decisions are fundamental drivers of the US economy and equity market valuations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4afea7f05b1f": {
+"relevant": true,
+"why": "Geopolitical instability in energy-producing regions directly impacts global oil prices and US energy sector stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"fd3d235e3b26": {
+"relevant": true,
+"why": "New IPO filings on US exchanges impact market liquidity and investor sentiment toward specific industrial assets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLI",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ce5841583890": {
+"relevant": true,
+"why": "Market sentiment regarding seasonal trading patterns influences short-term equity price volatility.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"cf2d7ac6b283": {
+"relevant": false
+},
+"c16bd189c08d": {
+"relevant": true,
+"why": "Global sentiment regarding AI technology directly correlates with the performance of US-listed technology giants.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"016bbf42e4c5": {
+"relevant": true,
+"why": "US market performance acts as a primary catalyst for global equity market movements.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"7381e518f663": {
+"relevant": true,
+"why": "Oil price fluctuations are key indicators for energy sector profitability and broader inflationary pressures.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"01cf6dba2b20": {
+"relevant": true,
+"why": "Futures market movements and earnings-related sentiment for major tech companies dictate broader market direction.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLC",
+"dir": "pos"
+},
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "META",
+"dir": "pos"
+},
+{
+"sym": "GOOGL",
+"dir": "pos"
+},
+{
+"sym": "AMZN",
+"dir": "pos"
+}
+]
+},
+"56674c7040dc": {
+"relevant": false
+},
+"d51a3941a5ce": {
+"relevant": true,
+"why": "Gold price movements are tied to U.S. dollar strength and upcoming inflation data, which are key economic indicators.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"f501281c74ad": {
+"relevant": false
+},
+"db311131016a": {
+"relevant": false
+},
+"ed19c8928ddc": {
+"relevant": true,
+"why": "Analysis of market volatility and historical S&P 500 performance directly impacts investor sentiment and market expectations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"2640e4646aac": {
+"relevant": true,
+"why": "The article discusses specific biotech stock catalysts, FDA deadlines, and S&P 500 index changes affecting market participants.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLV",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GILD",
+"dir": "pos"
+}
+]
+},
+"0ddab2dafd17": {
+"relevant": true,
+"why": "Global market sentiment is currently driven by U.S. inflation data and recent Wall Street performance.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"a99b23ae876a": {
+"relevant": true,
+"why": "Increased short interest in major technology stocks indicates shifting market sentiment toward the largest U.S. market cap companies.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"51560d7185ac": {
+"relevant": true,
+"why": "Market performance and upcoming PCE inflation data are critical drivers for U.S. equity market direction.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"99b6bf31e41a": {
+"relevant": true,
+"why": "Market futures are reacting to uncertainty regarding AI sector spending and Federal Reserve interest rate policy.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"d995061e5abc": {
+"relevant": false
+},
+"d49503d1703a": {
+"relevant": false
+},
+"8a73339f1862": {
+"relevant": true,
+"why": "Institutional positioning against major U.S. technology stocks suggests potential volatility for the broader market.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"527ed7404cbe": {
+"relevant": true,
+"why": "U.S. inflation data and Nvidia's market performance are primary risks currently influencing global and domestic equity markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"2526256a32c2": {
+"relevant": true,
+"why": "Wall Street analyst outlooks for the S&P 500 and sector rotation preferences directly influence investment strategies.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"1125fb72f5a4": {
+"relevant": false
+},
+"4e1fea089c5b": {
+"relevant": true,
+"why": "Political pressure on the Federal Reserve regarding interest rate policy is a significant factor for U.S. economic and market stability.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"843c3cdf84f6": {
+"relevant": true,
+"why": "Traders are monitoring U.S. inflation and Nvidia's performance as key drivers for market direction.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"6e5bba02ad72": {
+"relevant": true,
+"why": "Global market performance is currently following the trend set by U.S. equity markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"3e149e7ff5de": {
+"relevant": true,
+"why": "Institutional capital flows into Ethereum ETFs reflect changing sentiment in the U.S. digital asset market.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"6c1ecaa1de2f": {
+"relevant": true,
+"why": "Historical market performance analysis of the S&P 500 provides context for current investor sentiment and potential year-end price movements.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"a0c1416a9ac6": {
+"relevant": true,
+"why": "Market sentiment regarding the S&P 500, Dow Jones, and Nasdaq directly impacts investor behavior and share prices.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"76d44cc02157": {
+"relevant": true,
+"why": "The performance of US-listed companies' bets in China is a material factor for market valuation and risk assessment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"edad568dd6c3": {
+"relevant": true,
+"why": "Market resilience analysis directly addresses factors influencing investor confidence and broad stock market trends.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"290527f364c0": {
+"relevant": true,
+"why": "Futures settlement data provides critical information on market positioning and liquidity for the S&P 500.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"02ada098049a": {
+"relevant": true,
+"why": "A strategist's forecast regarding AI investment and market corrections is a significant driver of investor sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"79e042252764": {
+"relevant": true,
+"why": "The potential for a failed year-end rally in the S&P 500 is a major indicator of market health and investor outlook.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"9c2c5c0e899c": {
+"relevant": true,
+"why": "Wall Street's influence on global market sentiment and the potential for a year-end rally are key drivers for US equities.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"89a14e0c3f53": {
+"relevant": false
+},
+"eca4c6f11a1b": {
+"relevant": true,
+"why": "Regulatory actions on AI chips and market rally trends are material events affecting technology sector valuations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"91edb0a27834": {
+"relevant": true,
+"why": "Concerns over AI funding and Federal Reserve policy are primary drivers of US market volatility and valuation.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"141eeff36f95": {
+"relevant": true,
+"why": "Inflation data is a primary macroeconomic indicator that directly influences Federal Reserve policy and market pricing.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"08f723140c3b": {
+"relevant": false
+},
+"39df846cf20d": {
+"relevant": true,
+"why": "Discussions regarding Federal Reserve policy and its impact on the economy are fundamental to market direction.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"0ccebd4f15bb": {
+"relevant": true,
+"why": "Cost comparisons for S&P 500 tracking products influence institutional and retail investment flows.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"a1ead771682b": {
+"relevant": true,
+"why": "Compliance issues regarding China sales are material to the financial performance and regulatory risk of major US tech firms.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"62587875f77f": {
+"relevant": false
+},
+"2934b5b6b856": {
+"relevant": true,
+"why": "Analysis of recent market rallies provides insight into the drivers of current US equity performance.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"c4ccad1ad13b": {
+"relevant": true,
+"why": "Expert commentary on year-end market sentiment and risk reduction is a key driver for investor behavior.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"7269852af35f": {
+"relevant": true,
+"why": "The focus on US inflation and Wall Street performance is a critical driver for global and domestic market sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
 }
 }
