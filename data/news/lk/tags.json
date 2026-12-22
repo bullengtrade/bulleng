@@ -27835,5 +27835,94 @@
 "5c4366cf1d40": {
 "relevant": false,
 "v": 2
+},
+"c79101bddf82": {
+"relevant": true,
+"v": 2,
+"why": "Inclusion in the S&P SL20 index increases institutional visibility and passive fund inflows for these companies.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FBT",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+},
+{
+"code": "RE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CCS.N0000",
+"dir": "pos"
+},
+{
+"sym": "LFIN.N0000",
+"dir": "pos"
+},
+{
+"sym": "OSEA.N0000",
+"dir": "pos"
+}
+]
+},
+"e2d484edf06c": {
+"relevant": true,
+"v": 2,
+"why": "Establishment of an advanced data centre boosts Sri Lanka's technology infrastructure and digital capabilities.",
+"impact": "pos",
+"sectors": [
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"09522816c4a6": {
+"relevant": true,
+"v": 2,
+"why": "National focus on cyber resilience supports the growth of Sri Lanka's digital economy and technology sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"2bd9bbb65c84": {
+"relevant": true,
+"v": 2,
+"why": "Startup ecosystem initiatives can boost investment and growth in Sri Lanka's technology sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"593cd05e15db": {
+"relevant": true,
+"v": 2,
+"why": "Changes to the S&P Sri Lanka 20 Index trigger portfolio rebalancing by institutional and index-tracking funds.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"ed93ee34b021": {
+"relevant": false,
+"v": 2
+},
+"c0d66d3111fd": {
+"relevant": false,
+"v": 2
 }
 }

@@ -78810,5 +78810,607 @@
 "dir": "pos"
 }
 ]
+},
+"615ae60c3153": {
+"relevant": true,
+"why": "GDP growth data is a primary indicator of UK economic health and influences market sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"b814c2bc9ba4": {
+"relevant": true,
+"why": "A downward revision to GDP growth figures directly impacts investor outlook on the UK economy.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"edc48c09060a": {
+"relevant": false
+},
+"a0eab915c946": {
+"relevant": false
+},
+"703868843da0": {
+"relevant": false
+},
+"c5d298ab422b": {
+"relevant": false
+},
+"ceea63d6841c": {
+"relevant": true,
+"why": "Concerns regarding the decline of the UK stock market are critical for investor confidence and market liquidity.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "LSEG",
+"dir": "neg"
+}
+]
+},
+"ad641a299adb": {
+"relevant": true,
+"why": "Market movements of the FTSE 100 directly reflect the performance of major UK-listed companies.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"793e9471561f": {
+"relevant": false
+},
+"731de58a3bfb": {
+"relevant": false
+},
+"f95566921302": {
+"relevant": false
+},
+"6aada1c34ced": {
+"relevant": true,
+"why": "Potential large-scale economic losses from AI adoption represent a significant macroeconomic risk for the UK.",
+"impact": "neg",
+"sectors": [
+{
+"code": "TECH",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ee0c770cb6c0": {
+"relevant": true,
+"why": "Changes in mortgage product availability impact the UK housing market and banking sector profitability.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BARC",
+"dir": "pos"
+}
+]
+},
+"b455a8994d07": {
+"relevant": false
+},
+"6933eb95622b": {
+"relevant": true,
+"why": "Projections of significant fiscal deficits due to AI impact government finances and long-term economic stability.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"cc45f8f402a0": {
+"relevant": true,
+"why": "The performance of the FTSE 100 is a key indicator of the health of the UK's largest listed companies.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"127a0e37fd81": {
+"relevant": false
+},
+"a16fb298df80": {
+"relevant": false
+},
+"6445720ee505": {
+"relevant": false
+},
+"bb16d2e9b7cc": {
+"relevant": false
+},
+"996ec0acefc6": {
+"relevant": true,
+"why": "The headline reports on the performance of the UK's primary stock market index.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+},
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"2bb454ca5702": {
+"relevant": true,
+"why": "Market movements in FTSE 100 futures are directly influenced by global interest rate expectations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"cd984a202fd8": {
+"relevant": false
+},
+"bbc0897b56d1": {
+"relevant": false
+},
+"d54d8923ba29": {
+"relevant": true,
+"why": "The article discusses the use of UK taxpayer funds for property loans, impacting government finances.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"17a79249dca6": {
+"relevant": true,
+"why": "The article discusses the valuation and potential acquisition of a major UK-listed company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IMB",
+"dir": "pos"
+}
+]
+},
+"fb71d89980f7": {
+"relevant": true,
+"why": "The headline reports on the performance of the UK's primary stock market index.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+},
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d3ea5ba42b0a": {
+"relevant": true,
+"why": "The headline reports on the performance of the UK's primary stock market index.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+},
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8242975d00dd": {
+"relevant": true,
+"why": "An environmental crisis at a mine owned by a major UK-listed company poses significant financial and reputational risk.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BM",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "AAL",
+"dir": "neg"
+}
+]
+},
+"fe393172fda0": {
+"relevant": true,
+"why": "Bank of England policy expectations regarding wholesale funding directly impact UK financial markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"448d0bf4d452": {
+"relevant": true,
+"why": "The headline reports on the performance of the UK's primary stock market index.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"75a78f135286": {
+"relevant": true,
+"why": "The headline reports on the performance of the UK's primary stock market index.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+},
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d5dd3829a3a1": {
+"relevant": false
+},
+"fff030e938f2": {
+"relevant": false
+},
+"d2b4e85c2a80": {
+"relevant": false
+},
+"a4db19cfc7ec": {
+"relevant": true,
+"why": "Strategist views on Bank of England interest rate policy are key drivers for UK equity market valuations.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"ea27c1f32cc2": {
+"relevant": true,
+"why": "The article discusses a major share buyback and dividend yield for a significant UK-listed bank.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HSBA",
+"dir": "pos"
+}
+]
+},
+"f68ea1007930": {
+"relevant": true,
+"why": "The article discusses capital allocation and dividend policy for a major UK-listed energy company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BP",
+"dir": "pos"
+}
+]
+},
+"133da3217fae": {
+"relevant": true,
+"why": "Central bank commentary on Brexit trade deals remains a critical factor for UK economic stability.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"5943adde5744": {
+"relevant": false
+},
+"754828e5c2de": {
+"relevant": true,
+"why": "BAE Systems secured a major contract and maintains a strong dividend track record, impacting investor sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BA",
+"dir": "pos"
+}
+]
+},
+"1dd08336e30a": {
+"relevant": true,
+"why": "Halma's long-term dividend growth is a key indicator of financial health for this FTSE 100 constituent.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HLMA",
+"dir": "pos"
+}
+]
+},
+"739b6048f9fb": {
+"relevant": true,
+"why": "St. James's Place reported record funds under management, which is a significant performance metric for the financial sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "STJ",
+"dir": "pos"
+}
+]
+},
+"d1dd0289f40e": {
+"relevant": true,
+"why": "Rentokil's share buyback program and dividend security are critical factors for shareholder value.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "RTO",
+"dir": "pos"
+}
+]
+},
+"2cac3ea95859": {
+"relevant": true,
+"why": "Sage Group's continued dividend growth following positive results directly influences its market valuation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SGE",
+"dir": "pos"
+}
+]
+},
+"cbc3064a6378": {
+"relevant": true,
+"why": "A significant dividend cut by Barratt Redrow indicates financial pressure and impacts investor income expectations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTRW",
+"dir": "neg"
+}
+]
+},
+"548bfb96d9c1": {
+"relevant": true,
+"why": "Reckitt's trimmed outlook negatively affects investor sentiment despite the stable dividend yield.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CS",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "RKT",
+"dir": "neg"
+}
+]
+},
+"69abaf8b046d": {
+"relevant": true,
+"why": "Prudential's slow growth due to China exposure is a material concern for its market performance.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "PRU",
+"dir": "neg"
+}
+]
+},
+"97afd7cc16fc": {
+"relevant": true,
+"why": "JD Sports' trimmed profit outlook signals potential weakness in consumer discretionary spending.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "JD",
+"dir": "neg"
+}
+]
+},
+"cb1bc6e31c68": {
+"relevant": true,
+"why": "Babcock's improved profit and cash flow support a dividend increase, signaling operational recovery.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BAB",
+"dir": "pos"
+}
+]
+},
+"bae213f35aa8": {
+"relevant": true,
+"why": "Experian's raised guidance and dividend reflect strong operational performance driven by AI integration.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "EXPN",
+"dir": "pos"
+}
+]
+},
+"43aeb0910a1f": {
+"relevant": true,
+"why": "Smith & Nephew's guidance cut and failed merger talks are material events affecting its market outlook.",
+"impact": "neg",
+"sectors": [
+{
+"code": "HC",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "SN",
+"dir": "neg"
+}
+]
+},
+"25e3636e37d3": {
+"relevant": true,
+"why": "Market movements in the FTSE 100 driven by sector-specific performance are directly relevant to UK investors.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+},
+{
+"code": "HC",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"1d4f3fd611b7": {
+"relevant": false
+},
+"f006f666a151": {
+"relevant": true,
+"why": "A potential sale of a major utility provider is a significant corporate event with market implications.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9bfc212f6409": {
+"relevant": false
+},
+"e899d601a7e9": {
+"relevant": true,
+"why": "Lion Finance's acquisition is a material corporate development driving its share price performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BGEO",
+"dir": "pos"
+}
+]
+},
+"4a3ce653c4c1": {
+"relevant": false
+},
+"c250ffdcc361": {
+"relevant": false
+},
+"1d159fc63f70": {
+"relevant": true,
+"why": "Regulatory responses from the Bank of England regarding Treasury recommendations impact the financial sector's operating environment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
 }
 }
