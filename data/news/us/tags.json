@@ -98712,5 +98712,606 @@
 "dir": "neg"
 }
 ]
+},
+"ae85aa59785e": {
+"relevant": true,
+"why": "Reports of another setback for Nvidia and updates on Meta's AI moves directly impact major tech stocks.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+},
+{
+"sym": "META",
+"dir": "pos"
+}
+]
+},
+"1c57ba3ba0a9": {
+"relevant": true,
+"why": "Micron reported record quarterly results, influencing investor sentiment and stock performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "pos"
+}
+]
+},
+"376550bb070c": {
+"relevant": false
+},
+"86765109eaff": {
+"relevant": true,
+"why": "Proposed AI chip export legislation poses potential risks of Chinese trade retaliation against US semiconductor companies.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"1ba87acaab14": {
+"relevant": false
+},
+"f27b676cb00e": {
+"relevant": false
+},
+"02c9500937e8": {
+"relevant": false
+},
+"87d4bd5a3f18": {
+"relevant": true,
+"why": "President Trump calling on the Federal Reserve to cut rates influences US interest rate expectations and broader market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6e6fba10d675": {
+"relevant": false
+},
+"d8b3a463f448": {
+"relevant": false
+},
+"2d2b186c61d5": {
+"relevant": true,
+"why": "The 10-year Treasury yield staying above 5% ahead of key inflation data directly influences US borrowing costs and equities.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"975c7c49e7a5": {
+"relevant": true,
+"why": "Wall Street naming Broadcom and Microsoft as top tech picks highlights bullish analyst sentiment on these major companies.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AVGO",
+"dir": "pos"
+},
+{
+"sym": "MSFT",
+"dir": "pos"
+}
+]
+},
+"7bc10e208247": {
+"relevant": true,
+"why": "Sliding stock markets driven by faltering AI sentiment and rising oil prices impact broad equities and energy stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b2b99151fb16": {
+"relevant": true,
+"why": "Wall Street dropped on chip-export curbs and Nvidia extended losses following an action by S&P.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"9ec61e2bd914": {
+"relevant": true,
+"why": "S&P downgraded Nvidia's credit rating over export violations and oversight concerns, directly hurting the stock.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"fc238ea28034": {
+"relevant": true,
+"why": "New chip export restrictions and an S&P rating action triggered broader market losses and sent Nvidia shares lower.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"f8f12d539d61": {
+"relevant": false
+},
+"11c574cf0893": {
+"relevant": true,
+"why": "New China chip restrictions triggered sharp drops in semiconductor stocks including Nvidia and Marvell.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+},
+{
+"sym": "MRVL",
+"dir": "neg"
+}
+]
+},
+"3a02a79a81ea": {
+"relevant": false
+},
+"acc8fe2d4c3b": {
+"relevant": false
+},
+"627bd6d856b1": {
+"relevant": true,
+"why": "Wall Street fell as semiconductor stocks dropped due to concerns over export restrictions to China.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"83e83730ee03": {
+"relevant": false
+},
+"f91553bc2c7f": {
+"relevant": true,
+"why": "S&P 500 performance was mixed as energy stock gains were offset by losses in tech and semiconductor sectors.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+},
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"056fad78d280": {
+"relevant": false
+},
+"cefa431e71f6": {
+"relevant": true,
+"why": "The U.S. condominium market has transitioned into a buyer's market across many cities despite housing shortages.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLRE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"58bc79d2a104": {
+"relevant": true,
+"why": "Vertex Pharmaceuticals received a mixed reaction from Wall Street concerning its muscular dystrophy drug candidate.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLV",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "VRTX",
+"dir": "pos"
+}
+]
+},
+"e54bc3031f6a": {
+"relevant": false
+},
+"b1e21c0dff41": {
+"relevant": true,
+"why": "JetBlue's $3.8 billion attempt to acquire Spirit Airlines faltered, creating negative fallout for the airline industry.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLI",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"3a8e8b5cac4a": {
+"relevant": false
+},
+"a0b692c1605c": {
+"relevant": true,
+"why": "Major Wall Street indexes declined as technology and semiconductor stocks faced broad market pressure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"59e5310f7c7a": {
+"relevant": false
+},
+"201eaaa87cfb": {
+"relevant": true,
+"why": "Nike faces legal scrutiny after terminating its lifetime endorsement contract with NBA star Kevin Durant.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NKE",
+"dir": "neg"
+}
+]
+},
+"7f8808d48859": {
+"relevant": true,
+"why": "Hasbro became the worst-performing stock in the S&P 500 during Monday's trading session.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "HAS",
+"dir": "neg"
+}
+]
+},
+"f6a67c718386": {
+"relevant": true,
+"why": "Wall Street analysts updated their coverage and ratings for Dexcom.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLV",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DXCM",
+"dir": "pos"
+}
+]
+},
+"cc154b766090": {
+"relevant": false
+},
+"5a90e9406d6e": {
+"relevant": false
+},
+"d002dc78e0eb": {
+"relevant": true,
+"why": "Citigroup set a bullish S&P 500 forecast for 2027 while noting underlying market risks.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"bb502b545af2": {
+"relevant": false
+},
+"9761ba24bf55": {
+"relevant": true,
+"why": "SAP is pursuing a reported $3 billion acquisition of Pigment to expand its artificial intelligence capabilities.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9a04235d2138": {
+"relevant": true,
+"why": "The U.S. dollar is pacing toward its strongest annual gain since 2015.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"b2484619b121": {
+"relevant": true,
+"why": "Federal Reserve monetary tightening directly impacts U.S. interest rates and broad market equity valuations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"9351118addd5": {
+"relevant": true,
+"why": "Declining consumer confidence caused by market volatility indicates economic distress and potentially weaker consumer spending.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"7ef598b60e17": {
+"relevant": true,
+"why": "Renewed selling pressure in the technology sector is dragging down overall U.S. equity market performance.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"87fb342f053d": {
+"relevant": false
+},
+"7190e1ad19e8": {
+"relevant": false
+},
+"fd1353b67218": {
+"relevant": false
+},
+"714ae8cd37d2": {
+"relevant": true,
+"why": "Declines in Nvidia and broader semiconductor stocks are dragging down major U.S. stock market indexes.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"7ad37d9f2833": {
+"relevant": false
+},
+"5fe9ab3db25e": {
+"relevant": true,
+"why": "Comcast's co-CEO selling a business stake represents a notable corporate transaction for the media conglomerate.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CMCSA",
+"dir": "pos"
+}
+]
+},
+"d0cbc46661b2": {
+"relevant": false
+},
+"0eed829463bb": {
+"relevant": true,
+"why": "Surging crude oil prices and rising U.S. Treasury yields are putting downward pressure on equity market indexes.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"5c724652ab0e": {
+"relevant": true,
+"why": "Positive analyst sentiment highlights Disney as a resilient stock protected from risks associated with artificial intelligence disruption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DIS",
+"dir": "pos"
+}
+]
+},
+"f494d1d2825e": {
+"relevant": false
+},
+"04da334db952": {
+"relevant": true,
+"why": "U.S. restrictions on technology exports and geopolitical uncertainty are elevating oil prices while pressuring stock markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"5527bfd36e96": {
+"relevant": true,
+"why": "Expectations of higher capital expenditures for Meta's AI initiatives present a mixed financial outlook for investors.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "META",
+"dir": "pos"
+}
+]
+},
+"b745378f0aa9": {
+"relevant": true,
+"why": "Proposed U.S. semiconductor export control legislation is putting downward pressure on artificial intelligence and tech stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"6cce7083b235": {
+"relevant": true,
+"why": "Challenges in the U.S. housing market reflect broader economic pressures from high mortgage rates and housing unaffordability.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLRE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"4b5678e5fa3d": {
+"relevant": true,
+"why": "U.S. chip export control legislation is weighing on technology valuations and driving major stock indexes lower before the open.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"7166c321d48a": {
+"relevant": true,
+"why": "Pressure on technology stocks is driving declines across key U.S. market benchmarks including the Nasdaq and S&P 500.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"21cec727086e": {
+"relevant": true,
+"why": "Birkenstock's upcoming earnings report is expected to heavily influence Wall Street's sentiment regarding consumer retail performance.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": []
 }
 }

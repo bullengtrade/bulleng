@@ -139714,5 +139714,702 @@
 },
 "6bb0f747bf45": {
 "relevant": false
+},
+"689989e2c9c5": {
+"relevant": true,
+"why": "VanEck launched an onchain government money fund targeted at stablecoin issuers, expanding real-world asset tokenization.",
+"impact": "pos",
+"sectors": [
+{
+"code": "real-world-assets-rwa",
+"dir": "pos"
+},
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c36ff2c20001": {
+"relevant": false
+},
+"33c7c628e10c": {
+"relevant": true,
+"why": "Bitmax announced plans to liquidate all its Bitcoin holdings, signaling potential sell pressure on the market.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"362ddb486f16": {
+"relevant": true,
+"why": "Nomura froze its crypto trading operations, highlighting institutional retrenchment in crypto trading activities.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"e0c430e38709": {
+"relevant": false
+},
+"ded4bc0a1bfb": {
+"relevant": true,
+"why": "A Bloomberg strategist warned Bitcoin could decline to $10,000, impacting market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"e41a0f704771": {
+"relevant": false
+},
+"038e65da0503": {
+"relevant": false
+},
+"b16206695747": {
+"relevant": true,
+"why": "VanEck is competing to manage stablecoin reserves ahead of upcoming legislation, advancing institutional adoption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"5d876fd98f96": {
+"relevant": false
+},
+"184eb39f8087": {
+"relevant": true,
+"why": "Bitcoin developers are divided over changes to core secp256k1 cryptography, highlighting developer disagreement on network upgrades.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"59d9d65c44a9": {
+"relevant": true,
+"why": "Vitalik Buterin proposed private account abstraction for Ethereum to enhance account privacy and quantum resilience.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"a5fddeb7c475": {
+"relevant": false
+},
+"d705cef09c11": {
+"relevant": true,
+"why": "Coinbase upgraded its Bitcoin cold wallet storage to single-use keys to bolster institutional custody security.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"63bfc0ab0d48": {
+"relevant": false
+},
+"c04948bef596": {
+"relevant": true,
+"why": "Market data shows altcoins experienced a deeper median drawdown of 57.7% compared to Bitcoin's drop.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"969d2b39ec21": {
+"relevant": false
+},
+"23714c2b8a7b": {
+"relevant": false
+},
+"aabd36e0c2fb": {
+"relevant": true,
+"why": "Major exchanges and BNY joined an alliance to enhance Ethereum infrastructure against quantum computing threats.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"56b23c3326dd": {
+"relevant": true,
+"why": "Coinbase, BitGo, and Kraken partnered to prepare Ethereum against potential quantum computing security risks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"df0db90d18ed": {
+"relevant": true,
+"why": "Integration of fiat onramps for stablecoin funding directly impacts stablecoin adoption and utility.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"97c8a4bdc67b": {
+"relevant": true,
+"why": "Market commentary discussing potential holiday upside for Bitcoin can influence trader sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5338104f27fe": {
+"relevant": true,
+"why": "Price action analysis and warnings of potential drops directly affect Bitcoin market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"377ce4d4428e": {
+"relevant": true,
+"why": "Macroeconomic data expectations and stock market trends driving Bitcoin price action.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"58aa5627136d": {
+"relevant": true,
+"why": "Regulatory tax changes and exemptions in Kazakhstan impact local crypto market activity and compliance.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"6df994b25aff": {
+"relevant": true,
+"why": "Analysis of stablecoin adoption in corporate treasuries directly relates to blockchain utility.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"59e5310f7c7a": {
+"relevant": true,
+"why": "Historical performance comparisons between Bitcoin and traditional indices influence investor allocation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"9d2e1b46794b": {
+"relevant": true,
+"why": "Exchange deposit patterns signal potential selling or holding pressure on Bitcoin markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"155d80cb7aab": {
+"relevant": true,
+"why": "Collaborative security upgrades protecting Ethereum against quantum threats impact the asset's long-term viability.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"45145bf69c6e": {
+"relevant": true,
+"why": "Institutional adoption grows as major traditional brokerages like Japan's Daiwa prepare to launch crypto trading.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"23830b030dc6": {
+"relevant": true,
+"why": "Regulatory legal actions involving federal agencies and prediction markets impact crypto-related derivatives.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"adfbf2d68b3f": {
+"relevant": true,
+"why": "Exchange deposit trends during holiday periods can indicate impending market volatility for Bitcoin.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"49474dea35e4": {
+"relevant": true,
+"why": "Corporate acquisitions targeting the perpetual futures market expand crypto-adjacent derivatives infrastructure.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"bf690641d03f": {
+"relevant": true,
+"why": "Bitcoin reclaiming price levels despite dropping equities shows relative market strength.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"6a7b512d930f": {
+"relevant": true,
+"why": "Strategic investments by stablecoin issuers into crypto-style trading platforms drive blockchain adoption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7985afb69757": {
+"relevant": true,
+"why": "Infrastructure and scaling issues facing blockchain networks impact long-term market efficiency.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"b585b78fb82b": {
+"relevant": true,
+"why": "Corporate acquisitions of stablecoin rail providers highlight growing commercial interest in crypto settlement systems.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f90052d7a5ab": {
+"relevant": true,
+"why": "Daily price predictions and wrap-ups for major cryptocurrencies influence short-term retail trading.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"da01be17e6c1": {
+"relevant": true,
+"why": "Stricter regulatory compliance requirements for crypto firms in major hubs impact exchange operations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"9eaced8a82d9": {
+"relevant": true,
+"why": "Market commentary examining whether Bitcoin price action decoupled during the holiday period.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"c570b8ca40c7": {
+"relevant": false
+},
+"c5bcc5686f35": {
+"relevant": false
+},
+"7a7c474ecf76": {
+"relevant": true,
+"why": "BitGo winning a large lawsuit against Galaxy Digital impacts market confidence and crypto business stability.",
+"impact": "neg",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ca12cd16445f": {
+"relevant": true,
+"why": "Discussing quantum vulnerabilities in Bitcoin addresses foundational security concerns for the network.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"3ba3a477598c": {
+"relevant": true,
+"why": "Analysis of heavy unrealized losses among Bitcoin ETF holders reflects investor sentiment and potential selling pressure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"d96b418d6849": {
+"relevant": true,
+"why": "Bitcoin price analysis and demand recovery metrics directly affect market trading and crypto asset valuations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"1a11fdbb51eb": {
+"relevant": false
+},
+"e767dc919974": {
+"relevant": false
+},
+"921edb0ea9ee": {
+"relevant": true,
+"why": "Ethereum price movements and technical levels directly impact market valuations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"eab78c62abfe": {
+"relevant": true,
+"why": "Reports on AI accelerating crypto encryption vulnerabilities concern the long-term security of blockchain assets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"647e337fde51": {
+"relevant": true,
+"why": "Expansion of real estate tokenization on Ethereum represents blockchain adoption in traditional markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "real-world-assets-rwa",
+"dir": "pos"
+},
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"6684fd21ac73": {
+"relevant": true,
+"why": "Long-term price targets from major financial institutions shape institutional expectations and market sentiment for Bitcoin.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"90f9aaf9577e": {
+"relevant": true,
+"why": "Market analysis on bearish sentiment following steep corrections impacts overall trader positioning.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"9fb6d504beac": {
+"relevant": false
+},
+"26693c45f42a": {
+"relevant": true,
+"why": "Reports of persistent market leverage while Bitcoin holds key price levels affect derivatives risk assessments.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"767f0911daa2": {
+"relevant": true,
+"why": "Quarterly performance reports highlighting severe drawdowns influence broader market risk aversion.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"af2bc9b2eadb": {
+"relevant": false
+},
+"5d8f7744ac03": {
+"relevant": true,
+"why": "Macro assessments of Bitcoin heading for poor quarterly performance drive market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"86379389a677": {
+"relevant": false
+},
+"22045e981653": {
+"relevant": true,
+"why": "Tracking Bitcoin's price level and historical quarterly declines provides critical data for traders.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
 }
 }

@@ -27924,5 +27924,213 @@
 "c0d66d3111fd": {
 "relevant": false,
 "v": 2
+},
+"f99d960e0298": {
+"relevant": true,
+"v": 2,
+"why": "Constraints on the digital economy impact technology and software sector growth and earnings prospects.",
+"impact": "neg",
+"sectors": [
+{
+"code": "S&S",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "HBS.N0000",
+"dir": "neg"
+}
+]
+},
+"feec278525a5": {
+"relevant": false,
+"v": 2
+},
+"972434715805": {
+"relevant": false,
+"v": 2
+},
+"79a326eec6db": {
+"relevant": false,
+"v": 2
+},
+"2986b3f8f598": {
+"relevant": true,
+"v": 2,
+"why": "Regional GDP distribution data highlights economic disparities and growth centres relevant for investors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6a70cb9b7598": {
+"relevant": true,
+"v": 2,
+"why": "Central Bank currency minting contracts reflect government monetary management and currency printing activities.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f5147c96e0ac": {
+"relevant": true,
+"v": 2,
+"why": "Export award ceremonies highlight top-performing export companies and sectoral success.",
+"impact": "pos",
+"sectors": [
+{
+"code": "MAT",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d6ab93630e85": {
+"relevant": true,
+"v": 2,
+"why": "Provincial GDP contributions indicate regional economic concentration affecting businesses and real estate.",
+"impact": "pos",
+"sectors": [
+{
+"code": "RE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b2b4e80363fe": {
+"relevant": true,
+"v": 2,
+"why": "Crackdowns on illegal tourism and visa rules impact tourism revenues and hospitality operations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AHUN.N0000",
+"dir": "pos"
+}
+]
+},
+"9935b2e8b9f3": {
+"relevant": true,
+"v": 2,
+"why": "Regulation of guides, drivers, and gem sales impacts tourism service quality and retail earnings.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"737b3018ab3b": {
+"relevant": true,
+"v": 2,
+"why": "Market close summaries provide immediate insights into CSE share price movements and liquidity.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"b13cfa46f07b": {
+"relevant": true,
+"v": 2,
+"why": "Foreign investment drives export growth targets, positively affecting manufacturing and export earnings.",
+"impact": "pos",
+"sectors": [
+{
+"code": "MAT",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"24683b205cf4": {
+"relevant": true,
+"v": 2,
+"why": "Rising inflation directly impacts purchasing power, interest rates, and consumer goods sector margins.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"432bb7e655e1": {
+"relevant": true,
+"v": 2,
+"why": "Government procurement contracts indicate central bank expenditure and foreign currency transactions.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"f08bd8a273b5": {
+"relevant": true,
+"v": 2,
+"why": "Increased foreign direct investment supports export sector expansion and macroeconomic stability.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e0b631e2a8f9": {
+"relevant": true,
+"v": 2,
+"why": "Collaborations in tea production affect agricultural yields and plantation company export earnings.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FBT",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HPL.N0000",
+"dir": "pos"
+}
+]
+},
+"304f5b91f591": {
+"relevant": true,
+"v": 2,
+"why": "New international flight routes boost tourist arrivals, directly benefiting hotel and aviation sectors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+},
+{
+"code": "TRP",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AHUN.N0000",
+"dir": "pos"
+}
+]
 }
 }
