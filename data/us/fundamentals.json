@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19",
+"updated": "2026-12-22",
 "source": "SEC EDGAR 10-K filings",
 "stocks": {
 "MMM": {
@@ -927,14 +927,14 @@
 "bank": false
 },
 "A": {
-"fy_end": "2025-10-31",
-"eps": 4.57,
-"bvps": 23.6526,
-"dps": 0.992,
-"fcfps": 4.0421,
+"fy_end": "2026-10-31",
+"eps": 5.15,
+"bvps": 27.583,
+"dps": 1.02,
+"fcfps": 4.583,
 "growth": 0.0,
 "rev_cagr": -0.082,
-"net_income": 1303000000,
+"net_income": 1457000000,
 "bank": false
 },
 "ALGN": {
@@ -3995,17 +3995,6 @@
 "net_income": -1429570000,
 "bank": false
 },
-"AMT": {
-"fy_end": "2025-12-31",
-"eps": 5.4,
-"bvps": 7.7919,
-"dps": 6.72,
-"fcfps": 8.0716,
-"growth": 0.0577,
-"rev_cagr": 0.0577,
-"net_income": null,
-"bank": false
-},
 "BXP": {
 "fy_end": "2025-12-31",
 "eps": 1.74,
@@ -4542,6 +4531,17 @@
 "fcfps": -1.3946,
 "growth": 0.0619,
 "rev_cagr": 0.0619,
+"net_income": null,
+"bank": false
+},
+"PNW": {
+"fy_end": "2025-12-31",
+"eps": 5.05,
+"bvps": 57.7716,
+"dps": 3.61,
+"fcfps": -6.719,
+"growth": 0.0828,
+"rev_cagr": 0.0828,
 "net_income": null,
 "bank": false
 },
