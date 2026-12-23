@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22",
+"updated": "2026-12-23",
 "source": "SEC EDGAR 10-K filings",
 "stocks": {
 "MMM": {
@@ -3049,17 +3049,6 @@
 "net_income": 2368000000,
 "bank": false
 },
-"RF": {
-"fy_end": "2025-12-31",
-"eps": 2.3,
-"bvps": 21.2533,
-"dps": 1.03,
-"fcfps": 2.4342,
-"growth": null,
-"rev_cagr": null,
-"net_income": 2156000000,
-"bank": false
-},
 "HOOD": {
 "fy_end": "2025-12-31",
 "eps": 2.05,
@@ -3993,6 +3982,17 @@
 "growth": null,
 "rev_cagr": null,
 "net_income": -1429570000,
+"bank": false
+},
+"AMT": {
+"fy_end": "2025-12-31",
+"eps": 5.4,
+"bvps": 7.7919,
+"dps": 6.72,
+"fcfps": 8.0716,
+"growth": 0.0577,
+"rev_cagr": 0.0577,
+"net_income": null,
 "bank": false
 },
 "BXP": {
