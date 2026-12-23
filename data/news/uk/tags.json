@@ -79937,5 +79937,391 @@
 "impact": "pos",
 "sectors": [],
 "stocks": []
+},
+"e2a7da63c988": {
+"relevant": true,
+"why": "The cost of living crisis is a significant macroeconomic indicator affecting consumer spending power and retail performance in the UK.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CS",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ec4dd84f4541": {
+"relevant": true,
+"why": "Monetary policy decisions by the Bank of England directly influence UK interest rates, borrowing costs, and market valuations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f21911ce369d": {
+"relevant": false
+},
+"e75f33f28839": {
+"relevant": false
+},
+"13b36a373a7b": {
+"relevant": true,
+"why": "Legal and regulatory issues involving a major UK-listed mining company can significantly impact its share price and operational risk.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BM",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "AAL",
+"dir": "neg"
+}
+]
+},
+"074f350069e4": {
+"relevant": true,
+"why": "Consumer electronics pricing trends reflect broader UK inflationary pressures and discretionary spending habits.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ed1617d84e08": {
+"relevant": true,
+"why": "FTSE 100 futures and US Treasury yields are key indicators for UK market sentiment and capital flows.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"496883028a81": {
+"relevant": true,
+"why": "Market performance reports for the FTSE 100 and specific company movements are directly relevant to UK investors.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+},
+{
+"code": "CS",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "SHEL",
+"dir": "pos"
+},
+{
+"sym": "RKT",
+"dir": "neg"
+}
+]
+},
+"69fa5dc1de81": {
+"relevant": true,
+"why": "Expert commentary on Bank of England interest rate policy directly impacts UK financial markets and asset pricing.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ab0c82d186f2": {
+"relevant": true,
+"why": "Significant increases in energy prices directly impact UK household disposable income and corporate operating costs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8f66df507fb4": {
+"relevant": false
+},
+"d096ba003499": {
+"relevant": true,
+"why": "Revisions to UK GDP growth data are fundamental indicators of the health of the national economy.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"7c224ce65d00": {
+"relevant": true,
+"why": "Financial requirements for the UK grid operator impact utility sector costs and potential regulatory outcomes.",
+"impact": "neg",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NG",
+"dir": "neg"
+}
+]
+},
+"19382103026e": {
+"relevant": false
+},
+"0c8a27cdb75c": {
+"relevant": true,
+"why": "Market closing reports summarizing GDP data and sector performance are essential for tracking UK economic health.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BM",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"63980c63a72f": {
+"relevant": true,
+"why": "Stagflation risks are critical macroeconomic concerns that influence UK investment strategy and market stability.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"ddc0eae38b64": {
+"relevant": false
+},
+"b6766a4c1b07": {
+"relevant": false
+},
+"9ea3ffd2b460": {
+"relevant": false
+},
+"a4e448eff8b3": {
+"relevant": false
+},
+"2234b17188ae": {
+"relevant": false
+},
+"7898e265781d": {
+"relevant": false
+},
+"ae016fbc7058": {
+"relevant": false
+},
+"c079ec8cc1b0": {
+"relevant": false
+},
+"b31acc8a1ce9": {
+"relevant": false
+},
+"cdd41e29d1e2": {
+"relevant": false
+},
+"ea169da1c646": {
+"relevant": false
+},
+"7f30c3408f28": {
+"relevant": true,
+"why": "UK GDP downward revision and miner performance directly impact UK market indices and sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BM",
+"dir": "neg"
+},
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"2e8d2f093398": {
+"relevant": false
+},
+"95039815fb95": {
+"relevant": false
+},
+"10fc3b41d832": {
+"relevant": true,
+"why": "Overall UK stock market movements and pre-Christmas rally drivers directly affect UK equities.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"bf0faa07e6d6": {
+"relevant": false
+},
+"c6885fcbcdae": {
+"relevant": true,
+"why": "Interest rate expectations and UK growth downgrades directly influence the British Pound and currency markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9ffbab6894a5": {
+"relevant": true,
+"why": "Insider trading activity from major UK listed companies provides direct sentiment signals for investors.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "TELE",
+"dir": "pos"
+},
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "VOD",
+"dir": "neg"
+},
+{
+"sym": "LLOY",
+"dir": "pos"
+}
+]
+},
+"471f0020e394": {
+"relevant": true,
+"why": "Official UK third-quarter GDP growth figures directly reflect the state of the national economy.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"61f0eaf16b61": {
+"relevant": true,
+"why": "FTSE 100 index performance, bond yields, and sterling movements directly affect UK market valuations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"03d8b1c6d370": {
+"relevant": true,
+"why": "UK stock market futures movements directly impact domestic investor outlook and trading sessions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b230cfde7e9a": {
+"relevant": true,
+"why": "UK stock futures reacting to global yields affect domestic market sentiment and equities.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"102ff5623188": {
+"relevant": false
+},
+"32481ba5f7b7": {
+"relevant": false
+},
+"b4da1b1e6acc": {
+"relevant": true,
+"why": "London stock markets are rising as the year-end Santa rally gathers positive momentum.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1c57fae665c9": {
+"relevant": false
+},
+"ee86fce55e66": {
+"relevant": true,
+"why": "The FTSE 100 rose driven by BAE Systems gains and Imperial Brands rejecting a major takeover bid.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+},
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BA",
+"dir": "pos"
+},
+{
+"sym": "IMB",
+"dir": "pos"
+}
+]
+},
+"0cc718f3c993": {
+"relevant": true,
+"why": "UK stocks closed higher overall as gains in the defense sector offset a retail slump.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+},
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BA",
+"dir": "pos"
+}
+]
 }
 }

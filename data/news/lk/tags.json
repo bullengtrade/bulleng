@@ -28132,5 +28132,102 @@
 "dir": "pos"
 }
 ]
+},
+"76497cf74bc9": {
+"relevant": true,
+"v": 2,
+"why": "Economic concentration in the Western Province highlights regional growth patterns affecting overall commercial activities and corporate earnings.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+},
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"17f887a520f6": {
+"relevant": true,
+"v": 2,
+"why": "Constraints on the digital economy can impact technology adoption and future earnings for IT and telecommunication firms.",
+"impact": "neg",
+"sectors": [
+{
+"code": "TEL",
+"dir": "neg"
+},
+{
+"code": "S&S",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "DIAL.N0000",
+"dir": "neg"
+},
+{
+"sym": "SLTL.N0000",
+"dir": "neg"
+},
+{
+"sym": "HBS.N0000",
+"dir": "neg"
+}
+]
+},
+"ab4ef82ad839": {
+"relevant": false,
+"v": 2
+},
+"47251abaebf1": {
+"relevant": true,
+"v": 2,
+"why": "Festive seasons typically influence retail sales and trading volumes on the Colombo Stock Exchange.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "RET",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"711fd094a229": {
+"relevant": true,
+"v": 2,
+"why": "Stalled economic growth and lack of reforms directly threaten corporate earnings, inflation stability, and investor sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+},
+{
+"code": "CG",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"0b6d1ae7169c": {
+"relevant": false,
+"v": 2
+},
+"f1c7b627aa03": {
+"relevant": false,
+"v": 2
+},
+"a3423dfa09e2": {
+"relevant": false,
+"v": 2
+},
+"7500f5df6bf4": {
+"relevant": false,
+"v": 2
 }
 }
