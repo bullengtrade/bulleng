@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23",
+"updated": "2026-12-24",
 "source": "SEC EDGAR 10-K filings",
 "stocks": {
 "MMM": {
@@ -1408,6 +1408,17 @@
 "growth": 0.0797,
 "rev_cagr": 0.0797,
 "net_income": 241201000,
+"bank": false
+},
+"ROIV": {
+"fy_end": "2026-03-31",
+"eps": -0.54,
+"bvps": 6.5249,
+"dps": 0,
+"fcfps": -1.0932,
+"growth": 0.0,
+"rev_cagr": -0.1907,
+"net_income": -299771000,
 "bank": false
 },
 "SOLV": {
@@ -2983,17 +2994,6 @@
 "net_income": 1736900000,
 "bank": false
 },
-"PYPL": {
-"fy_end": "2025-12-31",
-"eps": 5.41,
-"bvps": 20.9256,
-"dps": 0.14,
-"fcfps": 5.7479,
-"growth": 0.0911,
-"rev_cagr": 0.0911,
-"net_income": 5233000000,
-"bank": false
-},
 "PNC": {
 "fy_end": "2025-12-31",
 "eps": 16.59,
@@ -3047,6 +3047,17 @@
 "growth": 0.1209,
 "rev_cagr": 0.1209,
 "net_income": 2368000000,
+"bank": false
+},
+"RF": {
+"fy_end": "2025-12-31",
+"eps": 2.3,
+"bvps": 21.2533,
+"dps": 1.03,
+"fcfps": 2.4342,
+"growth": null,
+"rev_cagr": null,
+"net_income": 2156000000,
 "bank": false
 },
 "HOOD": {
@@ -3355,17 +3366,6 @@
 "growth": 0.0539,
 "rev_cagr": 0.0539,
 "net_income": 1137000000,
-"bank": false
-},
-"MOS": {
-"fy_end": "2025-12-31",
-"eps": 1.7,
-"bvps": 37.8956,
-"dps": 0.8793,
-"fcfps": -1.6764,
-"growth": 0.0678,
-"rev_cagr": 0.0678,
-"net_income": 540700000,
 "bank": false
 },
 "NEM": {
@@ -3971,325 +3971,6 @@
 "growth": 0.0776,
 "rev_cagr": 0.0776,
 "net_income": 1559000000,
-"bank": false
-},
-"ARE": {
-"fy_end": "2025-12-31",
-"eps": -8.44,
-"bvps": 90.8364,
-"dps": 4.68,
-"fcfps": 8.3029,
-"growth": null,
-"rev_cagr": null,
-"net_income": -1429570000,
-"bank": false
-},
-"AMT": {
-"fy_end": "2025-12-31",
-"eps": 5.4,
-"bvps": 7.7919,
-"dps": 6.72,
-"fcfps": 8.0716,
-"growth": 0.0577,
-"rev_cagr": 0.0577,
-"net_income": null,
-"bank": false
-},
-"BXP": {
-"fy_end": "2025-12-31",
-"eps": 1.74,
-"bvps": 32.399,
-"dps": 4.048,
-"fcfps": 7.8376,
-"growth": 0.0472,
-"rev_cagr": 0.0472,
-"net_income": 276800000,
-"bank": false
-},
-"CPT": {
-"fy_end": "2025-12-31",
-"eps": 3.54,
-"bvps": 40.2321,
-"dps": 4.2,
-"fcfps": 7.6233,
-"growth": 0.0372,
-"rev_cagr": 0.0372,
-"net_income": 384462000,
-"bank": false
-},
-"CBRE": {
-"fy_end": "2025-12-31",
-"eps": 3.85,
-"bvps": 29.5194,
-"dps": 0,
-"fcfps": 5.1837,
-"growth": 0.1122,
-"rev_cagr": 0.1122,
-"net_income": 1157000000,
-"bank": false
-},
-"CCI": {
-"fy_end": "2025-12-31",
-"eps": 1.01,
-"bvps": 16.2225,
-"dps": 4.75,
-"fcfps": 6.5789,
-"growth": 0.0,
-"rev_cagr": -0.061,
-"net_income": 444000000,
-"bank": false
-},
-"DLR": {
-"fy_end": "2025-12-31",
-"eps": 3.58,
-"bvps": 65.9143,
-"dps": 0,
-"fcfps": 6.9352,
-"growth": 0.0938,
-"rev_cagr": 0.0938,
-"net_income": 1308589000,
-"bank": false
-},
-"EQIX": {
-"fy_end": "2025-12-31",
-"eps": 13.76,
-"bvps": 144.2679,
-"dps": 18.76,
-"fcfps": 39.8581,
-"growth": 0.15,
-"rev_cagr": 0.1709,
-"net_income": 1350000000,
-"bank": false
-},
-"ESS": {
-"fy_end": "2025-12-31",
-"eps": 10.4,
-"bvps": 86.0469,
-"dps": 0,
-"fcfps": 16.6837,
-"growth": 0.0476,
-"rev_cagr": 0.0476,
-"net_income": null,
-"bank": false
-},
-"EXR": {
-"fy_end": "2025-12-31",
-"eps": 4.59,
-"bvps": 63.4087,
-"dps": 6.48,
-"fcfps": 6.082,
-"growth": 0.15,
-"rev_cagr": 0.2002,
-"net_income": 973999000,
-"bank": false
-},
-"FRT": {
-"fy_end": "2025-12-31",
-"eps": 4.68,
-"bvps": 37.5989,
-"dps": 4.46,
-"fcfps": 7.203,
-"growth": 0.0889,
-"rev_cagr": 0.0889,
-"net_income": 411077000,
-"bank": false
-},
-"DOC": {
-"fy_end": "2025-12-31",
-"eps": 0.1,
-"bvps": 10.7753,
-"dps": 1.22,
-"fcfps": 0.5129,
-"growth": 0.114,
-"rev_cagr": 0.114,
-"net_income": 71347000,
-"bank": false
-},
-"HST": {
-"fy_end": "2025-12-31",
-"eps": 1.1,
-"bvps": 9.4482,
-"dps": 0.95,
-"fcfps": 2.1755,
-"growth": 0.0126,
-"rev_cagr": 0.0126,
-"net_income": 765000000,
-"bank": false
-},
-"INVH": {
-"fy_end": "2025-12-31",
-"eps": 0.96,
-"bvps": 15.5422,
-"dps": 1.17,
-"fcfps": 1.9672,
-"growth": 0.0841,
-"rev_cagr": 0.0841,
-"net_income": 587924000,
-"bank": false
-},
-"IRM": {
-"fy_end": "2025-12-31",
-"eps": 0.49,
-"bvps": -3.294,
-"dps": 3.22,
-"fcfps": -3.1282,
-"growth": 0.0205,
-"rev_cagr": 0.0205,
-"net_income": null,
-"bank": false
-},
-"KIM": {
-"fy_end": "2018-12-31",
-"eps": 1.02,
-"bvps": 12.658,
-"dps": 1.12,
-"fcfps": 1.5139,
-"growth": 0.15,
-"rev_cagr": 0.1513,
-"net_income": 497795000,
-"bank": false
-},
-"MAA": {
-"fy_end": "2025-12-31",
-"eps": 3.78,
-"bvps": 48.3389,
-"dps": 6.075,
-"fcfps": 9.2035,
-"growth": 0.0565,
-"rev_cagr": 0.0565,
-"net_income": 446909000,
-"bank": false
-},
-"PLD": {
-"fy_end": "2025-12-31",
-"eps": 3.56,
-"bvps": 55.593,
-"dps": 0.03,
-"fcfps": 5.2344,
-"growth": 0.1464,
-"rev_cagr": 0.1464,
-"net_income": 3328231000,
-"bank": false
-},
-"PSA": {
-"fy_end": "2025-12-31",
-"eps": 9.01,
-"bvps": 52.5755,
-"dps": 12,
-"fcfps": 18.1149,
-"growth": 0.106,
-"rev_cagr": 0.106,
-"net_income": 1784348000,
-"bank": false
-},
-"O": {
-"fy_end": "2025-12-31",
-"eps": 1.17,
-"bvps": 43.4187,
-"dps": 3.217,
-"fcfps": 4.3979,
-"growth": 0.15,
-"rev_cagr": 0.284,
-"net_income": 1058590000,
-"bank": false
-},
-"REG": {
-"fy_end": "2025-12-31",
-"eps": 3.1126,
-"bvps": 40.7582,
-"dps": 2.87,
-"fcfps": 4.8843,
-"growth": 0.0886,
-"rev_cagr": 0.0886,
-"net_income": 527460000,
-"bank": false
-},
-"SBAC": {
-"fy_end": "2025-12-31",
-"eps": 9.8,
-"bvps": -45.1352,
-"dps": 4.4546,
-"fcfps": 9.918,
-"growth": 0.0621,
-"rev_cagr": 0.0621,
-"net_income": 1053632000,
-"bank": false
-},
-"SPG": {
-"fy_end": "2025-12-31",
-"eps": 14.17,
-"bvps": 15.9583,
-"dps": 0,
-"fcfps": 9.8117,
-"growth": 0.0667,
-"rev_cagr": 0.0667,
-"net_income": null,
-"bank": false
-},
-"UDR": {
-"fy_end": "2025-12-31",
-"eps": 1.13,
-"bvps": 9.9333,
-"dps": 1.72,
-"fcfps": 2.7273,
-"growth": 0.0665,
-"rev_cagr": 0.0665,
-"net_income": 377704000,
-"bank": false
-},
-"VTR": {
-"fy_end": "2025-12-31",
-"eps": 0.54,
-"bvps": 27.0792,
-"dps": 1.92,
-"fcfps": 3.5596,
-"growth": 0.0898,
-"rev_cagr": 0.0898,
-"net_income": null,
-"bank": false
-},
-"VICI": {
-"fy_end": "2025-12-31",
-"eps": 2.61,
-"bvps": 26.1577,
-"dps": 1.765,
-"fcfps": 2.3619,
-"growth": 0.15,
-"rev_cagr": 0.2673,
-"net_income": 2775493000,
-"bank": false
-},
-"VMRK": {
-"fy_end": "2025-12-31",
-"eps": 2.94,
-"bvps": 28.2817,
-"dps": 2.77,
-"fcfps": 4.2231,
-"growth": 0.0065,
-"rev_cagr": 0.0065,
-"net_income": 1120089000,
-"bank": false
-},
-"WELL": {
-"fy_end": "2025-12-31",
-"eps": 1.39,
-"bvps": 61.9988,
-"dps": 2.82,
-"fcfps": 4.2407,
-"growth": 0.15,
-"rev_cagr": 0.1867,
-"net_income": null,
-"bank": false
-},
-"WY": {
-"fy_end": "2025-12-31",
-"eps": 0.45,
-"bvps": 13.0271,
-"dps": 0.84,
-"fcfps": 0.7767,
-"growth": 0.0,
-"rev_cagr": -0.0172,
-"net_income": 324000000,
 "bank": false
 },
 "LNT": {
@@ -5194,6 +4875,314 @@
 "net_income": 21893000000,
 "bank": false
 },
+"AMT": {
+"fy_end": "2025-12-31",
+"eps": 5.4,
+"bvps": 7.7919,
+"dps": 6.72,
+"fcfps": 8.0716,
+"growth": 0.0577,
+"rev_cagr": 0.0577,
+"net_income": null,
+"bank": false
+},
+"BXP": {
+"fy_end": "2025-12-31",
+"eps": 1.74,
+"bvps": 32.399,
+"dps": 4.048,
+"fcfps": 7.8376,
+"growth": 0.0472,
+"rev_cagr": 0.0472,
+"net_income": 276800000,
+"bank": false
+},
+"CPT": {
+"fy_end": "2025-12-31",
+"eps": 3.54,
+"bvps": 40.2321,
+"dps": 4.2,
+"fcfps": 7.6233,
+"growth": 0.0372,
+"rev_cagr": 0.0372,
+"net_income": 384462000,
+"bank": false
+},
+"CBRE": {
+"fy_end": "2025-12-31",
+"eps": 3.85,
+"bvps": 29.5194,
+"dps": 0,
+"fcfps": 5.1837,
+"growth": 0.1122,
+"rev_cagr": 0.1122,
+"net_income": 1157000000,
+"bank": false
+},
+"CCI": {
+"fy_end": "2025-12-31",
+"eps": 1.01,
+"bvps": 16.2225,
+"dps": 4.75,
+"fcfps": 6.5789,
+"growth": 0.0,
+"rev_cagr": -0.061,
+"net_income": 444000000,
+"bank": false
+},
+"DLR": {
+"fy_end": "2025-12-31",
+"eps": 3.58,
+"bvps": 65.9143,
+"dps": 0,
+"fcfps": 6.9352,
+"growth": 0.0938,
+"rev_cagr": 0.0938,
+"net_income": 1308589000,
+"bank": false
+},
+"EQIX": {
+"fy_end": "2025-12-31",
+"eps": 13.76,
+"bvps": 144.2679,
+"dps": 18.76,
+"fcfps": 39.8581,
+"growth": 0.15,
+"rev_cagr": 0.1709,
+"net_income": 1350000000,
+"bank": false
+},
+"ESS": {
+"fy_end": "2025-12-31",
+"eps": 10.4,
+"bvps": 86.0469,
+"dps": 0,
+"fcfps": 16.6837,
+"growth": 0.0476,
+"rev_cagr": 0.0476,
+"net_income": null,
+"bank": false
+},
+"EXR": {
+"fy_end": "2025-12-31",
+"eps": 4.59,
+"bvps": 63.4087,
+"dps": 6.48,
+"fcfps": 6.082,
+"growth": 0.15,
+"rev_cagr": 0.2002,
+"net_income": 973999000,
+"bank": false
+},
+"FRT": {
+"fy_end": "2025-12-31",
+"eps": 4.68,
+"bvps": 37.5989,
+"dps": 4.46,
+"fcfps": 7.203,
+"growth": 0.0889,
+"rev_cagr": 0.0889,
+"net_income": 411077000,
+"bank": false
+},
+"DOC": {
+"fy_end": "2025-12-31",
+"eps": 0.1,
+"bvps": 10.7753,
+"dps": 1.22,
+"fcfps": 0.5129,
+"growth": 0.114,
+"rev_cagr": 0.114,
+"net_income": 71347000,
+"bank": false
+},
+"HST": {
+"fy_end": "2025-12-31",
+"eps": 1.1,
+"bvps": 9.4482,
+"dps": 0.95,
+"fcfps": 2.1755,
+"growth": 0.0126,
+"rev_cagr": 0.0126,
+"net_income": 765000000,
+"bank": false
+},
+"INVH": {
+"fy_end": "2025-12-31",
+"eps": 0.96,
+"bvps": 15.5422,
+"dps": 1.17,
+"fcfps": 1.9672,
+"growth": 0.0841,
+"rev_cagr": 0.0841,
+"net_income": 587924000,
+"bank": false
+},
+"IRM": {
+"fy_end": "2025-12-31",
+"eps": 0.49,
+"bvps": -3.294,
+"dps": 3.22,
+"fcfps": -3.1282,
+"growth": 0.0205,
+"rev_cagr": 0.0205,
+"net_income": null,
+"bank": false
+},
+"KIM": {
+"fy_end": "2018-12-31",
+"eps": 1.02,
+"bvps": 12.658,
+"dps": 1.12,
+"fcfps": 1.5139,
+"growth": 0.15,
+"rev_cagr": 0.1513,
+"net_income": 497795000,
+"bank": false
+},
+"MAA": {
+"fy_end": "2025-12-31",
+"eps": 3.78,
+"bvps": 48.3389,
+"dps": 6.075,
+"fcfps": 9.2035,
+"growth": 0.0565,
+"rev_cagr": 0.0565,
+"net_income": 446909000,
+"bank": false
+},
+"PLD": {
+"fy_end": "2025-12-31",
+"eps": 3.56,
+"bvps": 55.593,
+"dps": 0.03,
+"fcfps": 5.2344,
+"growth": 0.1464,
+"rev_cagr": 0.1464,
+"net_income": 3328231000,
+"bank": false
+},
+"PSA": {
+"fy_end": "2025-12-31",
+"eps": 9.01,
+"bvps": 52.5755,
+"dps": 12,
+"fcfps": 18.1149,
+"growth": 0.106,
+"rev_cagr": 0.106,
+"net_income": 1784348000,
+"bank": false
+},
+"O": {
+"fy_end": "2025-12-31",
+"eps": 1.17,
+"bvps": 43.4187,
+"dps": 3.217,
+"fcfps": 4.3979,
+"growth": 0.15,
+"rev_cagr": 0.284,
+"net_income": 1058590000,
+"bank": false
+},
+"REG": {
+"fy_end": "2025-12-31",
+"eps": 3.1126,
+"bvps": 40.7582,
+"dps": 2.87,
+"fcfps": 4.8843,
+"growth": 0.0886,
+"rev_cagr": 0.0886,
+"net_income": 527460000,
+"bank": false
+},
+"SBAC": {
+"fy_end": "2025-12-31",
+"eps": 9.8,
+"bvps": -45.1352,
+"dps": 4.4546,
+"fcfps": 9.918,
+"growth": 0.0621,
+"rev_cagr": 0.0621,
+"net_income": 1053632000,
+"bank": false
+},
+"SPG": {
+"fy_end": "2025-12-31",
+"eps": 14.17,
+"bvps": 15.9583,
+"dps": 0,
+"fcfps": 9.8117,
+"growth": 0.0667,
+"rev_cagr": 0.0667,
+"net_income": null,
+"bank": false
+},
+"UDR": {
+"fy_end": "2025-12-31",
+"eps": 1.13,
+"bvps": 9.9333,
+"dps": 1.72,
+"fcfps": 2.7273,
+"growth": 0.0665,
+"rev_cagr": 0.0665,
+"net_income": 377704000,
+"bank": false
+},
+"VTR": {
+"fy_end": "2025-12-31",
+"eps": 0.54,
+"bvps": 27.0792,
+"dps": 1.92,
+"fcfps": 3.5596,
+"growth": 0.0898,
+"rev_cagr": 0.0898,
+"net_income": null,
+"bank": false
+},
+"VICI": {
+"fy_end": "2025-12-31",
+"eps": 2.61,
+"bvps": 26.1577,
+"dps": 1.765,
+"fcfps": 2.3619,
+"growth": 0.15,
+"rev_cagr": 0.2673,
+"net_income": 2775493000,
+"bank": false
+},
+"VMRK": {
+"fy_end": "2025-12-31",
+"eps": 2.94,
+"bvps": 28.2817,
+"dps": 2.77,
+"fcfps": 4.2231,
+"growth": 0.0065,
+"rev_cagr": 0.0065,
+"net_income": 1120089000,
+"bank": false
+},
+"WELL": {
+"fy_end": "2025-12-31",
+"eps": 1.39,
+"bvps": 61.9988,
+"dps": 2.82,
+"fcfps": 4.2407,
+"growth": 0.15,
+"rev_cagr": 0.1867,
+"net_income": null,
+"bank": false
+},
+"WY": {
+"fy_end": "2025-12-31",
+"eps": 0.45,
+"bvps": 13.0271,
+"dps": 0.84,
+"fcfps": 0.7767,
+"growth": 0.0,
+"rev_cagr": -0.0172,
+"net_income": 324000000,
+"bank": false
+},
 "APA": {
 "fy_end": "2025-12-31",
 "eps": 3.99,
@@ -5214,6 +5203,17 @@
 "growth": 0.0602,
 "rev_cagr": 0.0602,
 "net_income": 2979000000,
+"bank": false
+},
+"LNG": {
+"fy_end": "2025-12-31",
+"eps": 24.13,
+"bvps": 35.9283,
+"dps": 2.0472,
+"fcfps": 11.1711,
+"growth": 0.15,
+"rev_cagr": 0.1638,
+"net_income": 5330000000,
 "bank": false
 },
 "CVX": {
