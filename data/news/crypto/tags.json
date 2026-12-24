@@ -141841,5 +141841,718 @@
 },
 "2d1bb28e108c": {
 "relevant": false
+},
+"e46c676b1700": {
+"relevant": true,
+"why": "A large Bitcoin whale withdrawing massive funds from an exchange signals potential supply restriction and positive market impact.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"b41ff3a254c3": {
+"relevant": true,
+"why": "Proposed quantum fixes for Bitcoin could impose high transaction fees, negatively affecting usability and market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"de420ce7a8a4": {
+"relevant": true,
+"why": "South Korean financial institutions exploring stablecoin deals highlights institutional adoption and regulatory progression.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"82334ca3be58": {
+"relevant": true,
+"why": "Bitcoin rising above key price thresholds reflects immediate bullish market momentum during holiday trading periods.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"ebf878c63ba6": {
+"relevant": true,
+"why": "Inflows returning to Bitcoin ETFs indicate renewed institutional interest and positive capital flow into crypto markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"75cd89ebce66": {
+"relevant": false
+},
+"65b1e121c3f0": {
+"relevant": true,
+"why": "High interest from South Korean banks and brokers in stablecoins points to expanding institutional adoption and liquidity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"cc005be2f40d": {
+"relevant": true,
+"why": "Bitcoin's price stability near highs alongside expanding quantum security initiatives shows strong foundational market confidence.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a8d9b2a00c70": {
+"relevant": true,
+"why": "Experimental crypto projects integrating AI training represent novel blockchain adoption trends.",
+"impact": "pos",
+"sectors": [
+{
+"code": "artificial-intelligence",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0083ea9e0d23": {
+"relevant": true,
+"why": "Substantial executive pay packages amid heavy Ethereum losses highlight governance and financial pressures in crypto firms.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"b571d9c6178c": {
+"relevant": true,
+"why": "Potential high fees for small balances due to quantum security plans could negatively impact Bitcoin retail adoption.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"84d3e45c5d09": {
+"relevant": false
+},
+"5dae9dae13cd": {
+"relevant": true,
+"why": "Proposed quantum fix fee burdens on small balances present usability hurdles for Bitcoin transactions.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"ad62791a2103": {
+"relevant": true,
+"why": "Speculative price analysis regarding major Bitcoin movements helps gauge short-term market sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"3f2308ce0aa7": {
+"relevant": false
+},
+"f04ea0082645": {
+"relevant": true,
+"why": "Bitcoin reclaiming price levels alongside slowing ETF outflows indicates a potential positive market recovery.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"b8710f7930f0": {
+"relevant": true,
+"why": "SOL Strategies selling a large portion of its holdings to pay lenders creates immediate downward pressure on token supply and price.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "SOL",
+"dir": "neg"
+}
+]
+},
+"74d970d4d0f4": {
+"relevant": true,
+"why": "Integration of Coinbase balances into Google Search improves user accessibility and drives crypto adoption.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"a6eb4da7c3ee": {
+"relevant": true,
+"why": "Technical analysis of Bitcoin trading ranges highlights market consolidation and upcoming breakout potential.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"c0546439d4a2": {
+"relevant": true,
+"why": "The collapse and exposure of a prominent crypto project scheme impacts sector confidence and regulatory scrutiny.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"f0ec7226b01c": {
+"relevant": true,
+"why": "The U.S. Treasury provides stablecoin issuers a 12-month regulatory safe harbor, significantly impacting stablecoin markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"45d0156a3ba8": {
+"relevant": false
+},
+"8206ab0fd98d": {
+"relevant": false
+},
+"8739ea4e06b0": {
+"relevant": true,
+"why": "A digital asset market slump negatively impacts crypto ventures linked to the Trump family.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"8b8781f15182": {
+"relevant": true,
+"why": "Law enforcement and Tether successfully recovering millions in stolen crypto highlights security measures.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "USDT",
+"dir": "pos"
+}
+]
+},
+"7bfaceae25d0": {
+"relevant": true,
+"why": "Citigroup issuing a BlackRock Bitcoin ETF-linked note expands institutional crypto investment products.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"3af39695c98c": {
+"relevant": false
+},
+"af7a3c230604": {
+"relevant": true,
+"why": "Industry leaders forming a post-quantum alliance for Ethereum strengthens network security against future threats.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"3a2d8e278a12": {
+"relevant": false
+},
+"34ee76c6f4de": {
+"relevant": false
+},
+"f00781fd09b9": {
+"relevant": true,
+"why": "Ethereum's upcoming upgrade plan to suspend a key staking penalty affects network economics and validator staking.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"b38cb2ba18a1": {
+"relevant": true,
+"why": "Uniswap's massive trading volume highlights robust decentralized exchange activity and growth.",
+"impact": "pos",
+"sectors": [
+{
+"code": "decentralized-exchange",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "UNI",
+"dir": "pos"
+}
+]
+},
+"13c06691408e": {
+"relevant": false
+},
+"82ecd4a965b9": {
+"relevant": false
+},
+"15c1283b5b7d": {
+"relevant": true,
+"why": "Bitcoin holding key support levels ahead of massive options expiry impacts near-term market sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+},
+{
+"code": "artificial-intelligence",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "VVV",
+"dir": "pos"
+}
+]
+},
+"f0240b395c8f": {
+"relevant": false
+},
+"bbf498d85a5c": {
+"relevant": true,
+"why": "Crypto wallet tracker Cielo shutting down reflects ongoing operational challenges in the crypto infrastructure sector.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"95c7e0d665b0": {
+"relevant": true,
+"why": "Boba Network pivoting to Base highlights intense competition and consolidation among Ethereum Layer 2 scaling solutions.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-2",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"58aaff306faa": {
+"relevant": false
+},
+"f519f2d3fe57": {
+"relevant": true,
+"why": "Analysis of Ether's market catalysts relative to Bitcoin points to potential shifts in asset dominance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"8655eaaf42a1": {
+"relevant": true,
+"why": "The article analyzes major cryptocurrency market trends and factors influencing Bitcoin's potential price recovery.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+},
+{
+"code": "meme-token",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+},
+{
+"sym": "XRP",
+"dir": "neg"
+},
+{
+"sym": "DOGE",
+"dir": "neg"
+}
+]
+},
+"84b4280f560f": {
+"relevant": false
+},
+"3e712cb4d02f": {
+"relevant": true,
+"why": "A strategist discusses Wall Street's perspective on Bitcoin's technological capabilities and options market.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"2f2881d0da19": {
+"relevant": true,
+"why": "Evernode's security hack and shutdown directly impact network operations and token safety.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ac87f1311cba": {
+"relevant": true,
+"why": "Ukraine signing a law to regulate its crypto market and tax gains directly impacts regional adoption and compliance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0c6d93fcffe3": {
+"relevant": false
+},
+"9f952c56ae88": {
+"relevant": true,
+"why": "Treasury regulations granting breathing room and growth caps affect stablecoin issuers and market liquidity.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"20228142c12f": {
+"relevant": true,
+"why": "Bitwise CIO's outlook connects broader AI trends to future crypto market rebounds and sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "artificial-intelligence",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6e8f04c90cda": {
+"relevant": false
+},
+"14e8e08865ac": {
+"relevant": false
+},
+"4b8a6afbf9cc": {
+"relevant": true,
+"why": "Market chatter and sentiment indicators around a Bitcoin rally reflect trader positioning despite losses.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"4c5530dd8290": {
+"relevant": true,
+"why": "A stablecoin bank approval expands institutional banking access for digital assets and increases adoption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c01138680312": {
+"relevant": true,
+"why": "Corporate treasury holdings and sales of Bitcoin by major firms can significantly influence market sentiment and price.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"9a2d1bde552d": {
+"relevant": true,
+"why": "Tether launching USDT on the Bitcoin network expands stablecoin utility and cross-chain adoption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+},
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "USDT",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"81a76f8014df": {
+"relevant": true,
+"why": "A quantum proposal for Bitcoin addresses long-term network security and cryptographic resilience.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"4071b3c84901": {
+"relevant": true,
+"why": "Macroeconomic inflation data combined with fading crypto rally momentum impacts asset prices negatively.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"ba639f4c89f2": {
+"relevant": false
+},
+"b443525a0488": {
+"relevant": true,
+"why": "Analysis compares staking yields between major layer-1 smart contract platforms, affecting investor behavior.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "SOL",
+"dir": "pos"
+}
+]
+},
+"c8966b7b78bb": {
+"relevant": true,
+"why": "Market sentiment analysis addresses the disconnect between recovering Bitcoin prices and persistent fear among retail traders.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"53735b014ec0": {
+"relevant": false
 }
 }

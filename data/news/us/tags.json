@@ -100415,5 +100415,474 @@
 }
 ],
 "stocks": []
+},
+"5213611389ba": {
+"relevant": false
+},
+"d683d069db14": {
+"relevant": false
+},
+"0e5f7913db6f": {
+"relevant": false
+},
+"064bae1e1865": {
+"relevant": false
+},
+"1abed6d87fa4": {
+"relevant": false
+},
+"0a1fd9ac4bb7": {
+"relevant": false
+},
+"7dc5671b2499": {
+"relevant": false
+},
+"686a6e7c7a53": {
+"relevant": true,
+"why": "Record share buybacks by major US corporations provide strong support for stock valuations despite high technology spending.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"9ad03b44699f": {
+"relevant": false
+},
+"4461430f7618": {
+"relevant": false
+},
+"6cd60f65e398": {
+"relevant": true,
+"why": "US stock futures rose following a US-China trade truce announcement, with Walt Disney among key stocks in focus.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DIS",
+"dir": "pos"
+}
+]
+},
+"40c2303ab21f": {
+"relevant": false
+},
+"a697a0782886": {
+"relevant": true,
+"why": "Donald Trump criticized the Federal Reserve, raising concerns over potential political pressure on US monetary policy and interest rates.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"cfa50a90bf1a": {
+"relevant": false
+},
+"522f4457c11c": {
+"relevant": false
+},
+"8b7ba4db0732": {
+"relevant": true,
+"why": "Piper Sandler warned of potential market downside for the S&P 500, citing key tech heavyweights Nvidia and Cisco.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+},
+{
+"sym": "CSCO",
+"dir": "neg"
+}
+]
+},
+"f46726b0760a": {
+"relevant": false
+},
+"8901623feb50": {
+"relevant": false
+},
+"722fd4292dd2": {
+"relevant": false
+},
+"5be5a105f0a3": {
+"relevant": true,
+"why": "Wall Street closed higher driven by Nvidia, though persistent inflation data limited broader market momentum.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"810ed19da414": {
+"relevant": false
+},
+"a0f625f2435d": {
+"relevant": true,
+"why": "US stocks rose ahead of the holidays despite ongoing market concerns regarding inflation.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"673fbfa45088": {
+"relevant": false
+},
+"b6e5ec81936b": {
+"relevant": false
+},
+"63a85ac8590d": {
+"relevant": true,
+"why": "Extending the trade truce with China reduces trade tension and supports international commerce sentiment for U.S. markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"201dda5a25a1": {
+"relevant": true,
+"why": "S&P 500 futures held steady around key technical levels despite market pricing in prospective Federal Reserve interest rate hikes.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"69148a4f98b8": {
+"relevant": true,
+"why": "Strength in technology semiconductor shares helped propel major Wall Street indexes higher ahead of the holiday.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"68a254d5485d": {
+"relevant": true,
+"why": "Wall Street optimism regarding demand for optical networking infrastructure in AI applications is boosting sentiment for Coherent.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "COHR",
+"dir": "pos"
+}
+]
+},
+"e6d208384279": {
+"relevant": true,
+"why": "U.S. stock indexes advanced during the final full trading session of the week.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"319af8130334": {
+"relevant": false
+},
+"c9bab4e44b66": {
+"relevant": false
+},
+"a52a85695596": {
+"relevant": true,
+"why": "The S&P 500 climbed to a three-week high as equities entered the seasonal Santa Claus rally trading period.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"b6da9817fc72": {
+"relevant": false
+},
+"838636358507": {
+"relevant": true,
+"why": "Enactment of the federal farm bill strengthens agricultural safety nets and delays planned cuts to food assistance programs.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"824e7fd962d4": {
+"relevant": true,
+"why": "A six-month extension of the U.S.-China trade truce reduces immediate tariff risks while chip export legislation remains under review.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4882409c6175": {
+"relevant": false
+},
+"fff7ed9565a2": {
+"relevant": true,
+"why": "The S&P 500 gained 0.82% as strength in semiconductor stocks led Wall Street higher.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"380ba3e92a04": {
+"relevant": true,
+"why": "Renewed investor optimism surrounding artificial intelligence technology drove gains across major U.S. stock benchmarks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ab578be0bbd5": {
+"relevant": false
+},
+"ebba339eaa64": {
+"relevant": true,
+"why": "U.S. equities rallied as Nvidia stock rebounded and the government extended its trade truce with China.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"9461605c425e": {
+"relevant": true,
+"why": "Nvidia gains lifted major Wall Street indexes, though US inflation concerns kept investors cautious.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"dbc3c31ad2f7": {
+"relevant": true,
+"why": "Wall Street rallied as investors assessed mixed US economic data and precious metals recovered.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"f838ec9664c6": {
+"relevant": true,
+"why": "US inflation data drove Wall Street gains while causing crude oil prices to decline.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"72e896e06597": {
+"relevant": true,
+"why": "Major US stock indexes posted broad gains, with the Dow, Nasdaq, and S&P 500 climbing.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"7b27ad6c8742": {
+"relevant": true,
+"why": "Investor Brad Gerstner resumed buying Nvidia stock following recent valuation pullbacks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"db37b3c77077": {
+"relevant": true,
+"why": "A Wall Street veteran warned against buying dips in AI technology stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"8dc70ca82ebb": {
+"relevant": false
+},
+"edc6680bd8e5": {
+"relevant": true,
+"why": "Dell Technologies shares have outperformed Wall Street expectations with a 186% year-to-date rally.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DELL",
+"dir": "pos"
+}
+]
+},
+"c19bb706346d": {
+"relevant": true,
+"why": "Wall Street investors are assessing expectations for future Federal Reserve interest rate moves.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"de9bd6a2481c": {
+"relevant": true,
+"why": "Nvidia gains helped Wall Street end higher despite cautious trading caused by US inflation data.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"128e74b5cd23": {
+"relevant": true,
+"why": "Analyst commentary highlights Nvidia trading at an attractive valuation relative to the S&P 500.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"b64cce838bb8": {
+"relevant": true,
+"why": "US stock markets climbed, but analysts warned investors to maintain caution.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"e85b5b9f22b0": {
+"relevant": false
+},
+"b614807e07cc": {
+"relevant": true,
+"why": "Wall Street stock indexes edged higher during a shortened trading week.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"41408fa652bc": {
+"relevant": true,
+"why": "The US economy expanded at an annualized rate of 4.3% in the third quarter.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"9c436d1e497f": {
+"relevant": false
+},
+"22f9a6931e87": {
+"relevant": true,
+"why": "Analysis examines potential long-term growth catalysts for Goldman Sachs following a recent stock slowdown.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GS",
+"dir": "pos"
+}
+]
+},
+"86ccfa9b0998": {
+"relevant": false
+},
+"a670535bbdef": {
+"relevant": true,
+"why": "Wall Street analysts debate whether recent price declines make Nvidia stock an attractive purchase.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
 }
 }

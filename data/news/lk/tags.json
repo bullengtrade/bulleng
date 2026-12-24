@@ -28314,5 +28314,207 @@
 }
 ],
 "stocks": []
+},
+"58ce27ece798": {
+"relevant": true,
+"v": 2,
+"why": "Manufacturing growth slowdown and apparel sector contraction signal weaker economic performance and export earnings.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CDA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"67917db28a78": {
+"relevant": true,
+"v": 2,
+"why": "Lankem Ceylon acquiring Lanka Paints for Rs825mn expands its market footprint and business operations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "MAT",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LCEY.N0000",
+"dir": "pos"
+}
+]
+},
+"d6f1c577e3ac": {
+"relevant": true,
+"v": 2,
+"why": "Cabinet approval of a Rs1bn loan scheme via Bank of Ceylon supports credit availability and small business financing.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"637468189e3c": {
+"relevant": true,
+"v": 2,
+"why": "Strategic central bank leadership in digital finance aims to modernize financial services and boost transaction efficiency.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"659b465e17e5": {
+"relevant": true,
+"v": 2,
+"why": "SEC approval for share transfers in Industrial Asphalts facilitates ownership structuring for the listed entity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "MAT",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ASPH.N0000",
+"dir": "pos"
+}
+]
+},
+"3d9d8e1ca2e7": {
+"relevant": true,
+"v": 2,
+"why": "Rebranding Galadari Hotel under Radisson Blu is expected to enhance operational performance and hotel room rates.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GHLL.N0000",
+"dir": "pos"
+}
+]
+},
+"3005651699d4": {
+"relevant": true,
+"v": 2,
+"why": "Court approval for subsidiary merger enables Softlogic Life Insurance to streamline operations and reduce administrative overheads.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AAIC.N0000",
+"dir": "pos"
+}
+]
+},
+"af632ef12864": {
+"relevant": false,
+"v": 2
+},
+"f33b05eec430": {
+"relevant": true,
+"v": 2,
+"why": "Stable spot exchange rates and steady treasury bond yields provide financial stability and lower market uncertainty.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0d39da41e4a0": {
+"relevant": true,
+"v": 2,
+"why": "Reappointing the finance minister in the new cabinet ensures continuity in fiscal policy and international debt negotiations.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"41fd59113ae7": {
+"relevant": true,
+"v": 2,
+"why": "Awarding a currency minting contract involves government expenditure for physical currency replenishment.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"5387339bfdcf": {
+"relevant": false,
+"v": 2
+},
+"720b66a72bf3": {
+"relevant": false,
+"v": 2
+},
+"7f0805e01350": {
+"relevant": false,
+"v": 2
+},
+"9a02f9c81049": {
+"relevant": true,
+"v": 2,
+"why": "Crackdowns on illegal tourism operators help formalize tourism activities, benefiting registered hospitality businesses.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b98eee0cb6de": {
+"relevant": true,
+"v": 2,
+"why": "Broad stock market performance reflects opposing movements between financial sector shares and consumer staples.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+},
+{
+"code": "FSR",
+"dir": "pos"
+},
+{
+"code": "FBT",
+"dir": "pos"
+}
+],
+"stocks": []
 }
 }
