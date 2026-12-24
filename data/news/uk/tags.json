@@ -80983,5 +80983,610 @@
 }
 ],
 "stocks": []
+},
+"af27c5f63f5c": {
+"relevant": false
+},
+"d93c834a64fe": {
+"relevant": true,
+"why": "The headline reports on the performance of the London stock market and a specific takeover offer for a listed company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IMB",
+"dir": "pos"
+}
+]
+},
+"d7174dbefea1": {
+"relevant": false
+},
+"d7936a601fd8": {
+"relevant": true,
+"why": "The headline discusses the FTSE 100 index performance and a takeover bid for a listed UK company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IMB",
+"dir": "pos"
+}
+]
+},
+"0d90f061bcca": {
+"relevant": true,
+"why": "The headline reports on the FTSE 100 index closing higher and specific share price movement for Imperial Brands.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IMB",
+"dir": "pos"
+}
+]
+},
+"68fa984cda47": {
+"relevant": false
+},
+"a4f8073d75d5": {
+"relevant": true,
+"why": "The headline provides financial analysis regarding the valuation and takeover of a major UK-listed company.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CS",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "IMB",
+"dir": "neg"
+}
+]
+},
+"bc5a821ce4d8": {
+"relevant": true,
+"why": "The headline reports on the FTSE 100 index performance driven by market takeover activity.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"2452acab6763": {
+"relevant": true,
+"why": "The headline reports on the FTSE 100 index performance driven by gains in the financial sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c8745002bec2": {
+"relevant": true,
+"why": "The headline reports on the FTSE 100 index performance driven by market M&A activity.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"5cc929c0c27d": {
+"relevant": false
+},
+"7b5a65d09af8": {
+"relevant": true,
+"why": "The headline reports on the continued positive performance of the FTSE 100 index.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"7f36350a8aec": {
+"relevant": false
+},
+"c99ba2215907": {
+"relevant": false
+},
+"f257057d472d": {
+"relevant": false
+},
+"1d09dac81dcd": {
+"relevant": true,
+"why": "The headline reports on the FTSE 100 index closing higher and significant share price gains for Imperial Brands.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IMB",
+"dir": "pos"
+}
+]
+},
+"910b9c231c12": {
+"relevant": true,
+"why": "The headline reports on the positive performance of the FTSE 100 index.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"e988f59ee121": {
+"relevant": false
+},
+"bc3d7a61d2a4": {
+"relevant": false
+},
+"895e8d009b0f": {
+"relevant": false
+},
+"0705901efa60": {
+"relevant": true,
+"why": "A potential \u00a330bn takeover of a major FTSE 100 company significantly impacts the UK market and shareholder value.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IMB",
+"dir": "pos"
+}
+]
+},
+"05ee8279caff": {
+"relevant": true,
+"why": "The article discusses market sentiment and share price movement for a major UK-listed tobacco company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BATS",
+"dir": "pos"
+}
+]
+},
+"eb2edf619727": {
+"relevant": true,
+"why": "The headline reports on a significant share price surge for a FTSE 100 company following a takeover proposal.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IMB",
+"dir": "pos"
+}
+]
+},
+"7585595fb8cf": {
+"relevant": false
+},
+"abec6db2bfe8": {
+"relevant": true,
+"why": "A review of FTSE 100 performance provides essential context for UK market trends and investor sentiment.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"076a9a55b43f": {
+"relevant": false
+},
+"9eab567083b5": {
+"relevant": true,
+"why": "Reports of a major takeover involving a FTSE 100 company directly affect market valuations and investor activity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IMB",
+"dir": "pos"
+}
+]
+},
+"490e1a0bfc5f": {
+"relevant": false
+},
+"7a19699b0385": {
+"relevant": false
+},
+"d2d7b304ffa5": {
+"relevant": false
+},
+"d3a74b381318": {
+"relevant": true,
+"why": "Daily market performance updates are relevant for tracking the overall health and direction of the UK stock market.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"f80d10da1649": {
+"relevant": true,
+"why": "Market performance analysis of key sectors like mining and banking provides insight into FTSE 100 trends.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+},
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e74246d53a55": {
+"relevant": true,
+"why": "Weekly market performance updates regarding key sectors are essential for UK investors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+},
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"649d616cd962": {
+"relevant": false
+},
+"7c6832fa7053": {
+"relevant": false
+},
+"46aeabc6e222": {
+"relevant": true,
+"why": "Bank of England interest rate decisions are primary drivers of the UK economy and financial markets.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"118ca102a5cd": {
+"relevant": false
+},
+"c43d587588e2": {
+"relevant": true,
+"why": "The FTSE 100 approaching record highs is a significant market event affecting investor sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"d0f7f839e18c": {
+"relevant": true,
+"why": "A formal takeover recommendation for a FTSE 100 company is a major corporate event impacting the UK market.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IMB",
+"dir": "pos"
+}
+]
+},
+"7b89e4c9ab78": {
+"relevant": true,
+"why": "Market rallies and record highs in the FTSE 100 are critical indicators for UK equity investors.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"fcf86adfafb9": {
+"relevant": true,
+"why": "The headline reports on the performance of major UK stock indices during a trading session.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"86bba586b668": {
+"relevant": false
+},
+"21efb2774db2": {
+"relevant": true,
+"why": "The headline discusses the impact of US inflation data on the UK's FTSE 100 index performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"71126b99f46f": {
+"relevant": false
+},
+"caeb6d0bb05d": {
+"relevant": false
+},
+"2315c0b01c80": {
+"relevant": false
+},
+"f644bc6e3284": {
+"relevant": true,
+"why": "The article discusses dividend stability and capital return programs for a major UK-listed energy company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SHEL",
+"dir": "pos"
+}
+]
+},
+"d889e20622b1": {
+"relevant": true,
+"why": "The article reports on dividend performance and sales growth for a UK-listed chemical company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CRDA",
+"dir": "pos"
+}
+]
+},
+"26d604b3832a": {
+"relevant": true,
+"why": "The article details dividend increases and capital investment for a major UK utility company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SVT",
+"dir": "pos"
+}
+]
+},
+"c258a92c1375": {
+"relevant": true,
+"why": "The article covers a corporate acquisition and dividend growth for a major UK-listed bottler.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CCH",
+"dir": "pos"
+}
+]
+},
+"77b4e4784ce0": {
+"relevant": true,
+"why": "The article discusses dividend policy and financial performance for a UK-listed consumer discretionary company.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GAW",
+"dir": "pos"
+}
+]
+},
+"61c36f293e59": {
+"relevant": true,
+"why": "The article outlines dividend declarations and future payout targets for a major UK pharmaceutical company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "HC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GSK",
+"dir": "pos"
+}
+]
+},
+"0a7be92127c5": {
+"relevant": true,
+"why": "The article reports on dividend growth for a UK-listed insurer amid market speculation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HSX",
+"dir": "pos"
+}
+]
+},
+"71d997a20afd": {
+"relevant": true,
+"why": "The article covers dividend history and upward earnings guidance for a UK-listed industrial company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IMI",
+"dir": "pos"
+}
+]
+},
+"162f30530ae9": {
+"relevant": true,
+"why": "The article discusses dividend sustainability and financial impacts from hedging for a UK-listed insurer.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SDLF",
+"dir": "pos"
+}
+]
+},
+"aba4f29bae67": {
+"relevant": true,
+"why": "The article reports on profit growth and dividend increases for a major UK utility company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "UU",
+"dir": "pos"
+}
+]
+},
+"927e49cca5e2": {
+"relevant": true,
+"why": "The article details capital returns through dividends and buybacks for a major UK aerospace company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "RR",
+"dir": "pos"
+}
+]
+},
+"eacd3262d9cf": {
+"relevant": true,
+"why": "The article discusses dividend growth for a UK-listed mining company despite guidance challenges.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ANTO",
+"dir": "pos"
+}
+]
+},
+"528bd7276e78": {
+"relevant": true,
+"why": "The article reports on dividend growth and share buybacks for a UK-listed telecommunications company.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TELE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AAF",
+"dir": "pos"
+}
+]
+},
+"51739b0dec80": {
+"relevant": true,
+"why": "The article analyzes the dividend yield and earnings coverage for a UK-listed asset manager.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MNG",
+"dir": "pos"
+}
+]
 }
 }

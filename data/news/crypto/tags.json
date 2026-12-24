@@ -142554,5 +142554,665 @@
 },
 "53735b014ec0": {
 "relevant": false
+},
+"517e42739b75": {
+"relevant": true,
+"why": "Analysis highlights that Tether losing its peg remains an unlikely scenario despite theoretical risks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "USDT",
+"dir": "pos"
+}
+]
+},
+"8d75087f4e7e": {
+"relevant": true,
+"why": "Bitcoin shows signs of price recovery after losing half its value over the past year.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"b36b2f9a0ea7": {
+"relevant": false
+},
+"21065034bed2": {
+"relevant": true,
+"why": "Ethereum price is rebounding toward previous highs despite persistent outflows from spot ETFs.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"2ca2162ee48c": {
+"relevant": true,
+"why": "Bitcoin's price gain is driving up shares of major crypto-exposed public companies.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a672710ae4e7": {
+"relevant": true,
+"why": "Asian crypto regulations are maturing with a heavy focus on clear oversight for stablecoins.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"68e4ff408caa": {
+"relevant": true,
+"why": "Overview of changing cost structures and risk parameters in crypto market trading.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"a5f7fff9b3fc": {
+"relevant": true,
+"why": "Ethereum's proposed quantum security plan could centralize control among top network stakers.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"d7cd906d0b6a": {
+"relevant": true,
+"why": "Bitcoin approaches $50,000 ahead of a massive ten billion dollar Christmas options expiration.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5ab463f40be9": {
+"relevant": true,
+"why": "Crypto ventures associated with the Trump family suffered severe valuation losses over the year.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"12cba3d4750c": {
+"relevant": true,
+"why": "A Bitcoin surge to $50,000 may still leave the vast majority of call options expiring worthless.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"dc9b9a718e99": {
+"relevant": true,
+"why": "Bitcoin miners face earnings challenges despite recent price gains in the underlying asset.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"fe62910d9cfd": {
+"relevant": true,
+"why": "US regulators finalized state-level stablecoin rules to establish clear legal frameworks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"000684da23cb": {
+"relevant": true,
+"why": "Ripple's stablecoin may secure a temporary exemption from strict US regulation rules.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "RLUSD",
+"dir": "pos"
+},
+{
+"sym": "XRP",
+"dir": "pos"
+}
+]
+},
+"2bbb883d3336": {
+"relevant": false
+},
+"ed5a347294a6": {
+"relevant": true,
+"why": "Bitcoin broke above $48,000 as market anxiety regarding quantum computing threats diminished.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"cb0856f448d8": {
+"relevant": true,
+"why": "Bitcoin advanced past $48,000 amid light trading volumes during the holiday season.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"612b2d5bc46d": {
+"relevant": true,
+"why": "Bitcoin price is rallying toward the key $50,000 psychological milestone.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"95ad54a81f63": {
+"relevant": true,
+"why": "Major asset managers plan to shut down eight crypto exchange-traded funds.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"c9854ad24b7b": {
+"relevant": false
+},
+"17e9663ba9ae": {
+"relevant": false
+},
+"a39e207404cb": {
+"relevant": false
+},
+"accc368ac754": {
+"relevant": true,
+"why": "Bitcoin rose above $48,000 as macroeconomic pressures eased and quantum computing concerns diminished.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"66167d53136f": {
+"relevant": true,
+"why": "The Smarter Web Company expanded its corporate treasury holdings by purchasing 11.41 additional Bitcoin.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"462bc6bd4794": {
+"relevant": true,
+"why": "A massive $9 billion options expiration event for Bitcoin introduces potential price volatility for traders.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"6a1e923e02f0": {
+"relevant": false
+},
+"b27aef4ec5b2": {
+"relevant": true,
+"why": "Russia's largest bank Sberbank integrated Bitcoin trading into its main banking mobile application.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"3c9536d72a3f": {
+"relevant": true,
+"why": "Sberbank, Russia's major financial institution, launched cryptocurrency trading services for its clients.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"32c7c69b9388": {
+"relevant": true,
+"why": "Asset managers 21Shares and ProShares announced plans to shut down eight crypto-related ETFs in early 2027.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"ed1d329e6400": {
+"relevant": false
+},
+"eb2ff29d6147": {
+"relevant": true,
+"why": "AI firm Anthropic announced a major Bitcoin development, sparking rapid price gains for Bitcoin and Zcash.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ZEC",
+"dir": "pos"
+}
+]
+},
+"b7783b4039d8": {
+"relevant": true,
+"why": "Brale launched Nx, a post-quantum settlement protocol tailored for clearing stablecoin transactions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"2cff2cc00f01": {
+"relevant": true,
+"why": "Strategy recommended keeping Bitcoin post-quantum upgrades voluntary as corporate holdings expand.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a23fda31b17f": {
+"relevant": true,
+"why": "Brale introduced a post-quantum stablecoin settlement protocol spanning across 30 blockchain networks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c8020ca5ea6b": {
+"relevant": true,
+"why": "Vitalik Buterin brought renewed public interest and discussion to the EOS blockchain network.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"597744f9b372": {
+"relevant": false
+},
+"2280ee2bd86f": {
+"relevant": false
+},
+"2a2545141c1d": {
+"relevant": true,
+"why": "Bitcoin recovered above $48,000 following economic inflation data, sparking price gains across altcoins.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"577aea1123f1": {
+"relevant": false
+},
+"da285e6f8422": {
+"relevant": false
+},
+"a771ac8201c7": {
+"relevant": true,
+"why": "The US established state-level regulatory requirements for stablecoins, bringing regulatory clarity to the market.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b3969aa29357": {
+"relevant": true,
+"why": "China is expanding its Bitcoin ban while corporate buying and ETF flows present mixed market signals.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"bf98bdcb640c": {
+"relevant": false
+},
+"7e780430307f": {
+"relevant": false
+},
+"a73242599b4e": {
+"relevant": true,
+"why": "Analysis shows most Bitcoin outputs are too small to affordably transition to quantum-safe spending.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"e9fc1ee50966": {
+"relevant": false
+},
+"50a732876e33": {
+"relevant": false
+},
+"2909089377cb": {
+"relevant": false
+},
+"6e1eb8e40db9": {
+"relevant": true,
+"why": "Bitcoin is on track to record back-to-back annual price declines for the first time in its history.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"4becb4c5714c": {
+"relevant": false
+},
+"70a8a5e5d8e4": {
+"relevant": true,
+"why": "Sberbank launched direct Bitcoin and Ethereum trading functionality within its Russian banking app.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"04bf4e864e4e": {
+"relevant": true,
+"why": "The US Treasury finalized regulatory rules governing state oversight of stablecoin issuers.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"202217d13c97": {
+"relevant": false
+},
+"f1997820d922": {
+"relevant": true,
+"why": "Binance placed eight crypto assets under delisting watch, signaling risk of potential removal and liquidity drops.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"158d2cd3ce3e": {
+"relevant": false
+},
+"51c93a394938": {
+"relevant": true,
+"why": "Bitcoin, Ethereum, and XRP price gains led a market rebound despite mixed institutional ETF flows.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "XRP",
+"dir": "pos"
+}
+]
+},
+"dcf29da61ecb": {
+"relevant": false
+},
+"c78e986d2436": {
+"relevant": true,
+"why": "Bitcoin rose past $48,000 as investor sentiment improved following quantum-security advancement reports.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"818e2f468403": {
+"relevant": false
+},
+"68c6f390a0e0": {
+"relevant": true,
+"why": "A large trader accumulated $90.51 million in short positions on Hyperliquid targeting Ethereum and other assets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+},
+{
+"code": "decentralized-exchange",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
 }
 }
