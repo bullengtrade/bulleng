@@ -143894,5 +143894,524 @@
 "dir": "neg"
 }
 ]
+},
+"11bcb16ac176": {
+"relevant": false
+},
+"fc04e996abaf": {
+"relevant": false
+},
+"2d3dcb759090": {
+"relevant": true,
+"why": "A retrospective review of major 2026 crypto events, market crashes, hacks, and institutional asset sales affecting market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "BNB",
+"dir": "neg"
+}
+]
+},
+"45f7b179f5e9": {
+"relevant": true,
+"why": "Record high institutional holdings on Wall Street directly impact Bitcoin's market structure and perceived decentralization.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a6ec01f649b5": {
+"relevant": false
+},
+"a299d2268e38": {
+"relevant": true,
+"why": "A weekly recap covering Bitcoin price action, security issues at Coinbase, and XRP network developments.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "XRP",
+"dir": "pos"
+}
+]
+},
+"7c28f136990a": {
+"relevant": false
+},
+"f19cfd8d0e64": {
+"relevant": false
+},
+"78ae61690624": {
+"relevant": false
+},
+"c938a9d3139d": {
+"relevant": false
+},
+"674d1853a49b": {
+"relevant": false
+},
+"933090e58574": {
+"relevant": true,
+"why": "Bitcoin reclaiming the $50K mark following a massive options expiry directly signals near-term market recovery.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0ef7f02b36f6": {
+"relevant": true,
+"why": "Technical updates regarding quantum exposure reduction can influence Bitcoin's long-term security outlook.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"aba925baf949": {
+"relevant": true,
+"why": "SBI expanding its yen stablecoin to external wallet transfers promotes stablecoin adoption and utility.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b7c5fc21f1b4": {
+"relevant": false
+},
+"2e5b2b25e80e": {
+"relevant": false
+},
+"a3e61b4c5e61": {
+"relevant": false
+},
+"e06c6213e126": {
+"relevant": false
+},
+"9d981fa407ae": {
+"relevant": false
+},
+"5c8a80384a80": {
+"relevant": true,
+"why": "Bitcoin tapping the $50K price level amid a holiday market rally is a notable near-term price movement.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5c602dfba3bf": {
+"relevant": true,
+"why": "A massive options expiry of over $10 billion for Bitcoin and Ethereum can trigger sudden market volatility.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"b673242a9ebc": {
+"relevant": false
+},
+"dab313ed1480": {
+"relevant": true,
+"why": "New HMRC tax reporting rules for UK crypto exchanges directly impact regulatory compliance and user operations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"e608d400e7e8": {
+"relevant": true,
+"why": "Korean banking partnerships for stablecoins highlight growing institutional adoption in the region.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8050f48d84a4": {
+"relevant": false
+},
+"5fe6af0b64c1": {
+"relevant": true,
+"why": "On-chain warnings from Glassnode regarding market bottoms and price movement directly affect investor sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"4100ad14fa04": {
+"relevant": true,
+"why": "Bitcoin reclaiming major price levels driven by short liquidations can shift market momentum.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"016e8623e603": {
+"relevant": true,
+"why": "Reviewing major trading drivers like short squeezes and treasury buybacks offers insight into crypto price action.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"041a5437ed50": {
+"relevant": true,
+"why": "Ethereum validator unstaking trends can directly influence circulating supply and token price dynamics.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"d60965a361ae": {
+"relevant": false
+},
+"2c764c747e70": {
+"relevant": true,
+"why": "Crypto ETF performance data and fee pressures affect institutional inflows and overall market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"58127ee7cb53": {
+"relevant": true,
+"why": "Japan excluding crypto ETFs from tax breaks removes a potential catalyst for retail investment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"ec7c4905a987": {
+"relevant": false
+},
+"6725d66f0180": {
+"relevant": false
+},
+"597462e0530e": {
+"relevant": true,
+"why": "Market balance metrics on major exchanges provide insight into trader positioning and token demand.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "pos"
+}
+]
+},
+"8982084e353d": {
+"relevant": true,
+"why": "Escalating international crypto sanctions and substantial sanctioned inflows impact market liquidity and exchange compliance.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"22181b929d53": {
+"relevant": true,
+"why": "South Korea setting timelines for stablecoin payment regulations introduces formal compliance frameworks for the sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"93712a20756c": {
+"relevant": true,
+"why": "Evolution of digital asset treasury business models affects how companies manage crypto balance sheets.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"9720594c456a": {
+"relevant": false
+},
+"cb4ac87fb534": {
+"relevant": true,
+"why": "Breaking key psychological price thresholds like $50,000 can drive broader retail participation and bullish momentum.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"74163ef2687a": {
+"relevant": true,
+"why": "South Korea targets stablecoin payments for 2027 with hospital tests, directly impacting stablecoin adoption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"15a54d9ca8bb": {
+"relevant": false
+},
+"843253f110ad": {
+"relevant": true,
+"why": "Coinbase suffered an exploit for over $80 million through a deposit-processing bug.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"6ef8e8e16e48": {
+"relevant": true,
+"why": "Discusses Ripple's market standing and XRP losing ground to Bitcoin and Solana.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "neg"
+},
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "SOL",
+"dir": "pos"
+}
+]
+},
+"e805242fbf0a": {
+"relevant": false
+},
+"fd11dc2e3b5d": {
+"relevant": true,
+"why": "China proposes broader restrictions on crypto mining machines.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"0968c4d5a2b0": {
+"relevant": false
+},
+"76d2f5d02481": {
+"relevant": false
+},
+"0690c9a3e164": {
+"relevant": true,
+"why": "Analyzes Bitcoin miners facing a revenue gap at the 2028 halving.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"2ea874d02de6": {
+"relevant": false
+},
+"16e34802c019": {
+"relevant": false
+},
+"03e9efc083bf": {
+"relevant": true,
+"why": "Coinbase confirms an exploit on Christmas but states user funds are safe.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"94711b8b41b3": {
+"relevant": false
+},
+"87054ceeab50": {
+"relevant": true,
+"why": "Reports on an $80 million theft from Coinbase due to a bug on Christmas Day.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"baaa6eb0e0be": {
+"relevant": false
+},
+"cfaa80dff254": {
+"relevant": false
+},
+"e2ab071484f6": {
+"relevant": false
+},
+"e9f2f45da2fc": {
+"relevant": true,
+"why": "AI agent payments integrate with Stripe's new stablecoin bank.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+},
+{
+"code": "artificial-intelligence",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d809afe0a06c": {
+"relevant": false
+},
+"6298bbb3e23d": {
+"relevant": true,
+"why": "The SEC is breaking down barriers between Wall Street and crypto via tokenization.",
+"impact": "pos",
+"sectors": [
+{
+"code": "real-world-assets-rwa",
+"dir": "pos"
+}
+],
+"stocks": []
 }
 }

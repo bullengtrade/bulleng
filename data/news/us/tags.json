@@ -101892,5 +101892,496 @@
 }
 ],
 "stocks": []
+},
+"3978b6f662ca": {
+"relevant": true,
+"why": "Analysis of underperforming stocks on US markets impacts investor sentiment and share prices.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLY",
+"dir": "neg"
+},
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "FICO",
+"dir": "neg"
+},
+{
+"sym": "COIN",
+"dir": "neg"
+},
+{
+"sym": "INTU",
+"dir": "neg"
+},
+{
+"sym": "LULU",
+"dir": "neg"
+}
+]
+},
+"657a76d300b1": {
+"relevant": false
+},
+"147829d7c0b2": {
+"relevant": false
+},
+"c9948a68e218": {
+"relevant": true,
+"why": "A strategist warning of a major S&P 500 correction directly impacts broader US market sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"79429669a3c4": {
+"relevant": true,
+"why": "Market performance updates for US indices influence investor sentiment and equity valuations.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"81a6612c3da0": {
+"relevant": true,
+"why": "S&P 500 performance metrics directly reflect US equity market health and can drive share prices.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"2bbd1dbcb4bb": {
+"relevant": true,
+"why": "Fears of bank runs due to cyberattacks pose systemic risks to the US financial sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"c51a533ef487": {
+"relevant": true,
+"why": "Reports on financial sector threats from AI hackers can negatively impact banking stocks and market confidence.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"303fdac6af0e": {
+"relevant": true,
+"why": "Stock price movement and Wall Street analyst splits directly affect investor sentiment for SanDisk.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "SNDK",
+"dir": "neg"
+}
+]
+},
+"60e7bfbac92a": {
+"relevant": true,
+"why": "Stock recommendations based on Wall Street estimates can influence buying activity and share prices.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"71562568e63c": {
+"relevant": false
+},
+"8ebbf8e0ea37": {
+"relevant": true,
+"why": "Market projections for the S&P 500 reflect broader US economic expectations and investor sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"9815e70d4c7a": {
+"relevant": true,
+"why": "Historical analysis of S&P 500 returns provides context for US equity market investing strategies.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"8df1178dc083": {
+"relevant": false
+},
+"b3e53de9ebbf": {
+"relevant": false
+},
+"61259fa8db3e": {
+"relevant": true,
+"why": "Wall Street bank forecasts on gold recovery impact commodity markets and related asset prices.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"04178ec6bbf2": {
+"relevant": false
+},
+"940f73863cf5": {
+"relevant": true,
+"why": "Analyst price targets and ratings can directly influence trading activity and share prices for Tapestry.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "TPR",
+"dir": "pos"
+}
+]
+},
+"72efe4353af8": {
+"relevant": true,
+"why": "Wall Street analyst forecasts can drive investor interest and upward momentum for Keysight Technologies.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "KEYS",
+"dir": "pos"
+}
+]
+},
+"7286bd4539ca": {
+"relevant": false
+},
+"02aa0b1fd0c2": {
+"relevant": false
+},
+"246c39ee5861": {
+"relevant": true,
+"why": "US-China trade tensions and semiconductor policy directly impact broader US markets and technology share prices.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"268cad0c8882": {
+"relevant": false
+},
+"ec8a611728d8": {
+"relevant": false
+},
+"f5ed5a28b69c": {
+"relevant": false
+},
+"0241c4b8cb42": {
+"relevant": false
+},
+"ca703407f5fe": {
+"relevant": true,
+"why": "Analyst ratings on major US defense contractor RTX can influence its share price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLI",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "RTX",
+"dir": "pos"
+}
+]
+},
+"22cdb8d34b94": {
+"relevant": true,
+"why": "Analyst sentiment changes on major US cybersecurity firm Palo Alto Networks can affect its stock price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "PANW",
+"dir": "pos"
+}
+]
+},
+"26a5c36d9016": {
+"relevant": false
+},
+"53639d6d1723": {
+"relevant": false
+},
+"f6d0f9d1bbd1": {
+"relevant": false
+},
+"dc6bf86aec68": {
+"relevant": false
+},
+"188612428d64": {
+"relevant": true,
+"why": "Analyst sentiment on major oilfield services firm Schlumberger can impact its share price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SLB",
+"dir": "pos"
+}
+]
+},
+"48a8d2112d06": {
+"relevant": false
+},
+"6298bbb3e23d": {
+"relevant": false
+},
+"490d6f438163": {
+"relevant": true,
+"why": "Market performance expectations during seasonal rallies directly affect US stock market valuations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"d3bd8e60e628": {
+"relevant": true,
+"why": "Record stock highs for major payment networks Visa and Mastercard impact the US financial sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "V",
+"dir": "pos"
+},
+{
+"sym": "MA",
+"dir": "pos"
+}
+]
+},
+"06443c775dea": {
+"relevant": true,
+"why": "Significant price target predictions for major US consumer discretionary stock Nike can move its share price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NKE",
+"dir": "pos"
+}
+]
+},
+"98db919d6d38": {
+"relevant": true,
+"why": "Discussion of peak inflation and Federal Reserve monetary policy directly influences US interest rates and broader markets.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"7c204f0b164f": {
+"relevant": false
+},
+"a6e9c24d43c3": {
+"relevant": false
+},
+"652f37640bc8": {
+"relevant": true,
+"why": "S&P 500 options data indicates a narrow trading range and increased put volume as year-end approaches.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"f66fe972505a": {
+"relevant": false
+},
+"47feb169169f": {
+"relevant": false
+},
+"883340a73eaf": {
+"relevant": false
+},
+"1899a4617254": {
+"relevant": false
+},
+"7f7cdc4db8f7": {
+"relevant": true,
+"why": "Bank of America and other Wall Street firms issued a bullish outlook for the cybersecurity market through 2027.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"a7e043a68a08": {
+"relevant": true,
+"why": "Michael Burry disclosed short positions in Costco and Apple due to stock valuation concerns.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLP",
+"dir": "neg"
+},
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "COST",
+"dir": "neg"
+},
+{
+"sym": "AAPL",
+"dir": "neg"
+}
+]
+},
+"7fdbd0bfab08": {
+"relevant": false
+},
+"3065f0584d7a": {
+"relevant": false
+},
+"f56ea29cf7a6": {
+"relevant": false
+},
+"64271c0e9987": {
+"relevant": false
+},
+"425ba112783e": {
+"relevant": true,
+"why": "The S&P 500 is approaching record highs as positive momentum drives a year-end market rally.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"45c01e5a157a": {
+"relevant": false
+},
+"bc2ba33cc264": {
+"relevant": true,
+"why": "Twenty-one S&P 500 companies reached 52-week high stock prices during Thursday trading.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"68534f51f982": {
+"relevant": true,
+"why": "S&P 500 trading saw notable gains in Generac, Tapestry, and Las Vegas Sands while Teradyne, Ciena, and Marvell declined.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLI",
+"dir": "pos"
+},
+{
+"code": "XLY",
+"dir": "pos"
+},
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "GNRC",
+"dir": "pos"
+},
+{
+"sym": "TPR",
+"dir": "pos"
+},
+{
+"sym": "LVS",
+"dir": "pos"
+},
+{
+"sym": "TER",
+"dir": "neg"
+},
+{
+"sym": "CIEN",
+"dir": "neg"
+}
+]
+},
+"3716cd4d3735": {
+"relevant": true,
+"why": "US stocks gained ground to record a second consecutive week of positive performance.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"940cdccead63": {
+"relevant": true,
+"why": "Wall Street analysts show wide disagreement on next year's corporate artificial intelligence capital expenditure growth estimates.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"011078d42dc3": {
+"relevant": false
+},
+"65a50ef7847a": {
+"relevant": true,
+"why": "Investors are focusing on upcoming Federal Reserve meeting minutes to close out a volatile year for US equities.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
 }
 }
