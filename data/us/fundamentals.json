@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24",
+"updated": "2026-12-25",
 "source": "SEC EDGAR 10-K filings",
 "stocks": {
 "MMM": {
@@ -2992,6 +2992,17 @@
 "growth": 0.058,
 "rev_cagr": 0.058,
 "net_income": 1736900000,
+"bank": false
+},
+"PYPL": {
+"fy_end": "2025-12-31",
+"eps": 5.41,
+"bvps": 20.9256,
+"dps": 0.14,
+"fcfps": 5.7479,
+"growth": 0.0911,
+"rev_cagr": 0.0911,
+"net_income": 5233000000,
 "bank": false
 },
 "PNC": {
