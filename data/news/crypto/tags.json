@@ -145041,5 +145041,716 @@
 },
 "614d3ae30c45": {
 "relevant": false
+},
+"f7dda2c01e0f": {
+"relevant": true,
+"why": "Bitcoin long-term holders realizing significant net losses indicates heavy selling pressure during price rallies.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"b3a0c67b78c9": {
+"relevant": true,
+"why": "Launchnodes exiting Lido following a security breach impacts Ethereum staking and protocol security.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+},
+{
+"code": "decentralized-finance-defi",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"d73b78999ba7": {
+"relevant": false
+},
+"deda4a71c445": {
+"relevant": true,
+"why": "A sharp narrowing in the premium spread of Bitcoin options indicates changing market sentiment and derivatives demand.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"2a0187f06f1d": {
+"relevant": false
+},
+"77ecff265c7e": {
+"relevant": false
+},
+"6fff64ee21a3": {
+"relevant": true,
+"why": "Major Layer-1 and infrastructure updates like quantum-resistant upgrades directly affect blockchain technical capabilities.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"1c2c22d58665": {
+"relevant": false
+},
+"3b9735745069": {
+"relevant": true,
+"why": "Hyperliquid expanding trading options onto prominent fintech platforms enhances platform adoption and market access.",
+"impact": "pos",
+"sectors": [
+{
+"code": "exchange-based-tokens",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HYPE",
+"dir": "pos"
+}
+]
+},
+"3eb6669bd507": {
+"relevant": false
+},
+"ed61f05b6897": {
+"relevant": false
+},
+"fa5a287f6800": {
+"relevant": true,
+"why": "Long-term holders recording heavy losses despite rising prices points to potential distribution and overhead supply.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"1379e4649d82": {
+"relevant": true,
+"why": "A Bitcoin recovery driven primarily by futures positions rather than spot demand indicates potential market fragility.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"df98f437c1c5": {
+"relevant": true,
+"why": "BlackRock dominating the majority of overnight Bitcoin ETF trading highlights strong institutional fund flows.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"dc001c310b81": {
+"relevant": true,
+"why": "Broken whitepaper links and regulatory compliance issues in the ESMA register reflect ongoing MiCA implementation challenges.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"273248c85c17": {
+"relevant": false
+},
+"26b87985de61": {
+"relevant": false
+},
+"19d3a7011b6f": {
+"relevant": true,
+"why": "Argentina updating tax reporting rules for crypto-assets affects local investor compliance and market participation.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f78a9df2c10b": {
+"relevant": true,
+"why": "Record levels of activity among long-term Bitcoin holders often signal major turning points in market cycles.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"13bc7b2941df": {
+"relevant": true,
+"why": "The launch of a new crypto and blockchain index ETP increases investable financial products for market participants.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1eab5385dd6c": {
+"relevant": true,
+"why": "Discusses weak spot demand impacting the ongoing Bitcoin recovery rally.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"0310d8750f24": {
+"relevant": true,
+"why": "Reports on the declining quantum attack exposure of Bitcoin supply.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"2e801b51cc2d": {
+"relevant": true,
+"why": "A major Lido validator shutting down following a security breach affects Ethereum staking security.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+},
+{
+"code": "decentralized-finance-defi",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"3eeb5a29d590": {
+"relevant": true,
+"why": "Ethereum breaks key technical support levels amid changes in institutional buying.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"e2aa4ea4b496": {
+"relevant": true,
+"why": "Prediction markets reflect trader sentiment regarding Bitcoin's potential price targets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"b14d8bbe1b78": {
+"relevant": true,
+"why": "Details major institutional adoption including Sberbank launching Ether trading and SBI selection.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"6ed51f4e2533": {
+"relevant": true,
+"why": "Covers Bitcoin ETF inflows, corporate treasury accumulation, and mining regulatory proposals.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"03850dcf3f68": {
+"relevant": true,
+"why": "Bitcoin ETF inflows return alongside notable short interest on BlackRock's IBIT fund.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"f71151cc5743": {
+"relevant": true,
+"why": "Discusses regulatory implementation issues within the EU's MiCA crypto register framework.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"c53012ba23d0": {
+"relevant": false
+},
+"d623f7cfe64f": {
+"relevant": true,
+"why": "Analyzes historical and future flow trends for Bitcoin ETFs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"30c82964e278": {
+"relevant": false
+},
+"820bedc500aa": {
+"relevant": false
+},
+"35cf4bb01781": {
+"relevant": true,
+"why": "Reports the reduction of quantum-vulnerable Bitcoin supply to a new low.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"16fa376c12f6": {
+"relevant": false
+},
+"59c17a970c98": {
+"relevant": true,
+"why": "Market update showing Canton network defying altcoin correction while Bitcoin slides.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "CC",
+"dir": "pos"
+}
+]
+},
+"1b5221a84b58": {
+"relevant": false
+},
+"1934f3772573": {
+"relevant": true,
+"why": "Reports on XRP sliding amid thin trading dragging the wider crypto market lower.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "neg"
+}
+]
+},
+"6609aafdb45d": {
+"relevant": true,
+"why": "Highlights Bitcoin's quantum exposure hitting an all-time low.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"4e6e2412fa90": {
+"relevant": true,
+"why": "Details dominant volume share for BlackRock's IBIT in overnight Bitcoin ETF trading.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"19c9b428e9cc": {
+"relevant": true,
+"why": "The total crypto market cap dropped alongside major tokens, signaling broad bearish pressure.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+},
+{
+"sym": "XRP",
+"dir": "neg"
+}
+]
+},
+"82fe443107ca": {
+"relevant": true,
+"why": "BlackRock dominating Bitcoin ETF volume highlights strong institutional market participation.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"66988fe21da1": {
+"relevant": true,
+"why": "Bitcoin reclaiming a $1 trillion market value reflects positive market sentiment during a rally.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"d72519e2790c": {
+"relevant": true,
+"why": "Alternative energy adoption for Bitcoin mining impacts operational costs and network security.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"96de0cc13631": {
+"relevant": true,
+"why": "Strict regulatory crackdowns on illegal mining operations affect regional crypto supply dynamics.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"3ce238ebfdce": {
+"relevant": true,
+"why": "Zcash outperforming major assets in ETF inflows indicates shifting institutional capital.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "ZEC",
+"dir": "pos"
+},
+{
+"sym": "XRP",
+"dir": "neg"
+},
+{
+"sym": "SOL",
+"dir": "neg"
+}
+]
+},
+"06803c313183": {
+"relevant": false
+},
+"304656904c2c": {
+"relevant": true,
+"why": "Post-quantum security upgrades on Ethereum enhance technical resilience and institutional trust.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"abc52b66688a": {
+"relevant": true,
+"why": "Large Bitcoin inflows to exchanges combined with cooling fear can indicate potential selling pressure.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"ad9c02d9c15b": {
+"relevant": false
+},
+"271227d631e0": {
+"relevant": true,
+"why": "A significant drop in Bitcoin hashrate points to reduced miner participation and potential network stress.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"78b417a23b30": {
+"relevant": true,
+"why": "Overreliance on futures for price support suggests fragile market conditions despite holding key levels.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"56520cd92796": {
+"relevant": true,
+"why": "Corporate treasury accumulation of Bitcoin demonstrates institutional confidence.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a3bb84537f2a": {
+"relevant": true,
+"why": "Declining hashrate creates severe profitability pressures for Bitcoin miners, risking capitulation.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"a2147fd83f87": {
+"relevant": false
+},
+"e42f42deb0df": {
+"relevant": false
+},
+"caa9f72eccb7": {
+"relevant": true,
+"why": "Concentration of large Ethereum stakes impacts network decentralization and market sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"0a99c41e8d06": {
+"relevant": false
+},
+"d4ceac5625e7": {
+"relevant": true,
+"why": "Bitcoin slumps amid stalling rebounds, highlighting negative monthly performance trends.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"950fc6f13daf": {
+"relevant": true,
+"why": "Continued downward momentum heads Bitcoin toward a sharp monthly loss.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
 }
 }

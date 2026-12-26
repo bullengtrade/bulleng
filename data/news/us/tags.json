@@ -102684,5 +102684,350 @@
 },
 "b1e4df13bac3": {
 "relevant": false
+},
+"be48fab0b5cc": {
+"relevant": false
+},
+"4f258d7dca59": {
+"relevant": true,
+"why": "Buffett's children controlling Berkshire Hathaway's future creates uncertainty surrounding the company's long-term leadership succession plan.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BRK-B",
+"dir": "pos"
+}
+]
+},
+"bdaa1882260a": {
+"relevant": false
+},
+"0bac15c2b471": {
+"relevant": false
+},
+"8b2a62e2fa0f": {
+"relevant": false
+},
+"81b5b34fe794": {
+"relevant": false
+},
+"ccf579affaab": {
+"relevant": false
+},
+"3affa97f79f5": {
+"relevant": false
+},
+"c219ea8f2cab": {
+"relevant": false
+},
+"f83fe53e5879": {
+"relevant": false
+},
+"73b86a6ddfe1": {
+"relevant": false
+},
+"fd4f113706bb": {
+"relevant": true,
+"why": "Nvidia's 24% decline impacts technology sector sentiment while broader market equities show relative strength.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"67b47b5df4a6": {
+"relevant": true,
+"why": "Nvidia and Micron are key drivers of current S&P 500 earnings growth, highlighting reliance on semiconductor profits.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+},
+{
+"sym": "MU",
+"dir": "pos"
+}
+]
+},
+"c4ea2eb3381c": {
+"relevant": false
+},
+"59f8060ffb72": {
+"relevant": false
+},
+"4dc2a6e50b10": {
+"relevant": false
+},
+"28a07f66b6ef": {
+"relevant": false
+},
+"8388e4422cc5": {
+"relevant": false
+},
+"162122660d42": {
+"relevant": false
+},
+"d7ac488318c6": {
+"relevant": false
+},
+"73e1de7e6334": {
+"relevant": true,
+"why": "Proposed legislation imposing restrictions on microchip technology could negatively affect U.S. semiconductor companies and the tech sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"225881bbe02e": {
+"relevant": true,
+"why": "Reports that Nike is losing dominance in elite youth sports raise concerns over its competitive position and consumer demand.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NKE",
+"dir": "neg"
+}
+]
+},
+"fdaae00bd736": {
+"relevant": true,
+"why": "Cadence Design Systems saw its stock price drop significantly by 13.8 percent during the week.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "CDNS",
+"dir": "neg"
+}
+]
+},
+"8737b5c57166": {
+"relevant": false
+},
+"c141d7beb9f8": {
+"relevant": true,
+"why": "Widespread corporate price increases accepted by consumers demonstrate persistent pricing power and support revenue growth across major consumer sectors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+},
+{
+"code": "XLP",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6bf359ea563c": {
+"relevant": false
+},
+"ac28fbf5f78d": {
+"relevant": false
+},
+"2cd2b8c65ace": {
+"relevant": false
+},
+"a9c13945adb4": {
+"relevant": false
+},
+"fa890d67fd45": {
+"relevant": false
+},
+"270ad4b78867": {
+"relevant": false
+},
+"d565d8fb430c": {
+"relevant": false
+},
+"d04eae837204": {
+"relevant": false
+},
+"8bab496ccd2e": {
+"relevant": true,
+"why": "Historical performance trends for the S&P 500 index face potential headwinds from high market valuation expectations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"e68219304ab9": {
+"relevant": true,
+"why": "Anticipated political conflict with the Federal Reserve creates regulatory and policy uncertainty for interest rates and financial institutions.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"d1416b9069c3": {
+"relevant": false
+},
+"fe86969c4a6f": {
+"relevant": false
+},
+"05d165f6b685": {
+"relevant": false
+},
+"2841b0204c47": {
+"relevant": false
+},
+"60fecca6f9ca": {
+"relevant": true,
+"why": "Storm disruptions during peak holiday travel threaten commercial airline revenues and operational costs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLI",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"b4cdfe3c03e2": {
+"relevant": false
+},
+"85a53d380cf3": {
+"relevant": true,
+"why": "Wall Street analysts lowering price targets on Nvidia negatively impacts sentiment and share prices for the semiconductor giant.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"d07fd089d5ec": {
+"relevant": false
+},
+"29c25cb9d04f": {
+"relevant": false
+},
+"b5aeb0d483b1": {
+"relevant": true,
+"why": "Economic concerns surrounding presidential policies are weighing on US stock market sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"21ee798c9beb": {
+"relevant": false
+},
+"1d5a5a5a58b2": {
+"relevant": false
+},
+"1fb479b2a0a1": {
+"relevant": true,
+"why": "Federal Reserve interest rate hikes amid job losses signal macroeconomic risk for the S&P 500.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"908982e01f31": {
+"relevant": false
+},
+"b433a790db48": {
+"relevant": false
+},
+"a2147fd83f87": {
+"relevant": false
+},
+"4858399916e7": {
+"relevant": false
+},
+"aec880abdbe7": {
+"relevant": true,
+"why": "Federal Reserve meeting minutes offer key insights into interest rate trajectory and the ongoing fight against inflation.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"eebe2600f058": {
+"relevant": true,
+"why": "Goldman Sachs data showing hedge funds selling into an S&P 500 rally highlights institutional caution in US markets.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"bf42b07af7ca": {
+"relevant": true,
+"why": "A Wall Street strategist's warning on mega-cap tech stocks dampens outlooks for market-leading equities.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"6a775816c86b": {
+"relevant": false
+},
+"e2e2ee847092": {
+"relevant": false
+},
+"0e6ba034d1bd": {
+"relevant": true,
+"why": "The S&P 500 fully erasing a sharp monthly drop points to market resilience.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"8bea0d05d5bb": {
+"relevant": false
+},
+"c63a98cd1c9a": {
+"relevant": true,
+"why": "Business surveys showing economic faltering in the US relative to Asia signal potential macro headwinds.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
 }
 }

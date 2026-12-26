@@ -82328,5 +82328,430 @@
 },
 "44e3a42f1ad6": {
 "relevant": false
+},
+"531329b0cf68": {
+"relevant": false
+},
+"98883a806494": {
+"relevant": true,
+"why": "Early Boxing Day sales data directly impacts UK retail stock valuations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "TSCO",
+"dir": "pos"
+},
+{
+"sym": "SBRY",
+"dir": "pos"
+},
+{
+"sym": "MKS",
+"dir": "pos"
+}
+]
+},
+"df5fa061162a": {
+"relevant": false
+},
+"b3c56dfd2299": {
+"relevant": false
+},
+"d15366ecebb6": {
+"relevant": false
+},
+"fc5d30d563cb": {
+"relevant": true,
+"why": "Macroeconomic long-term projection that the UK economy will overtake Germany could lift market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4418f386b7bb": {
+"relevant": false
+},
+"938a2c6c6925": {
+"relevant": false
+},
+"08e7a0ebed0e": {
+"relevant": false
+},
+"f24590d37afa": {
+"relevant": true,
+"why": "Infrastructure and water upgrade delays impacting home building affect the UK housing and utility sectors.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RE",
+"dir": "neg"
+},
+{
+"code": "UTIL",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "UU",
+"dir": "neg"
+},
+{
+"sym": "SVT",
+"dir": "neg"
+}
+]
+},
+"30e92558ad79": {
+"relevant": true,
+"why": "Performance review of Aviva shares over the past year provides direct market context for investors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AV",
+"dir": "pos"
+}
+]
+},
+"4872518d434d": {
+"relevant": true,
+"why": "Forecasts predicting the UK economy will overtake Germany by 2044 impact long-term market outlooks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"78c6d1cebc24": {
+"relevant": true,
+"why": "UK economic forecasts regarding overtaking EU peers influence broader market confidence and sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e04f85008441": {
+"relevant": false
+},
+"77e55907259d": {
+"relevant": true,
+"why": "Macroeconomic projections regarding the UK becoming Europe's largest economy affect overall market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d9265061e482": {
+"relevant": true,
+"why": "Rio Tinto's copper deal changes its asset stake and influences its stock price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "RIO",
+"dir": "pos"
+}
+]
+},
+"b7e6bee5b276": {
+"relevant": false
+},
+"85fc9fa14f49": {
+"relevant": true,
+"why": "Operational shutdown extensions at Los Bronces directly impact Anglo American's production and share price.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BM",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "AAL",
+"dir": "neg"
+}
+]
+},
+"5644758b9f24": {
+"relevant": false
+},
+"90f998b60a7b": {
+"relevant": true,
+"why": "Senior leadership appointments at Lloyds Banking Group can influence investor confidence and stock performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LLOY",
+"dir": "pos"
+}
+]
+},
+"6feb0190048d": {
+"relevant": true,
+"why": "Long-term GDP growth projections comparing the UK and Germany can influence overall market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7d0d0df444ea": {
+"relevant": true,
+"why": "Barclays issuing consumer shopping warnings directly relates to retail banking and consumer spending trends.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BARC",
+"dir": "pos"
+}
+]
+},
+"2b19f93c512e": {
+"relevant": true,
+"why": "UK economic forecasts relative to major European economies affect investor confidence in UK markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"abd57030776b": {
+"relevant": false
+},
+"0cb3780e3c97": {
+"relevant": false
+},
+"f5d9859ba54c": {
+"relevant": false
+},
+"d5b43298ec05": {
+"relevant": true,
+"why": "Analysis of the changing composition of the FTSE 100 highlights broader UK market trends and structural shifts.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8594420c5f0e": {
+"relevant": true,
+"why": "Potential energy price hikes impact UK consumer disposable incomes and utility supplier dynamics.",
+"impact": "neg",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "neg"
+},
+{
+"code": "CS",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"869c8c15aea5": {
+"relevant": true,
+"why": "Comparative analysis of major UK energy stocks BP and Shell directly impacts investor decisions.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BP",
+"dir": "pos"
+},
+{
+"sym": "SHEL",
+"dir": "pos"
+}
+]
+},
+"9d269b19a427": {
+"relevant": false
+},
+"a081af8291d0": {
+"relevant": false
+},
+"1a78c34b43fe": {
+"relevant": false
+},
+"c17d54d8f735": {
+"relevant": false
+},
+"454701c7c810": {
+"relevant": false
+},
+"bf87a6b79dce": {
+"relevant": false
+},
+"5f061f1095b9": {
+"relevant": false
+},
+"d8373002f6f6": {
+"relevant": false
+},
+"dfa097def6b4": {
+"relevant": true,
+"why": "Changes to employment probation periods in response to UK labor law overhauls affect business operations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"995333ad44a9": {
+"relevant": false
+},
+"2433e60e7494": {
+"relevant": true,
+"why": "Investment analysis on BAE Systems forecasts share price performance relative to the wider FTSE 100.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BA",
+"dir": "pos"
+}
+]
+},
+"0cb0f88f13d7": {
+"relevant": false
+},
+"f1782079310d": {
+"relevant": false
+},
+"4cadc9a2ec87": {
+"relevant": true,
+"why": "Reduced Boxing Day shopper footfall negatively impacts UK retail sales and consumer discretionary sector performance.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"36fd66c3c710": {
+"relevant": false
+},
+"b187b94b6264": {
+"relevant": true,
+"why": "Macroeconomic projections of Britain surpassing Germany's economic output boost overall UK market sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"c0fc40301568": {
+"relevant": true,
+"why": "Analysis of the FTSE 100 composition affects investor perception of UK-listed multinational equities.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"3a0c5b185f11": {
+"relevant": false
+},
+"d0dd87597d68": {
+"relevant": true,
+"why": "Updates on UK GDP, energy prices, and Bank of England rates directly impact UK financial markets and monetary policy.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"a4176cb0ef60": {
+"relevant": true,
+"why": "Long-term outlooks for the FTSE 100 index influence investor strategy regarding UK equities.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"eba0ed3f014c": {
+"relevant": false
+},
+"efb2ee5ce389": {
+"relevant": false
+},
+"78d99c3e7e17": {
+"relevant": false
+},
+"063fa9b189e3": {
+"relevant": false
 }
 }
