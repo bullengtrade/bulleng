@@ -102383,5 +102383,306 @@
 "impact": "mixed",
 "sectors": [],
 "stocks": []
+},
+"a833dcb485e8": {
+"relevant": false
+},
+"dd295dee96da": {
+"relevant": true,
+"why": "A potential Minsky moment signals sudden economic collapse and systemic financial instability in the U.S.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"583b4bfcfe22": {
+"relevant": false
+},
+"01be94506b50": {
+"relevant": false
+},
+"e41e954f0614": {
+"relevant": true,
+"why": "Federal Reserve interest rate hikes increase borrowing costs and often weigh on equity markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLRE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"b9eea3d10bb4": {
+"relevant": false
+},
+"b01cc5a7d28b": {
+"relevant": false
+},
+"01765f8da4bc": {
+"relevant": false
+},
+"e842d74aa34e": {
+"relevant": false
+},
+"51d2c1d7c940": {
+"relevant": false
+},
+"b92c04e1a77b": {
+"relevant": false
+},
+"d6b52013e7f3": {
+"relevant": true,
+"why": "Strong U.S. economic growth in the third quarter signals economic resilience and supports broad corporate earnings.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"45df3133dfce": {
+"relevant": false
+},
+"5706a5db919d": {
+"relevant": true,
+"why": "Resilient consumer demand despite price increases boosts corporate profit margins across consumer-facing sectors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLY",
+"dir": "pos"
+},
+{
+"code": "XLP",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"88bc51097eb5": {
+"relevant": false
+},
+"133dfc8cfbc6": {
+"relevant": true,
+"why": "A highly bullish Wall Street price target highlights strong growth prospects for Nvidia's market valuation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+}
+]
+},
+"332522a075be": {
+"relevant": false
+},
+"1b7b3f25d78c": {
+"relevant": true,
+"why": "A rotation of hawkish Fed members out of voting roles signals potentially more dovish U.S. monetary policy.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLRE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b83b60b450f0": {
+"relevant": true,
+"why": "The S&P 500 starting the Santa Claus rally window higher signals positive market momentum for U.S. equities.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"dc5bf2197736": {
+"relevant": false
+},
+"b83e94432faf": {
+"relevant": false
+},
+"8fed3610463c": {
+"relevant": false
+},
+"ed218cb53b56": {
+"relevant": true,
+"why": "The S&P 500 recorded its strongest four-day rally since April 2025, reflecting solid market performance.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"c4bc0f4b3088": {
+"relevant": false
+},
+"a405d2662e00": {
+"relevant": false
+},
+"38dac2eb607c": {
+"relevant": true,
+"why": "Major U.S. stock benchmarks closed mixed, with gains in the Nasdaq offset by declines in the Dow Jones.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"96bc7b048b06": {
+"relevant": true,
+"why": "Berkshire Hathaway's CEO is increasing investment in a cyclical stock despite growing economic concerns.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BRK-B",
+"dir": "pos"
+}
+]
+},
+"3686e747620f": {
+"relevant": false
+},
+"685431688286": {
+"relevant": true,
+"why": "Weakness in the technology sector is weighing on overall market performance despite gains across other sectors.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"d0b85f6c6958": {
+"relevant": true,
+"why": "Coinbase highlighted Federal Reserve interest rates and security risks as key factors impacting Bitcoin price trends.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "COIN",
+"dir": "pos"
+}
+]
+},
+"cb10d87a57ea": {
+"relevant": true,
+"why": "A sharp 59% drop in the VIX indicates a significant reduction in U.S. equity market volatility.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"9272e89248c0": {
+"relevant": false
+},
+"1db659654959": {
+"relevant": false
+},
+"aeffed669ade": {
+"relevant": false
+},
+"45bd36e1c3d3": {
+"relevant": true,
+"why": "Asian equities traded mixed following statements expressing skepticism over U.S. semiconductor trade restrictions.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"3a6e1e08742b": {
+"relevant": false
+},
+"457bd0525a6b": {
+"relevant": true,
+"why": "Rocket Companies stock continues to gain momentum driven by its upcoming addition to the S&P 500.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "RKT",
+"dir": "pos"
+}
+]
+},
+"bcc4d07087c4": {
+"relevant": false
+},
+"f3537b9985ce": {
+"relevant": false
+},
+"b6b3cefb5cf3": {
+"relevant": false
+},
+"71d09018db65": {
+"relevant": false
+},
+"da3f56b2e3bf": {
+"relevant": false
+},
+"95c162ea1d75": {
+"relevant": true,
+"why": "The S&P 500 and tech stocks declined over OpenAI concerns ahead of key U.S. employment data.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ec355ad1b532": {
+"relevant": false
+},
+"90285ac50caa": {
+"relevant": false
+},
+"6b873310ecac": {
+"relevant": false
+},
+"c15fbe671251": {
+"relevant": false
+},
+"cd67c08ea323": {
+"relevant": false
+},
+"06b18621f33e": {
+"relevant": false
+},
+"b1e4df13bac3": {
+"relevant": false
 }
 }
