@@ -29389,5 +29389,137 @@
 "28391abd31c3": {
 "relevant": false,
 "v": 2
+},
+"6d8282522f37": {
+"relevant": false,
+"v": 2
+},
+"efd854befd2d": {
+"relevant": false,
+"v": 2
+},
+"850cc47bee54": {
+"relevant": false,
+"v": 2
+},
+"c1e8acf5513c": {
+"relevant": false,
+"v": 2
+},
+"81a01c9fc455": {
+"relevant": false,
+"v": 2
+},
+"4c58d68cc8f9": {
+"relevant": false,
+"v": 2
+},
+"d95a21d0b0bf": {
+"relevant": false,
+"v": 2
+},
+"1d477646baa5": {
+"relevant": false,
+"v": 2
+},
+"47fe5cdd9ccb": {
+"relevant": true,
+"v": 2,
+"why": "New consumer protection guidelines introducing free banking services could impact fee incomes and operational costs for commercial banks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"9b5730ce5d73": {
+"relevant": false,
+"v": 2
+},
+"66e97327b179": {
+"relevant": true,
+"v": 2,
+"why": "Central Bank guidelines on fee disclosure and pricing transparency may affect banking sector fee income structures.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"cafe29c5bad0": {
+"relevant": false,
+"v": 2
+},
+"1104be46a5e5": {
+"relevant": false,
+"v": 2
+},
+"ea4beffdff36": {
+"relevant": false,
+"v": 2
+},
+"78ab274ba301": {
+"relevant": false,
+"v": 2
+},
+"fc16bd97319a": {
+"relevant": false,
+"v": 2
+},
+"521b3f0c33bb": {
+"relevant": false,
+"v": 2
+},
+"bff843bea0d2": {
+"relevant": false,
+"v": 2
+},
+"61cfadbed859": {
+"relevant": false,
+"v": 2
+},
+"9eef9b9b7e4d": {
+"relevant": true,
+"v": 2,
+"why": "Agricultural economic opportunities can influence trade potential and rural sector earnings.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FBT",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"2fdf74e27c51": {
+"relevant": false,
+"v": 2
+},
+"ad1dbf2e096b": {
+"relevant": true,
+"v": 2,
+"why": "Higher electricity tariffs increase operating costs for businesses and living expenses for consumers, affecting corporate earnings and inflation.",
+"impact": "neg",
+"sectors": [
+{
+"code": "UTI",
+"dir": "pos"
+},
+{
+"code": "FBT",
+"dir": "neg"
+},
+{
+"code": "MAT",
+"dir": "neg"
+}
+],
+"stocks": []
 }
 }

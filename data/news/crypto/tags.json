@@ -146385,5 +146385,739 @@
 "dir": "pos"
 }
 ]
+},
+"749bf6604211": {
+"relevant": false
+},
+"b7d0c2b9b2f3": {
+"relevant": false
+},
+"637dd178a5f5": {
+"relevant": false
+},
+"ce93d5f98cbe": {
+"relevant": true,
+"why": "Ukraine signed a cryptocurrency law into effect as Bitcoin recovered to the $50,000 price level.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"e744e6c457d3": {
+"relevant": true,
+"why": "Bitcoin experienced a steep price decline of nearly 50%, slowing broader crypto market momentum.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"d258731cb073": {
+"relevant": true,
+"why": "Bitcoin's hashrate fell significantly as miners shut down operations amid declining profitability.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"2ee03a27f0da": {
+"relevant": true,
+"why": "Global tax authorities will exchange crypto trading records to enforce compliance and reduce tax evasion.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"15c19d016d6e": {
+"relevant": true,
+"why": "Grayscale's Bitcoin ETF traded at a premium of over 2%, reflecting elevated demand during holiday trading.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"d6066d0a1e78": {
+"relevant": true,
+"why": "Ethereum and Dogecoin showed relative strength as Bitcoin suffered a 19% monthly decline.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+},
+{
+"code": "meme-token",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "DOGE",
+"dir": "pos"
+}
+]
+},
+"481bfa15a3fb": {
+"relevant": true,
+"why": "Analysts draw parallels between Bitcoin's drop toward $49,000 and previous market cycle lows.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"b8be26e21761": {
+"relevant": true,
+"why": "Russia exempted USDT sales from VAT while Japan expanded tax exemptions for crypto derivatives trading.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "USDT",
+"dir": "pos"
+}
+]
+},
+"f44e84f7c545": {
+"relevant": true,
+"why": "Hong Kong enacted new crypto reporting requirements while multiple DeFi projects ceased operations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "decentralized-finance-defi",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"3089916e97fc": {
+"relevant": true,
+"why": "XRP is facing severe selling pressure that could lead to its worst quarterly loss on record.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "neg"
+}
+]
+},
+"84afc260dc43": {
+"relevant": true,
+"why": "Bitcoin exhibited lower price volatility than tech stocks during parts of 2026.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a1c045724776": {
+"relevant": false
+},
+"765462987381": {
+"relevant": true,
+"why": "Bitcoin's mining difficulty decreased by 5.94%, reducing computational pressure on network miners.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"f20f3b5fab01": {
+"relevant": true,
+"why": "Bitcoin ETF fee structures may inadvertently trigger taxable capital gains for long-term fund holders.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"b6512b45cb41": {
+"relevant": true,
+"why": "BitMine bought 6,548 ETH while Ethereum validators face potential downtime costs from technical exits.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"1cb640cc400d": {
+"relevant": true,
+"why": "Bitcoin spot ETFs recorded $281.7 million in net inflows alongside corporate Bitcoin purchases.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"61b114ee8574": {
+"relevant": true,
+"why": "Solana users face network transfer delays while stablecoin issuers set aggressive growth targets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+},
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SOL",
+"dir": "neg"
+}
+]
+},
+"83e20fcc620a": {
+"relevant": false
+},
+"b9cea03e5bbc": {
+"relevant": true,
+"why": "Discusses government adoption of Bitcoin and associated economic costs, impacting institutional outlook.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"6adfd0978614": {
+"relevant": false
+},
+"6dc0186c6adf": {
+"relevant": true,
+"why": "Covers the state and economic viability of the Bitcoin mining sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"adf92f93a4a9": {
+"relevant": false
+},
+"1270ce366398": {
+"relevant": false
+},
+"6f7ae14dce08": {
+"relevant": true,
+"why": "Examines how record macroeconomic US M2 money supply growth could drive Bitcoin's price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"de1dec505013": {
+"relevant": true,
+"why": "Discusses tax implications and regulations for Bitcoin ETF holders.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"e4f63ca4e070": {
+"relevant": true,
+"why": "Reports on technical data backlog issues on OKX's X Layer network.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-2",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"5be4e84dd8ca": {
+"relevant": true,
+"why": "Starknet governance vote shows strong support to pay Bitcoin miners using STRK tokens.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-2",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "STRK",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"f768aa0eee74": {
+"relevant": false
+},
+"bdd46b16e235": {
+"relevant": true,
+"why": "Bearish macroeconomic outlook predicting further downturns across the broader cryptocurrency market.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"bf40a3c31eb8": {
+"relevant": true,
+"why": "Highlights Bitcoin's resilience and how ETFs structurally mitigate its market weaknesses.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8fe934fcc3d9": {
+"relevant": false
+},
+"f3932a5e1ba5": {
+"relevant": true,
+"why": "Market watch reports on price movements for Bitcoin, Ethereum, and Pieverse.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "PIEVERSE",
+"dir": "pos"
+}
+]
+},
+"fab062d0c7ee": {
+"relevant": true,
+"why": "Coinbase Bitcoin premium index remaining negative indicates prolonged weak US institutional demand.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"830589fcca2d": {
+"relevant": true,
+"why": "A massive whale swap from Bitcoin to Ethereum and subsequent staking creates bullish Ethereum momentum.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"05d0a3352854": {
+"relevant": true,
+"why": "Glassnode analysis highlights a critical technical threshold for Bitcoin's price to confirm a bullish reversal.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"96038b833006": {
+"relevant": true,
+"why": "Solana's founder shares macroeconomic interest rate expectations alongside a bullish projection for stablecoins.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+},
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SOL",
+"dir": "pos"
+}
+]
+},
+"22144dbb0d58": {
+"relevant": true,
+"why": "Large whale reallocation of almost $300 million from Bitcoin to Ethereum affects relative asset demand.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"d4ba6bdd4160": {
+"relevant": false
+},
+"2a251ef5dd7a": {
+"relevant": false
+},
+"4beea7e18cfc": {
+"relevant": false
+},
+"210aad50e503": {
+"relevant": true,
+"why": "Starknet voting to pay Bitcoin miners in STRK links layer-2 governance with major asset adoption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-2",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "STRK",
+"dir": "pos"
+}
+]
+},
+"775a8e41c366": {
+"relevant": true,
+"why": "Solana co-founder's macroeconomic outlook and stablecoin growth forecast directly impact crypto market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SOL",
+"dir": "pos"
+},
+{
+"sym": "USDC",
+"dir": "pos"
+},
+{
+"sym": "USDT",
+"dir": "pos"
+}
+]
+},
+"97811107c2d2": {
+"relevant": true,
+"why": "Diversification of Solana's stablecoin supply indicates broader ecosystem adoption and changing market dynamics.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SOL",
+"dir": "pos"
+},
+{
+"sym": "USDC",
+"dir": "pos"
+},
+{
+"sym": "USDT",
+"dir": "pos"
+}
+]
+},
+"d316dc1fa689": {
+"relevant": true,
+"why": "Regulatory friction in South Africa highlights compliance challenges for crypto firms operating regionally.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"0b3cb7ab7869": {
+"relevant": true,
+"why": "Solana co-founder's macroeconomic predictions and stablecoin growth forecasts influence market outlook.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SOL",
+"dir": "pos"
+}
+]
+},
+"6cec9f3ce40b": {
+"relevant": false
+},
+"bade65c63ad7": {
+"relevant": false
+},
+"a1e973b0be93": {
+"relevant": false
+},
+"247f251a7b92": {
+"relevant": false
+},
+"159d6a902149": {
+"relevant": true,
+"why": "Strategy's massive Bitcoin holdings report provides important institutional accumulation data for the market.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"7f112bded66e": {
+"relevant": false
+},
+"c5598f4a3853": {
+"relevant": false
+},
+"b3ab1ae01aa3": {
+"relevant": false
+},
+"b09f0712a023": {
+"relevant": true,
+"why": "Thailand's potential stablecoin regulatory easing involving Tether and Circle could boost local adoption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "USDT",
+"dir": "pos"
+},
+{
+"sym": "USDC",
+"dir": "pos"
+}
+]
+},
+"9c90427c2f5c": {
+"relevant": true,
+"why": "Changpeng Zhao warning about quantum and AI threats emphasizes the necessity for continuous Bitcoin network upgrades.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"bf22070c7428": {
+"relevant": true,
+"why": "Paribu's reported hack linked to advanced AI highlights ongoing security risks for crypto exchanges.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"793477daf7e3": {
+"relevant": true,
+"why": "Expansion of stablecoin business cards globally increases practical utility and payment integration.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
 }
 }
