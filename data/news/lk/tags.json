@@ -29084,5 +29084,310 @@
 "557b2426373e": {
 "relevant": false,
 "v": 2
+},
+"e872020e5fef": {
+"relevant": true,
+"v": 2,
+"why": "IMF reviews directly impact Sri Lanka's macroeconomic stability, foreign reserves, and sovereign debt negotiations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SAMP.N0000",
+"dir": "pos"
+},
+{
+"sym": "COMB.N0000",
+"dir": "pos"
+},
+{
+"sym": "HNB.N0000",
+"dir": "pos"
+}
+]
+},
+"380f62044505": {
+"relevant": false,
+"v": 2
+},
+"f43237fd4dd8": {
+"relevant": true,
+"v": 2,
+"why": "Cybersecurity developments in digital banking affect technology adoption costs and consumer trust in financial institutions.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "S&S",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "COMB.N0000",
+"dir": "pos"
+},
+{
+"sym": "HBS.N0000",
+"dir": "pos"
+}
+]
+},
+"ce8d2720a4a2": {
+"relevant": false,
+"v": 2
+},
+"c534c1eb9588": {
+"relevant": false,
+"v": 2
+},
+"f16b4b5ba87c": {
+"relevant": false,
+"v": 2
+},
+"05b504e1e0cb": {
+"relevant": false,
+"v": 2
+},
+"860883823a45": {
+"relevant": false,
+"v": 2
+},
+"e46beedf01e8": {
+"relevant": false,
+"v": 2
+},
+"92759836fd75": {
+"relevant": false,
+"v": 2
+},
+"8d72a2cb5fae": {
+"relevant": true,
+"v": 2,
+"why": "Cautious festive spending signals lower consumer demand, negatively impacting retail and FMCG company earnings.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RET",
+"dir": "neg"
+},
+{
+"code": "FSR",
+"dir": "neg"
+},
+{
+"code": "FBT",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "CARG.N0000",
+"dir": "neg"
+},
+{
+"sym": "SINS.N0000",
+"dir": "neg"
+},
+{
+"sym": "CCS.N0000",
+"dir": "neg"
+}
+]
+},
+"78929e51adb8": {
+"relevant": false,
+"v": 2
+},
+"f3df9c67e74b": {
+"relevant": true,
+"v": 2,
+"why": "New AI data center investments drive demand for commercial real estate, technology infrastructure, and utilities.",
+"impact": "pos",
+"sectors": [
+{
+"code": "RE",
+"dir": "pos"
+},
+{
+"code": "S&S",
+"dir": "pos"
+},
+{
+"code": "UTI",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "OSEA.N0000",
+"dir": "pos"
+},
+{
+"sym": "HBS.N0000",
+"dir": "pos"
+}
+]
+},
+"9d0719558ea5": {
+"relevant": true,
+"v": 2,
+"why": "Expansion of global hubs at Port City Colombo boosts foreign direct investment and commercial real estate demand.",
+"impact": "pos",
+"sectors": [
+{
+"code": "RE",
+"dir": "pos"
+},
+{
+"code": "CPS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "OSEA.N0000",
+"dir": "pos"
+}
+]
+},
+"5f71d54d56ed": {
+"relevant": false,
+"v": 2
+},
+"d1318a48e98f": {
+"relevant": false,
+"v": 2
+},
+"3c881d38a93d": {
+"relevant": false,
+"v": 2
+},
+"4a72ee3f537d": {
+"relevant": true,
+"v": 2,
+"why": "Infrastructure mega-projects like land bridges can significantly boost cross-border trade, construction, and economic activity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CG",
+"dir": "pos"
+},
+{
+"code": "TRP",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AEL.N0000",
+"dir": "pos"
+},
+{
+"sym": "BRWN.N0000",
+"dir": "pos"
+}
+]
+},
+"72ae7f1660a9": {
+"relevant": false,
+"v": 2
+},
+"2c0d89601fc5": {
+"relevant": true,
+"v": 2,
+"why": "Higher tourist arrival numbers directly increase foreign exchange earnings and boost revenues for hotel and leisure operators.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AHUN.N0000",
+"dir": "pos"
+},
+{
+"sym": "KHL.N0000",
+"dir": "pos"
+},
+{
+"sym": "GHLL.N0000",
+"dir": "pos"
+}
+]
+},
+"461d5a1fbd6d": {
+"relevant": true,
+"v": 2,
+"why": "Rupee depreciation affects import costs, inflation, and foreign debt servicing, impacting overall corporate earnings and macroeconomic stability.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+},
+{
+"code": "DF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"05480cdc76e3": {
+"relevant": false,
+"v": 2
+},
+"24e88009dedc": {
+"relevant": true,
+"v": 2,
+"why": "Bilateral infrastructure and energy projects boost foreign investment and development activity, positively impacting the construction and power sectors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTI",
+"dir": "pos"
+},
+{
+"code": "CG",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AEL.N0000",
+"dir": "pos"
+}
+]
+},
+"3fc85db83ee6": {
+"relevant": false,
+"v": 2
+},
+"328866daa8dc": {
+"relevant": false,
+"v": 2
+},
+"8ad35144bc0a": {
+"relevant": false,
+"v": 2
+},
+"28391abd31c3": {
+"relevant": false,
+"v": 2
 }
 }
