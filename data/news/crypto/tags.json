@@ -147770,5 +147770,679 @@
 "dir": "pos"
 }
 ]
+},
+"6a0ce4eb9d14": {
+"relevant": false
+},
+"04f36728d15c": {
+"relevant": false
+},
+"7b4ca8920d16": {
+"relevant": true,
+"why": "MicroStrategy pausing its Bitcoin buying removes a major source of institutional demand, negatively impacting market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"2b95c821e305": {
+"relevant": true,
+"why": "Geopolitical tensions trigger a broad risk-off sentiment causing major cryptocurrencies like Bitcoin and Ethereum to slide.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"12a7d4207b5a": {
+"relevant": true,
+"why": "Bitcoin and precious metals fall in perpetual markets ahead of Fed minutes release, signaling cautious market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"77a6422a3d72": {
+"relevant": true,
+"why": "Bitcoin prices fall as tech stocks are pressured by new US chip export restrictions.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"8ea57f0c6ba5": {
+"relevant": false
+},
+"6228cfe2ffbb": {
+"relevant": false
+},
+"b35911e28537": {
+"relevant": true,
+"why": "MUFG banks seeking stablecoin registration highlights expanding institutional and banking adoption of stablecoins.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"07623abb73de": {
+"relevant": true,
+"why": "Bitcoin drops below $50K driven by unprecedented annual outflows from spot Bitcoin ETFs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"2b7545aa173a": {
+"relevant": false
+},
+"306caa98e5c5": {
+"relevant": false
+},
+"ef51e2f331ee": {
+"relevant": false
+},
+"8ee14e1c76d3": {
+"relevant": false
+},
+"7362cc75a21c": {
+"relevant": false
+},
+"316bb49fde49": {
+"relevant": true,
+"why": "MicroStrategy pauses its Bitcoin purchases to repurchase preferred shares, dampening institutional buying pressure on Bitcoin.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"4766ac604312": {
+"relevant": false
+},
+"bdbb9d11e6c4": {
+"relevant": true,
+"why": "A significant drop in Ethereum staking accompanied by rising exchange balances signals potential selling pressure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"66c33152068a": {
+"relevant": true,
+"why": "An SEC proposal allowing crypto and tokenized assets into brokerage accounts could boost mainstream adoption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "real-world-assets-rwa",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1f9263f1d52a": {
+"relevant": false
+},
+"3f62d395a5d9": {
+"relevant": true,
+"why": "Aave governance approved up to $63 million to cover bad debt from an exploit, stabilizing the protocol.",
+"impact": "pos",
+"sectors": [
+{
+"code": "decentralized-finance-defi",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AAVE",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"63cae7a61d08": {
+"relevant": false
+},
+"7f9d10986727": {
+"relevant": true,
+"why": "Bitcoin struggles to maintain the key psychological $50,000 price level amid selling pressure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"7c3a145a637f": {
+"relevant": false
+},
+"97b083d76f3a": {
+"relevant": true,
+"why": "Ethena integrates Tether's USAT to back USDe, expanding its collateral framework.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+},
+{
+"code": "decentralized-finance-defi",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "USDE",
+"dir": "pos"
+},
+{
+"sym": "ENA",
+"dir": "pos"
+}
+]
+},
+"c3ec54be246b": {
+"relevant": true,
+"why": "A sharp drop in Ethereum staking and potential large inflows to Binance signal selling pressure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"f798210eac51": {
+"relevant": true,
+"why": "An SEC proposal aims to allow crypto, stablecoins, and tokenized assets into standard brokerage accounts.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+},
+{
+"code": "stablecoins",
+"dir": "pos"
+},
+{
+"code": "real-world-assets-rwa",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"29d820d563ed": {
+"relevant": true,
+"why": "A proposed SEC rule could integrate crypto and tokenized assets directly into mainstream brokerage accounts.",
+"impact": "pos",
+"sectors": [
+{
+"code": "real-world-assets-rwa",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c30e5f5ab4e9": {
+"relevant": false
+},
+"b1e1fdf3f291": {
+"relevant": false
+},
+"f0867248ef59": {
+"relevant": true,
+"why": "BitMine has paused its Ethereum purchases after hitting its target, reducing institutional buying pressure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"97e6c4ea1d93": {
+"relevant": true,
+"why": "Bitcoin is facing a second consecutive annual loss alongside broader market weakness.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"3be9fe06851a": {
+"relevant": true,
+"why": "Bitcoin on-chain metric shows persistence of extreme fear following a drop to $47,676.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"836061eeae6a": {
+"relevant": true,
+"why": "Ethereum L2 network HPP plans to shut down and migrate to Base, indicating layer-2 consolidation.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-2",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"fc08bc31f37f": {
+"relevant": false
+},
+"210ab424f206": {
+"relevant": false
+},
+"f5521282fe8a": {
+"relevant": false
+},
+"1990fd66672c": {
+"relevant": true,
+"why": "Uncertainty over whether Bitmine has concluded its Ethereum buying bid introduces potential negative pressure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"90a87e0cc754": {
+"relevant": false
+},
+"60ed6d3cbd48": {
+"relevant": true,
+"why": "Ethereum layer-2 network HPP is shutting down its mainnet to migrate to Base.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-2",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"5f900a4846ea": {
+"relevant": true,
+"why": "Reports Bitcoin's performance facing back-to-back annual losses alongside poor gold performance.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"17113ce2ef05": {
+"relevant": true,
+"why": "Corporate Bitcoin treasury holders shifting focus from buying to debt management reduces institutional buying pressure.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"cc251b6b8d6e": {
+"relevant": true,
+"why": "Highlights a major hack impacting Coinbase amidst a surge in crypto thefts, damaging market confidence.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"2bf434f225a7": {
+"relevant": true,
+"why": "Azerbaijan's parliament approving a ban on crypto payments introduces negative regulatory pressure on adoption.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"35ed387e563f": {
+"relevant": true,
+"why": "Compares performance trends between TRON and Ethereum in 2026.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "TRX",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"fa6ee854db4f": {
+"relevant": true,
+"why": "Mentions Bitcoin price falling and driving weakness across broader financial assets.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"15a47f552a94": {
+"relevant": true,
+"why": "Vietnam issues its first crypto exchange license, marking a step forward in regional market regulation.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"8986c1a465a4": {
+"relevant": true,
+"why": "Reports on Bitcoin extortion payments nearing $100M, highlighting criminal activity and illicit flows.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"1986e4290e39": {
+"relevant": true,
+"why": "Discusses potential bullish Santa Claus rally price action for Bitcoin.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"84f2b1119901": {
+"relevant": true,
+"why": "Discusses whether Bitcoin is experiencing a Santa Claus rally.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"129b80bbb54b": {
+"relevant": true,
+"why": "Significant drop in Bitcoin's mining difficulty impacts network economics and recovery expectations.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"dddf6cb79376": {
+"relevant": true,
+"why": "Bitcoin dropped below $49,000 as the broader crypto market lost over $43 billion.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"fe9aa554719e": {
+"relevant": true,
+"why": "Ethereum launched a new testnet to implement post-quantum signatures, advancing network security.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"0bc8753600c2": {
+"relevant": true,
+"why": "Bitcoin fell below $48,000 amid escalating geopolitical tensions involving US military actions.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"3d1ce2d14aea": {
+"relevant": true,
+"why": "Analyzes the market crash in Bitcoin and Ethereum during 2026 despite rising adoption.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"5e2b4cf6ae74": {
+"relevant": true,
+"why": "Nomura sells its crypto unit Laser Digital, reflecting shifts in institutional digital asset strategies.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"d7d357249ef7": {
+"relevant": true,
+"why": "SCEX receives the first crypto exchange license in Vietnam, promoting regulated market adoption.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"eca1d8463a57": {
+"relevant": true,
+"why": "Reports Bitcoin sliding following geopolitical strikes by the United States.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"ecf7870cc548": {
+"relevant": true,
+"why": "Technical analysis showing Bitcoin breaking below moving average levels amidst selling pressure.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"7fce055a098c": {
+"relevant": true,
+"why": "XRP drops 5.4% during a market risk-off sell-off affecting major cryptoassets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "neg"
+},
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
 }
 }

@@ -83442,5 +83442,348 @@
 },
 "a765f0470a13": {
 "relevant": false
+},
+"22f3219078eb": {
+"relevant": true,
+"why": "A significant population exodus from London poses potential economic and fiscal challenges for the UK's capital.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"871a49971c64": {
+"relevant": false
+},
+"ef0c4606da5b": {
+"relevant": true,
+"why": "Surging Chinese car imports into the UK increase competitive pressures within the domestic automotive and retail markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"fad330c571ae": {
+"relevant": true,
+"why": "Covers global macro events impacting the FTSE 100 reopening.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"f1e631b0613d": {
+"relevant": false
+},
+"3e78e1b08cf6": {
+"relevant": true,
+"why": "The imminent collapse of UK discount retailer Poundstretcher puts thousands of domestic jobs at risk.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"7186fa65c9ff": {
+"relevant": false
+},
+"6691e4d2dfdc": {
+"relevant": false
+},
+"ad9259000174": {
+"relevant": false
+},
+"9392408f86bf": {
+"relevant": true,
+"why": "Reports on stock movements among major FTSE 100 companies Computacenter and Fresnillo.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+},
+{
+"code": "BM",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "CCC",
+"dir": "pos"
+},
+{
+"sym": "FRES",
+"dir": "neg"
+}
+]
+},
+"9558e8a55d64": {
+"relevant": true,
+"why": "Analyzes the performance of companies across the UK's benchmark FTSE 100 index.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"ecdba45285e4": {
+"relevant": false
+},
+"194986a68e38": {
+"relevant": true,
+"why": "UK retailer Poundstretcher faces potential collapse, threatening domestic jobs and retail stability.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"d7ecdecee8d7": {
+"relevant": true,
+"why": "Bayer resumes its early-access cancer drug program for UK patients, affecting the UK healthcare sector.",
+"impact": "pos",
+"sectors": [
+{
+"code": "HC",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c24706fd76f1": {
+"relevant": false
+},
+"5ab59cc6ac86": {
+"relevant": true,
+"why": "Highlights interest payment practices among CFD brokers affecting UK financial clients.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"74b1be71723b": {
+"relevant": false
+},
+"b65ce28cce0c": {
+"relevant": false
+},
+"ecebecef0cfb": {
+"relevant": false
+},
+"1c12f95a1219": {
+"relevant": false
+},
+"844599bf7aa0": {
+"relevant": true,
+"why": "Missing housebuilding targets directly impacts UK housebuilders and the broader real estate sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RE",
+"dir": "neg"
+},
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTRW",
+"dir": "neg"
+}
+]
+},
+"54e1819d9cb0": {
+"relevant": true,
+"why": "Government investment decisions in the UK steel industry affect the basic materials and industrial sectors.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+},
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8aeff3f89333": {
+"relevant": false
+},
+"b573d8670c34": {
+"relevant": false
+},
+"5a70ef03622e": {
+"relevant": false
+},
+"5c87b4c2d5ac": {
+"relevant": true,
+"why": "Covers share price movement and regulatory drivers for FTSE 100 constituent M&G.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MNG",
+"dir": "pos"
+}
+]
+},
+"e27c64f6cf18": {
+"relevant": false
+},
+"f33da533bd76": {
+"relevant": false
+},
+"71eb5bc14327": {
+"relevant": false
+},
+"dbb818976bab": {
+"relevant": true,
+"why": "Reports on the market performance of UK-listed FTSE 250 telecommunications company Gamma Communications.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TELE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"dc29df7dd277": {
+"relevant": false
+},
+"353f52e69fde": {
+"relevant": false
+},
+"a01ead209612": {
+"relevant": false
+},
+"e67fd8d67048": {
+"relevant": false
+},
+"1237a4786aec": {
+"relevant": false
+},
+"bb27b19a408b": {
+"relevant": false
+},
+"4f4c7ce7d0cb": {
+"relevant": false
+},
+"16e6ddd56414": {
+"relevant": false
+},
+"4caa9ab2b072": {
+"relevant": false
+},
+"6d053ef253e5": {
+"relevant": true,
+"why": "A cyber-attack affecting thousands of customers creates operational and reputational risk for Vodafone.",
+"impact": "neg",
+"sectors": [
+{
+"code": "TELE",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "VOD",
+"dir": "neg"
+}
+]
+},
+"3ec0f98ffaad": {
+"relevant": false
+},
+"dccc21e018fb": {
+"relevant": false
+},
+"28c603a3c063": {
+"relevant": true,
+"why": "Barclays is highlighted with potential substantial upside, which may influence investor sentiment and trading in its shares.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BARC",
+"dir": "pos"
+}
+]
+},
+"0c8950e93c30": {
+"relevant": false
+},
+"ad6daae6f512": {
+"relevant": false
+},
+"f10fe50c3e23": {
+"relevant": false
+},
+"8f8a5ec31fa8": {
+"relevant": false
+},
+"541e0b7357cc": {
+"relevant": true,
+"why": "Positive retail investor coverage citing NatWest's attractive valuation and high dividend yield can support sentiment in its shares.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NWG",
+"dir": "pos"
+}
+]
+},
+"e0f7b0ae7688": {
+"relevant": false
+},
+"32476c81b0f5": {
+"relevant": false
+},
+"b66012820415": {
+"relevant": false
+},
+"c85654a969eb": {
+"relevant": false
+},
+"618f7c7ff230": {
+"relevant": true,
+"why": "Discussion of UK real-terms pay cuts reflects ongoing pressure on consumer finances and the broader macroeconomic climate.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
 }
 }

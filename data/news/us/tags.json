@@ -104046,5 +104046,332 @@
 },
 "0a65ddb66777": {
 "relevant": false
+},
+"b2a526e14e1a": {
+"relevant": true,
+"why": "Inclusion in the S&P 500 index typically increases institutional demand for a company's shares.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "FLEX",
+"dir": "pos"
+}
+]
+},
+"46a44bc2f670": {
+"relevant": true,
+"why": "Reports on U.S. index futures holding key levels amid semiconductor sector weakness.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"c6e572065500": {
+"relevant": true,
+"why": "Addition to the S&P 500 index drives index-tracking fund inflows into Flex.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "FLEX",
+"dir": "pos"
+}
+]
+},
+"f5091d4e03b9": {
+"relevant": false
+},
+"9c613e5e69d6": {
+"relevant": false
+},
+"b308c4277381": {
+"relevant": true,
+"why": "Discusses broader market pressure affecting U.S. stock indices as the new year begins.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"77fbd1c6a611": {
+"relevant": true,
+"why": "Broad U.S. market decline driven by geopolitical events and tech sector losses.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"5eeb6f0dbd85": {
+"relevant": false
+},
+"76e1afbe6c80": {
+"relevant": true,
+"why": "Geopolitical disruption forces airline cancellations and rerouting, creating operational headwinds.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLI",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"61ca2369c9a9": {
+"relevant": true,
+"why": "Major U.S. stock indices fell as geopolitical strikes dampened investor risk appetite.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"fb0e3f5b62e6": {
+"relevant": true,
+"why": "Debate over U.S. interest rate policy significantly impacts broader market valuations and borrowing costs.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1e61e8a31138": {
+"relevant": false
+},
+"31459764af62": {
+"relevant": false
+},
+"6f5b5cc770ec": {
+"relevant": false
+},
+"f2a07f84e8f9": {
+"relevant": true,
+"why": "Wall Street indices closed lower following U.S. military strikes on Cuba.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"6b71715ebb6d": {
+"relevant": false
+},
+"2df206ddb196": {
+"relevant": false
+},
+"cba8b76ec59b": {
+"relevant": false
+},
+"ea79062e6412": {
+"relevant": false
+},
+"b52376c9009d": {
+"relevant": true,
+"why": "Oil futures decline directly influences energy sector revenues and equity valuations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"0d025501da51": {
+"relevant": false
+},
+"b3e43a5aad37": {
+"relevant": false
+},
+"a8b13265217f": {
+"relevant": false
+},
+"ebf49e6879fb": {
+"relevant": false
+},
+"2af1ebefa5f4": {
+"relevant": true,
+"why": "Reports on conditions and persistent price inflation in the U.S. housing market.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLRE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"bdbd9aa5556a": {
+"relevant": true,
+"why": "U.S. tech stocks fell in response to geopolitical strikes and new semiconductor legislation.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ddf7190dfe52": {
+"relevant": false
+},
+"135f5651e568": {
+"relevant": false
+},
+"f50cabd5e294": {
+"relevant": false
+},
+"4e047e80383e": {
+"relevant": false
+},
+"771a42c9caab": {
+"relevant": false
+},
+"ecd273ea6a6d": {
+"relevant": false
+},
+"68011e7061d8": {
+"relevant": false
+},
+"febd7a4b2240": {
+"relevant": false
+},
+"3951d349d438": {
+"relevant": false
+},
+"f03cf97362cf": {
+"relevant": false
+},
+"5edaf7f68d03": {
+"relevant": true,
+"why": "Attacks on the Federal Reserve threaten central bank independence and raise interest rate uncertainty.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"8857f95779ea": {
+"relevant": false
+},
+"8f9101d5ecda": {
+"relevant": true,
+"why": "Hostility toward the Federal Reserve raises political risk for U.S. monetary policy and financial institutions.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"7553041ad29c": {
+"relevant": false
+},
+"5ab60247eb59": {
+"relevant": false
+},
+"d2909717da3d": {
+"relevant": false
+},
+"a2687ff4e665": {
+"relevant": false
+},
+"a179859204e7": {
+"relevant": false
+},
+"a5887e220cfa": {
+"relevant": false
+},
+"f2ec39bd6b09": {
+"relevant": false
+},
+"b34830263af5": {
+"relevant": false
+},
+"04bd58c17f98": {
+"relevant": false
+},
+"67e69fa29b40": {
+"relevant": true,
+"why": "The FAA's flight ban over Cuban airspace forces commercial flight rerouting, raising operational costs for U.S. airlines.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLI",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"9977020855ca": {
+"relevant": false
+},
+"8b552d42890a": {
+"relevant": false
+},
+"176c8d24b387": {
+"relevant": false
+},
+"1be28afdd028": {
+"relevant": false
+},
+"fd4a1b955459": {
+"relevant": false
+},
+"1167b7107334": {
+"relevant": true,
+"why": "U.S. military strikes against Cuba disrupt travel operations, negatively affecting airline and cruise equities.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLI",
+"dir": "neg"
+},
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"adffd6318a75": {
+"relevant": false
+},
+"aa89760229a1": {
+"relevant": false
+},
+"fb0892c302d9": {
+"relevant": false
+},
+"b0c50bf033ba": {
+"relevant": false
+},
+"10a55a736f4f": {
+"relevant": true,
+"why": "U.S. military strikes on Cuba increase geopolitical instability, prompting a broad market downturn on Wall Street.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
 }
 }
