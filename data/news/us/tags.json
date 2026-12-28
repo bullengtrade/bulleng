@@ -103640,5 +103640,411 @@
 },
 "407ee24f4ed0": {
 "relevant": false
+},
+"1260257a03a6": {
+"relevant": false
+},
+"fe1d4116def1": {
+"relevant": true,
+"why": "Attacks on the Federal Reserve by political figures can significantly impact market sentiment and interest rate expectations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"49c8b9ac8d66": {
+"relevant": false
+},
+"2ce0e3ae2a80": {
+"relevant": true,
+"why": "Performance updates on major US equity indexes directly reflect market trends and investor sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"7a05ba1e2387": {
+"relevant": true,
+"why": "Global comparative stock market performance impacts US capital flows and investor sentiment.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"0b988c44e523": {
+"relevant": false
+},
+"3e2006dfd421": {
+"relevant": true,
+"why": "Movements in S&P 500 futures indicate broader US market direction and sentiment ahead of the trading session.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"2561062c2a24": {
+"relevant": true,
+"why": "Political pressure on the Federal Reserve regarding interest rate cuts directly influences monetary policy expectations and markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e79bed8eb08d": {
+"relevant": true,
+"why": "Technical analysis of S&P 500 futures can influence short-term trading behavior and market direction.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"c5b5fdee71df": {
+"relevant": false
+},
+"a2d1d130a196": {
+"relevant": true,
+"why": "Regulatory actions involving Nvidia AI chips impact major technology sector supply chains and market valuations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"a1c77c1d5c85": {
+"relevant": false
+},
+"19cf9fa72259": {
+"relevant": true,
+"why": "Geopolitical warnings linked to US chip legislation can heavily impact technology sector stocks and semiconductor trade.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"877020411a28": {
+"relevant": true,
+"why": "Attacks on the Federal Reserve by prominent political figures can shake confidence in US monetary institutions and markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"bfa52ddb6be3": {
+"relevant": true,
+"why": "Comments from political leaders targeting the Federal Reserve amid specific interest rate levels directly affect financial markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"71cca1b352ae": {
+"relevant": true,
+"why": "Pending US chip-export curbs directly threaten semiconductor revenues and Asian market performance.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"b0a6bc669979": {
+"relevant": true,
+"why": "Demands for rate cuts and attacks on the US central bank by political figures impact interest rate expectations and markets.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"85daade659a3": {
+"relevant": true,
+"why": "Criminal charges involving Nvidia chip customers relate directly to US export controls and major tech stock compliance.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"185810dfb426": {
+"relevant": true,
+"why": "Political rhetoric directed at the Federal Reserve can create uncertainty in US financial markets and monetary policy.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"ff55ea8f7999": {
+"relevant": true,
+"why": "Fresh attacks on the Federal Reserve by political leaders can alter investor sentiment regarding central bank independence.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"010e78186be0": {
+"relevant": false
+},
+"1a039fe271c0": {
+"relevant": false
+},
+"c0262849a9f3": {
+"relevant": true,
+"why": "US stock futures fell after new semiconductor export controls moved forward, directly impacting chipmakers like Intel.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "INTC",
+"dir": "neg"
+}
+]
+},
+"0c9be8640127": {
+"relevant": false
+},
+"b02ec5434c15": {
+"relevant": false
+},
+"b05929412c80": {
+"relevant": false
+},
+"9686e4a0f39f": {
+"relevant": false
+},
+"87fc7eb8473c": {
+"relevant": false
+},
+"a47e4ee4f8b8": {
+"relevant": false
+},
+"92646cb37459": {
+"relevant": false
+},
+"6f475fee746b": {
+"relevant": false
+},
+"bc0b87b82c69": {
+"relevant": false
+},
+"507fd295482a": {
+"relevant": false
+},
+"e8e554e2ae3f": {
+"relevant": false
+},
+"2f4082337f3b": {
+"relevant": true,
+"why": "The Federal Reserve reported record hedge fund leverage alongside high stock valuations, signaling potential financial system risk.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"57dad04b998b": {
+"relevant": true,
+"why": "Investors are awaiting upcoming Federal Reserve meeting minutes to gauge interest rate direction and market sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"526d3967a4a0": {
+"relevant": false
+},
+"6559293569c2": {
+"relevant": true,
+"why": "Escalating semiconductor trade tensions are weighing on Wall Street tech sentiment and stock futures.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"c84bdd8e34d4": {
+"relevant": false
+},
+"07ec662bbaf6": {
+"relevant": true,
+"why": "Declining crude oil prices in holiday trading impact revenue expectations for energy sector companies.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"0e0845cc2ba8": {
+"relevant": true,
+"why": "The S&P 500 performance comparisons to 2008 can directly impact market sentiment and U.S. share prices.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"aa5ea7b3f163": {
+"relevant": false
+},
+"f04dc093d1e8": {
+"relevant": false
+},
+"cf5fddf529e1": {
+"relevant": false
+},
+"024481fdc439": {
+"relevant": true,
+"why": "Export-control legislation affects U.S. international trade policy and the competitiveness of American corporations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"b019f677a213": {
+"relevant": false
+},
+"9e5b0ebafbda": {
+"relevant": true,
+"why": "AI encryption developments and security safeguards directly impact technology sector valuation and market confidence.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+},
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GOOGL",
+"dir": "pos"
+},
+{
+"sym": "GOOG",
+"dir": "pos"
+}
+]
+},
+"0aa58d4e9fea": {
+"relevant": false
+},
+"c79f30780fa8": {
+"relevant": true,
+"why": "Tracking major upcoming stock market catalysts directly informs U.S. investors and influences equity trading.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"90926a0818ec": {
+"relevant": true,
+"why": "Political attacks on the Federal Reserve affect interest rate expectations and financial market stability.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"a9d5e88eccd8": {
+"relevant": false
+},
+"798093bb8f5a": {
+"relevant": true,
+"why": "Market rebound discussions impact investor expectations and trading behavior across U.S. equities.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"6cf77512e41e": {
+"relevant": false
+},
+"134e451126ad": {
+"relevant": true,
+"why": "U.S. trade and economic policies reshape global business ties, impacting multinational corporate earnings.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"d897f9721d57": {
+"relevant": false
+},
+"6ea22a22eda5": {
+"relevant": false
+},
+"909e2fc0c843": {
+"relevant": true,
+"why": "Long-term S&P 500 return projections influence investor sentiment and equity valuations.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"47b35cd95f45": {
+"relevant": true,
+"why": "Future stock index forecasts directly affect equity market expectations and investor portfolio strategies.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"0a65ddb66777": {
+"relevant": false
 }
 }

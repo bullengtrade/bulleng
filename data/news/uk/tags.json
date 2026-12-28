@@ -83143,5 +83143,304 @@
 },
 "9aaddee1e0ed": {
 "relevant": false
+},
+"aeb52ccc5d21": {
+"relevant": true,
+"why": "Exchange rate forecasts impact UK currency markets and internationally exposed UK listed companies.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"73b113f07c9e": {
+"relevant": false
+},
+"dcb723fa6e65": {
+"relevant": true,
+"why": "Speculation on the performance of the UK's benchmark FTSE 100 index directly concerns UK market sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"c56312f2cd59": {
+"relevant": true,
+"why": "High dividend yields on major FTSE 100 stocks attract investor capital and affect UK equity valuations.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"3784f57a9ac1": {
+"relevant": false
+},
+"78c688536f07": {
+"relevant": true,
+"why": "Potential index inclusion moves trading volumes and institutional demand for specific UK shares.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"20825b97b29d": {
+"relevant": false
+},
+"cc0c645a1012": {
+"relevant": false
+},
+"7afd6d2c86a9": {
+"relevant": false
+},
+"f33249aefc33": {
+"relevant": true,
+"why": "M&A speculation can significantly drive share prices for targeted UK listed companies.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"fcd4533d834b": {
+"relevant": false
+},
+"b586c997ac8e": {
+"relevant": true,
+"why": "High UK government debt servicing costs affect fiscal policy, bond yields, and broader economic stability.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"498e8cefe70d": {
+"relevant": false
+},
+"4af015d30b29": {
+"relevant": false
+},
+"c139575066b8": {
+"relevant": true,
+"why": "Changes to HMRC tax rules directly impact the disposable income and compliance costs of UK taxpayers.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"12bd529fd21c": {
+"relevant": true,
+"why": "Bank of England monetary policy decisions are central to UK interest rates, inflation, and market valuations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"b7826af23e58": {
+"relevant": true,
+"why": "Policies affecting British startups influence domestic venture capital and the growth of the UK tech sector.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"0c22c2636011": {
+"relevant": true,
+"why": "Legal and operational threats to a major UK-listed mining company directly impact its share price.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BM",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "AAL",
+"dir": "neg"
+}
+]
+},
+"41157e87ca95": {
+"relevant": false
+},
+"6241d86cd86f": {
+"relevant": true,
+"why": "Structural pension issues in the UK threaten future consumer spending and macroeconomic stability.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"eddee7f5efe7": {
+"relevant": false
+},
+"0e7eae415ba2": {
+"relevant": false
+},
+"e20a3eec8322": {
+"relevant": false
+},
+"a55ff574cf75": {
+"relevant": false
+},
+"fa4c2c9122a9": {
+"relevant": true,
+"why": "Computacenter stock is trading at a discount following a significant run, directly affecting investor sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CCC",
+"dir": "pos"
+}
+]
+},
+"60a15af705f7": {
+"relevant": true,
+"why": "Lloyds Banking Group faces a share price slump with analysts forecasting a strong recovery.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LLOY",
+"dir": "pos"
+}
+]
+},
+"a968ea452f8a": {
+"relevant": true,
+"why": "Commentary on the UK's current economic standing compared to post-Brexit years can influence market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"658b220dd783": {
+"relevant": false
+},
+"f72792b24f03": {
+"relevant": true,
+"why": "Analysis highlights reasons why Lloyds shares could rise significantly and beat the FTSE 100.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LLOY",
+"dir": "pos"
+}
+]
+},
+"928367a2daa9": {
+"relevant": false
+},
+"b6de5786ddf5": {
+"relevant": true,
+"why": "Vodafone has suffered a cyber-attack affecting some customers, which can impact its stock value.",
+"impact": "neg",
+"sectors": [
+{
+"code": "TELE",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "VOD",
+"dir": "neg"
+}
+]
+},
+"446f507bb97f": {
+"relevant": false
+},
+"926ed74dad66": {
+"relevant": false
+},
+"51eb176ce080": {
+"relevant": false
+},
+"97e485335dd7": {
+"relevant": false
+},
+"8a6a371846b9": {
+"relevant": false
+},
+"0b645ef7920a": {
+"relevant": true,
+"why": "Vodafone experienced a Christmas cyber attack, posing potential reputational and operational risks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "TELE",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "VOD",
+"dir": "neg"
+}
+]
+},
+"cf39891981c2": {
+"relevant": true,
+"why": "Vodafone confirms customer information was accessed in a cyber-attack, which may affect investor confidence.",
+"impact": "neg",
+"sectors": [
+{
+"code": "TELE",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "VOD",
+"dir": "neg"
+}
+]
+},
+"ec9e89ab8b08": {
+"relevant": true,
+"why": "Bank of England interest rate forecasts directly impact UK monetary policy, borrowing costs, and market valuations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ddcef5366e50": {
+"relevant": false
+},
+"3f4b33df1b44": {
+"relevant": true,
+"why": "BAE Systems reports a record order backlog supporting future share price gains.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BA",
+"dir": "pos"
+}
+]
+},
+"5410bab8900d": {
+"relevant": false
+},
+"a765f0470a13": {
+"relevant": false
 }
 }
