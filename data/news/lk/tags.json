@@ -29937,5 +29937,188 @@
 }
 ],
 "stocks": []
+},
+"f00405df68e8": {
+"relevant": true,
+"v": 2,
+"why": "Solar power curtailments increase default risk on renewable energy loans, threatening banking sector asset quality and renewable energy revenues.",
+"impact": "neg",
+"sectors": [
+{
+"code": "BNK",
+"dir": "neg"
+},
+{
+"code": "UTI",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"0f22ccef29dd": {
+"relevant": true,
+"v": 2,
+"why": "Declining apparel exports negatively impact earnings of listed textile manufacturers and overall export revenue.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CDA",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "TJL.N0000",
+"dir": "neg"
+},
+{
+"sym": "MGT.N0000",
+"dir": "neg"
+}
+]
+},
+"db3cf4d2d848": {
+"relevant": true,
+"v": 2,
+"why": "Commercial Bank's dedicated trade counters enhance trade finance support, driving fee income and corporate banking business.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "COMB.N0000",
+"dir": "pos"
+}
+]
+},
+"f0e33fc6f664": {
+"relevant": true,
+"v": 2,
+"why": "German interest in energy, maritime, and tourism ties could boost foreign investment and arrivals in Sri Lanka.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+},
+{
+"code": "EGY",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"f21f8b33c3a0": {
+"relevant": true,
+"v": 2,
+"why": "Expanding Elephant House overseas increases revenue potential and market reach for Ceylon Cold Stores.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FBT",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CCS.N0000",
+"dir": "pos"
+}
+]
+},
+"8ec7625ba331": {
+"relevant": true,
+"v": 2,
+"why": "Higher stock prices signal positive investor sentiment across the Colombo Stock Exchange.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"02d4d84c9a65": {
+"relevant": true,
+"v": 2,
+"why": "Successful post-auction Treasury bill sales indicate robust market demand for government debt instruments.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"3b1937df7434": {
+"relevant": true,
+"v": 2,
+"why": "Cooling gold-backed lending slows overall credit expansion and revenue growth for non-bank finance companies.",
+"impact": "neg",
+"sectors": [
+{
+"code": "DF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"0957379a8255": {
+"relevant": true,
+"v": 2,
+"why": "A weaker rupee increases import costs while easing bond yields support lower borrowing costs for debt issuers.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"9f0fff90bb1b": {
+"relevant": true,
+"v": 2,
+"why": "Listing corporate debentures allows LB Finance to secure long-term capital to expand its lending operations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LFIN.N0000",
+"dir": "pos"
+}
+]
+},
+"6097ece3af53": {
+"relevant": false,
+"v": 2
+},
+"cf7af7b20c58": {
+"relevant": false,
+"v": 2
+},
+"1feed052a890": {
+"relevant": false,
+"v": 2
+},
+"1b138ab5c7d7": {
+"relevant": false,
+"v": 2
+},
+"2b101e22557d": {
+"relevant": true,
+"v": 2,
+"why": "Rupee weakness pressures import-heavy businesses while stable bond yields maintain interest rate clarity.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"0be8a90aa6b6": {
+"relevant": false,
+"v": 2
+},
+"230ff288287d": {
+"relevant": true,
+"v": 2,
+"why": "A decline in the main stock index reflects weakened investor confidence and broader valuation drops on the CSE.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
 }
 }

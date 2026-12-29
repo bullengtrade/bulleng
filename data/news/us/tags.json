@@ -104373,5 +104373,396 @@
 "impact": "neg",
 "sectors": [],
 "stocks": []
+},
+"2501da7051d2": {
+"relevant": true,
+"why": "Reports on U.S. stock index futures movement following losses on Wall Street.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"02a13b8401c3": {
+"relevant": false
+},
+"a2c3dc215ffe": {
+"relevant": false
+},
+"e58e878365ad": {
+"relevant": true,
+"why": "Mentions tracked memory chip companies MU and WDC relative to market performance.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "MU",
+"dir": "neg"
+},
+{
+"sym": "WDC",
+"dir": "neg"
+}
+]
+},
+"743a5304090f": {
+"relevant": true,
+"why": "U.S. stock index futures decline due to geopolitical tensions involving the U.S.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"52274f71a0d5": {
+"relevant": false
+},
+"42ecf781041d": {
+"relevant": false
+},
+"7d3064adf61f": {
+"relevant": false
+},
+"451f4c79ca1c": {
+"relevant": false
+},
+"403262a7127c": {
+"relevant": false
+},
+"214c3a1246cf": {
+"relevant": true,
+"why": "Geopolitical statements regarding the Strait of Hormuz impact global energy markets and trade routes.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b5a47e366634": {
+"relevant": false
+},
+"3909f5787bbf": {
+"relevant": false
+},
+"99acdbf25cd1": {
+"relevant": false
+},
+"8740ab0cde87": {
+"relevant": false
+},
+"26db2f8d3988": {
+"relevant": false
+},
+"19c85c1d9345": {
+"relevant": false
+},
+"364c38021fe6": {
+"relevant": true,
+"why": "Cautionary remarks by Microsoft's CEO temper market expectations around tech investments.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "MSFT",
+"dir": "neg"
+}
+]
+},
+"30b7519569c6": {
+"relevant": false
+},
+"697705ca0395": {
+"relevant": true,
+"why": "U.S. restrictions on semiconductor exports to China threaten trade relations and chipmaker revenues.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"f60b1db12232": {
+"relevant": false
+},
+"784b6329b241": {
+"relevant": false
+},
+"8659245d83d3": {
+"relevant": false
+},
+"ac3cf3af25cb": {
+"relevant": false
+},
+"27bb5194400d": {
+"relevant": false
+},
+"06f18d8a97cf": {
+"relevant": false
+},
+"5d541cb82a80": {
+"relevant": true,
+"why": "The U.S. removal of a major Chinese chipmaker from a defense blacklist impacts trade and semiconductor industry relations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"29450d9a679f": {
+"relevant": true,
+"why": "Reports on significant share price movements for a US-listed company and broader Wall Street sell-off.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"24a334e7345c": {
+"relevant": false
+},
+"baf8cfae1ba6": {
+"relevant": false
+},
+"307fc650d699": {
+"relevant": false
+},
+"e0245d6aac5b": {
+"relevant": true,
+"why": "Reports on overnight US stock futures movements amid geopolitical events.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"065578e1f736": {
+"relevant": false
+},
+"2786204c6cf9": {
+"relevant": false
+},
+"a64fd4a709c0": {
+"relevant": false
+},
+"1c43e2c4845c": {
+"relevant": false
+},
+"f0c1d0eea514": {
+"relevant": true,
+"why": "Wall Street indices fell due to geopolitical tensions dampening broader risk appetite.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"acd3820d1202": {
+"relevant": true,
+"why": "Index reshuffling involving a spinoff from Flex joining the S&P 500 affects investor demand and liquidity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "FLEX",
+"dir": "pos"
+}
+]
+},
+"58edf28c48a3": {
+"relevant": true,
+"why": "US stock futures fall due to geopolitical developments, affecting major tech and industrial companies.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLI",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BE",
+"dir": "neg"
+},
+{
+"sym": "NVDA",
+"dir": "neg"
+},
+{
+"sym": "AAPL",
+"dir": "neg"
+}
+]
+},
+"136fbc903833": {
+"relevant": true,
+"why": "Analysis discussing the market influence of major US semiconductor companies on the broader S&P 500.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "pos"
+},
+{
+"sym": "MU",
+"dir": "pos"
+}
+]
+},
+"c023810247e2": {
+"relevant": true,
+"why": "Wall Street finished lower amid a stronger dollar and commodity declines.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"f5ed6ab653fa": {
+"relevant": true,
+"why": "Trump's criticism of the Federal Reserve touches on central bank independence and monetary policy expectations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"4d466729ef1a": {
+"relevant": false
+},
+"86cd7da5b6be": {
+"relevant": false
+},
+"106feaa50919": {
+"relevant": false
+},
+"7744abec60ed": {
+"relevant": false
+},
+"67d2372272d9": {
+"relevant": true,
+"why": "Rising oil prices driven by geopolitical shipping risks impact energy markets and inflation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"3ccffc53c25a": {
+"relevant": true,
+"why": "Major U.S. stock indices closed lower.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"38d82ad0d35b": {
+"relevant": true,
+"why": "Dallas Fed manufacturing data shows accelerating activity, a key macroeconomic indicator.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLI",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4271c4b983ee": {
+"relevant": false
+},
+"6a8755ba921b": {
+"relevant": false
+},
+"6a525b95da30": {
+"relevant": false
+},
+"3a2217d6d59f": {
+"relevant": false
+},
+"d336fc89bc41": {
+"relevant": true,
+"why": "Reports on significant gap-down declines in major stocks including Moderna, Norwegian Cruise Line, and Coinbase.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLV",
+"dir": "neg"
+},
+{
+"code": "XLY",
+"dir": "neg"
+},
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "MRNA",
+"dir": "neg"
+},
+{
+"sym": "NCLH",
+"dir": "neg"
+},
+{
+"sym": "COIN",
+"dir": "neg"
+}
+]
+},
+"e10b7fb1c472": {
+"relevant": false
+},
+"e2999a47789b": {
+"relevant": false
+},
+"8ae7c5e9b678": {
+"relevant": true,
+"why": "U.S. stock markets declined following geopolitical military actions.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"46d584da374e": {
+"relevant": false
+},
+"2b2966270015": {
+"relevant": false
+},
+"5b37bb5bf95b": {
+"relevant": false
 }
 }
