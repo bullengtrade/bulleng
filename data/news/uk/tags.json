@@ -83987,5 +83987,467 @@
 },
 "df39af7c5c47": {
 "relevant": false
+},
+"4b142b03411b": {
+"relevant": true,
+"why": "HSBC shares declined, underperforming the broader FTSE 100 benchmark.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "HSBA",
+"dir": "neg"
+}
+]
+},
+"48438abaa06d": {
+"relevant": true,
+"why": "BP shares rose 2.6%, influencing European markets while airlines faced headwinds.",
+"impact": "pos",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BP",
+"dir": "pos"
+}
+]
+},
+"c46f72d8fbc6": {
+"relevant": true,
+"why": "The FTSE 100 extended its positive rally for a seventh consecutive session.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"6b04b16ee367": {
+"relevant": true,
+"why": "The FTSE 100 edged up slightly as momentum in oil prices cooled.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"d6d22489dd67": {
+"relevant": false
+},
+"c39a4a97645f": {
+"relevant": true,
+"why": "The FTSE 100 finished flat as gains in energy shares countered losses in defensive sectors.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"a44031c49a81": {
+"relevant": true,
+"why": "The UK's benchmark FTSE 100 index gained ground, continuing its winning run.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"f2c33c807d1c": {
+"relevant": false
+},
+"76036279994b": {
+"relevant": true,
+"why": "The FTSE 100 recorded modest gains as the post-holiday oil rally slowed.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"bf1aafa27d1f": {
+"relevant": false
+},
+"084d9a74da15": {
+"relevant": true,
+"why": "Discount retailer Poundstretcher is nearing administration, signaling distress in UK retail.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"8b7200f8c686": {
+"relevant": false
+},
+"f1857f728995": {
+"relevant": false
+},
+"54e62b03244c": {
+"relevant": true,
+"why": "BT Group's fibre rollout capital requirements pose concerns for its dividend-focused investors.",
+"impact": "neg",
+"sectors": [
+{
+"code": "TELE",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BT-A",
+"dir": "neg"
+}
+]
+},
+"8e8fea83617e": {
+"relevant": false
+},
+"3172870873e2": {
+"relevant": true,
+"why": "UK retailer Poundstretcher put administrators on notice, threatening 3,000 retail jobs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"dda94456d233": {
+"relevant": false
+},
+"98438f238b07": {
+"relevant": false
+},
+"655c99935a26": {
+"relevant": true,
+"why": "The FTSE 100 pared earlier gains as the rally in oil prices faded.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"e48c0f0714c1": {
+"relevant": true,
+"why": "A slowdown in UK EV charger rollouts impacts the electric vehicle infrastructure transition.",
+"impact": "neg",
+"sectors": [
+{
+"code": "INDU",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"4f5155c344b9": {
+"relevant": false
+},
+"98f28ea31438": {
+"relevant": false
+},
+"b528884774e1": {
+"relevant": false
+},
+"c40d2b23f504": {
+"relevant": false
+},
+"59892b57bc9c": {
+"relevant": true,
+"why": "WPP has been named the most-awarded group in global creative rankings, bolstering its industry standing.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "WPP",
+"dir": "pos"
+}
+]
+},
+"667d3cd43b17": {
+"relevant": false
+},
+"285d648ae5fc": {
+"relevant": false
+},
+"a98e8a3bf5a4": {
+"relevant": false
+},
+"24c247b48c30": {
+"relevant": false
+},
+"02fc6894b494": {
+"relevant": true,
+"why": "Gains in oil and gas stocks are lifting the UK's benchmark FTSE 100 index.",
+"impact": "pos",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"cee4f98cf742": {
+"relevant": false
+},
+"da1a4c45d5f3": {
+"relevant": false
+},
+"60c58518b56a": {
+"relevant": false
+},
+"9bac4dd6871f": {
+"relevant": true,
+"why": "Cirata has expanded its commercial agreement with Tesco and renewed its contract with NatWest.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+},
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "TSCO",
+"dir": "pos"
+},
+{
+"sym": "NWG",
+"dir": "pos"
+}
+]
+},
+"cd658b5eeb8a": {
+"relevant": false
+},
+"0166777fd5b2": {
+"relevant": false
+},
+"173f379b1c98": {
+"relevant": false
+},
+"7f5f756fd6d3": {
+"relevant": true,
+"why": "Rising US Treasury yields are checking UK market momentum, weighing on FTSE futures.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"694e0ff6943a": {
+"relevant": false
+},
+"450b77409a69": {
+"relevant": true,
+"why": "Strength across oil shares is driving gains in London's FTSE 100 index.",
+"impact": "pos",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4292b9fffcac": {
+"relevant": true,
+"why": "Energy stocks boost the FTSE 100 amid broader market movements following geopolitical events.",
+"impact": "pos",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"849f09c4da51": {
+"relevant": true,
+"why": "Great Britain's electricity system operator plans significant capital expenditure to ensure energy security.",
+"impact": "pos",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ead4123621fb": {
+"relevant": true,
+"why": "FTSE 100 constituent DCC reported first-half profit growth ahead of going private.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DCC",
+"dir": "pos"
+}
+]
+},
+"8bdb084bfa67": {
+"relevant": true,
+"why": "ICG reported higher fee earnings and closed its European flagship fund at a record size.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ICG",
+"dir": "pos"
+}
+]
+},
+"7615abe738eb": {
+"relevant": true,
+"why": "UK-listed Tate & Lyle raised its interim dividend following revenue growth.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"aec49743d48e": {
+"relevant": false
+},
+"0424d7cb9e42": {
+"relevant": true,
+"why": "The FTSE 100 index pared gains while trading near its yearly highs.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"bfb097582ef9": {
+"relevant": true,
+"why": "The pound remains near lows influenced by Bank of England interest rate expectations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"08180835d8cd": {
+"relevant": true,
+"why": "The FTSE 100 index approaches record highs alongside key currency and commodity movements.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"1aebd74cb370": {
+"relevant": true,
+"why": "London-listed Mkango's subsidiary signed agreements for its US magnet facility.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"141defc7df0f": {
+"relevant": false
+},
+"c9923f5fc179": {
+"relevant": true,
+"why": "Higher oil prices lifted BP shares, driving the FTSE 100 towards a one-year high.",
+"impact": "pos",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BP",
+"dir": "pos"
+}
+]
+},
+"2b4673eca55d": {
+"relevant": true,
+"why": "Oil stocks pushed the FTSE 100 higher in holiday trading.",
+"impact": "pos",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"00df6d6787db": {
+"relevant": false
+},
+"a5a7d9947c13": {
+"relevant": false
+},
+"b8a2fb08ef98": {
+"relevant": true,
+"why": "Intertek reported increased third-quarter revenue and reaffirmed its financial outlook.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ITRK",
+"dir": "pos"
+}
+]
+},
+"7fc88d0b4991": {
+"relevant": false
+},
+"1ea311923963": {
+"relevant": false
+},
+"88345dd945b1": {
+"relevant": true,
+"why": "Both the FTSE 100 and FTSE 250 indices advanced as London markets reopened after Christmas.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"f71934f65264": {
+"relevant": true,
+"why": "UK equity markets target further gains as the FTSE 100 opens the new year.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
 }
 }
