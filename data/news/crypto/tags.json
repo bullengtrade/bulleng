@@ -150444,5 +150444,719 @@
 "dir": "pos"
 }
 ]
+},
+"15cf6b18d0b2": {
+"relevant": true,
+"why": "New York updated its stablecoin rules in preparation for the federal GENIUS Act implementation.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6fd80d2b92b0": {
+"relevant": true,
+"why": "Seven financial firms are seeking stablecoin licenses ahead of the federal GENIUS Act deadline.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"b7fbef0eac2f": {
+"relevant": false
+},
+"85358f08f42d": {
+"relevant": true,
+"why": "A draft proposal maintains Bitcoin's existing Schnorr signature implementation option.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"ee0e7e536854": {
+"relevant": true,
+"why": "Cryptocurrency markets showed mixed performance as Bitcoin maintained its price above $48,000.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"b24578f67926": {
+"relevant": false
+},
+"565292773f06": {
+"relevant": true,
+"why": "Binance recorded a $1.9 billion net stablecoin inflow in December, indicating strong exchange liquidity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0cd23e2ac2c6": {
+"relevant": true,
+"why": "A Chinese regulatory proposal could restrict Bitcoin mining hardware manufacturing and sales.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"749cf0868521": {
+"relevant": true,
+"why": "Vietnam signed an agreement to establish regulatory oversight for its crypto market pilot.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"b4b3a8cc31ea": {
+"relevant": true,
+"why": "Zcash approached $1,000 following consecutive annual price gains despite broader market downturns.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ZEC",
+"dir": "pos"
+}
+]
+},
+"df073f7779e7": {
+"relevant": true,
+"why": "BlackRock highlighted crypto ETF trends alongside growth in real-world asset tokenization.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "real-world-assets-rwa",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0a122e01e7cf": {
+"relevant": true,
+"why": "New York revised its stablecoin regulations ahead of the upcoming GENIUS Act rollout.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"cde246f9596f": {
+"relevant": false
+},
+"c53815830733": {
+"relevant": false
+},
+"bec4b13dd7a1": {
+"relevant": true,
+"why": "Metaplanet is launching a Bitcoin-rewards card that can be repaid using a yen stablecoin.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+},
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"3e607aff3056": {
+"relevant": true,
+"why": "Bitcoin tested the $49,000 price level as investors prepared for the release of Fed meeting minutes.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"088446a4da3a": {
+"relevant": false
+},
+"4516c1c0f30b": {
+"relevant": false
+},
+"d80ff7e891d8": {
+"relevant": true,
+"why": "An Ethereum researcher warned that advances in AI could potentially compromise crypto wallet security.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+},
+{
+"code": "artificial-intelligence",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"70627240a1e3": {
+"relevant": true,
+"why": "Abraxas Capital withdrew $142 million worth of Bitcoin from Kraken and Binance exchanges.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"47a2d9a5b9ac": {
+"relevant": false
+},
+"e49c2d12cc9e": {
+"relevant": false
+},
+"4648e6b82205": {
+"relevant": false
+},
+"232fa9128e8f": {
+"relevant": true,
+"why": "Vitalik Buterin aims to accelerate quantum-resistant account development for Ethereum to enhance network security.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"472df7c3d124": {
+"relevant": false
+},
+"bfbd7929adb1": {
+"relevant": true,
+"why": "Bitcoin struggles below $50,000 as market technical patterns signal potential prolonged weakness.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"5e13a48c4c7d": {
+"relevant": true,
+"why": "Rapid growth in tokenized stocks highlights surging adoption of real-world assets on blockchain networks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "real-world-assets-rwa",
+"dir": "pos"
+},
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"5e2899e9a899": {
+"relevant": true,
+"why": "Historical cyclical analysis indicates Bitcoin may follow past market patterns following recent price action.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"43f6bcdf046b": {
+"relevant": true,
+"why": "Bittensor's co-founder committed to reimbursing affected users following a $39 million exploit.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "artificial-intelligence",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "TAO",
+"dir": "pos"
+}
+]
+},
+"c357aff1a701": {
+"relevant": true,
+"why": "Bitcoin faces potential consecutive annual declines, weighing heavily on broader crypto market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"9b72585af477": {
+"relevant": true,
+"why": "Sberbank launched a ruble-backed stablecoin on the Ethereum public blockchain, expanding institutional crypto adoption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+},
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"d5f9e31c8949": {
+"relevant": true,
+"why": "Capital rotation trends emerge among investors following a sharp drop in Bitcoin's price.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"fc36e3494ce1": {
+"relevant": true,
+"why": "CoinShares projects Bitcoin trading up to $90,000 driven by interest rate cuts and whale accumulation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"4638c41195ab": {
+"relevant": true,
+"why": "Bitcoin remains constrained below $50,000, signaling ongoing market stagnation.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"bcf9d4c52e59": {
+"relevant": true,
+"why": "A Bitcoin strategy ETF declared its semi-annual payout, reflecting ongoing fund management activity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"55f149ebd636": {
+"relevant": true,
+"why": "A market strategist suggests Bitcoin has formed a price bottom despite widespread market panic.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"6a1f89db7d92": {
+"relevant": true,
+"why": "Analysis compares market momentum across major crypto assets including Hyperliquid and Ethereum.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+},
+{
+"code": "decentralized-exchange",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HYPE",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"42740a5da0a5": {
+"relevant": true,
+"why": "Market infrastructure requirements may force Coinbase to update clearing operations for Bitcoin perpetual futures.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"3e0227a8d9c1": {
+"relevant": true,
+"why": "Seeking Alpha highlights an extreme sentiment washout for Bitcoin, which often precedes price stabilization.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"627e22ec1f80": {
+"relevant": true,
+"why": "Major institutional firms and crypto lenders outline long-term target price predictions for Bitcoin.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a3d33c0e0417": {
+"relevant": true,
+"why": "Binance Research reports that Bitcoin's traditional four-year market cycle dynamics lost momentum in 2026.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"a356a7b44c5a": {
+"relevant": true,
+"why": "New York regulators aligned state stablecoin rules with federal GENIUS Act requirements.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"56fd022315f2": {
+"relevant": false
+},
+"00574dc3df7b": {
+"relevant": true,
+"why": "21Shares is shutting down its Dogecoin, Ethereum, and Solana exchange-traded funds.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+},
+{
+"code": "meme-token",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "DOGE",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+},
+{
+"sym": "SOL",
+"dir": "neg"
+}
+]
+},
+"99bdb181b890": {
+"relevant": false
+},
+"3ec15bc9f530": {
+"relevant": false
+},
+"be6d7bcfe6c8": {
+"relevant": false
+},
+"d53c63cd048e": {
+"relevant": true,
+"why": "New York financial regulators announced state stablecoin rules meet standards set by the federal GENIUS Act.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c665bef249de": {
+"relevant": true,
+"why": "Implementation of the GENIUS Act introduces a $10 billion threshold for state stablecoin oversight.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1cd0de988bd8": {
+"relevant": true,
+"why": "World is removing its Orb verification devices from Argentina to pivot toward enterprise solutions.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "WLD",
+"dir": "neg"
+}
+]
+},
+"090c00ea4e97": {
+"relevant": true,
+"why": "Vitalik Buterin detailed major overhauls to Ethereum's EIP-8141 aimed at building quantum-safe wallets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"d3c2c29dc4ac": {
+"relevant": true,
+"why": "South Korean regulators blocked tech giant Naver from acquiring a major cryptocurrency exchange for $11 billion.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"771818250e4f": {
+"relevant": false
+},
+"ef8d3544e9cf": {
+"relevant": false
+},
+"b0f143ba0e63": {
+"relevant": false
+},
+"170775f0c7f7": {
+"relevant": true,
+"why": "Senators Elizabeth Warren and Sherrod Brown will lead Senate committees tasked with cryptocurrency regulatory oversight.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"6cde32321b79": {
+"relevant": false
+},
+"a6a8aed60eae": {
+"relevant": true,
+"why": "Bitcoin price struggles amid $1.7 billion in December outflows from crypto exchange-traded funds.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"9e68b6dea161": {
+"relevant": false
+},
+"6104eaba56a6": {
+"relevant": true,
+"why": "New York adopted new stablecoin regulations to ensure compliance with the GENIUS Act.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
 }
 }

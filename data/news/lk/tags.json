@@ -30325,5 +30325,209 @@
 "cc7dce382375": {
 "relevant": false,
 "v": 2
+},
+"928d95c92f31": {
+"relevant": false,
+"v": 2
+},
+"a0e94bf0b04d": {
+"relevant": false,
+"v": 2
+},
+"f7a8240bc8f1": {
+"relevant": false,
+"v": 2
+},
+"379020169b40": {
+"relevant": false,
+"v": 2
+},
+"517be5d422cb": {
+"relevant": false,
+"v": 2
+},
+"bee930cd3f71": {
+"relevant": false,
+"v": 2
+},
+"ec291205ab42": {
+"relevant": false,
+"v": 2
+},
+"14fea7b50a48": {
+"relevant": true,
+"v": 2,
+"why": "Under-execution of capital budget signals slow public spending and infrastructure rollout, weighing on economic recovery and construction demand.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CG",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"1385bdb7bde8": {
+"relevant": true,
+"v": 2,
+"why": "Lower Treasury bill yields reduce government borrowing costs and indicate easing interest rates, benefiting financial market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1e3a21053982": {
+"relevant": true,
+"v": 2,
+"why": "Gains in the ASPI reflect positive investor sentiment and rising equity valuations across the Colombo Stock Exchange.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"0c3464f37a09": {
+"relevant": false,
+"v": 2
+},
+"ef3a7f16519d": {
+"relevant": true,
+"v": 2,
+"why": "Oversubscription of the debenture issue strengthens Pan Asia Bank's capital buffer to support loan growth and future expansion.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "PABC.N0000",
+"dir": "pos"
+}
+]
+},
+"85efbcbc38f2": {
+"relevant": false,
+"v": 2
+},
+"9126d5003a30": {
+"relevant": true,
+"v": 2,
+"why": "Banning illegal pyramid schemes protects retail savings and encourages capital inflow into regulated financial institutions and banks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+},
+{
+"code": "DF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8110c548f25d": {
+"relevant": false,
+"v": 2
+},
+"a51be6d44b21": {
+"relevant": true,
+"v": 2,
+"why": "The appointment of an independent non-executive director enhances board oversight and corporate governance for Seylan Bank.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BNK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SEYB.N0000",
+"dir": "pos"
+}
+]
+},
+"eb088fcbfb1b": {
+"relevant": true,
+"v": 2,
+"why": "Raising equity capital through a rights issue improves Printcare's leverage position and provides liquidity for business growth.",
+"impact": "pos",
+"sectors": [
+{
+"code": "MAT",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CARE.N0000",
+"dir": "pos"
+}
+]
+},
+"fc1fc401572b": {
+"relevant": true,
+"v": 2,
+"why": "Increasing its equity stake allows Udapussellawa Plantations to consolidate ownership and streamline operational synergies in tea manufacturing.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FBT",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "UDPL.N0000",
+"dir": "pos"
+},
+{
+"sym": "TSML.N0000",
+"dir": "pos"
+}
+]
+},
+"7b1c6a72a510": {
+"relevant": false,
+"v": 2
+},
+"128e7e521f5d": {
+"relevant": false,
+"v": 2
+},
+"58f24479b6f2": {
+"relevant": false,
+"v": 2
+},
+"d8f39f76bd0b": {
+"relevant": false,
+"v": 2
+},
+"9565ae1d4eab": {
+"relevant": true,
+"v": 2,
+"why": "An asset tokenization platform expanding into Sri Lanka could facilitate new foreign investment into the local real estate market.",
+"impact": "pos",
+"sectors": [
+{
+"code": "RE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1162fbc87058": {
+"relevant": false,
+"v": 2
 }
 }
