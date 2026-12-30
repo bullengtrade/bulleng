@@ -105276,5 +105276,475 @@
 },
 "0acc7ec23164": {
 "relevant": false
+},
+"e74ee8388989": {
+"relevant": false
+},
+"1be189570850": {
+"relevant": false
+},
+"3fe6778f2314": {
+"relevant": false
+},
+"77f90db65574": {
+"relevant": true,
+"why": "U.S. stock indices declined as technology shares pulled back, impacting overall market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"5defcef4b457": {
+"relevant": false
+},
+"f3a7479e9d5f": {
+"relevant": true,
+"why": "Oracle is reportedly securing up to $15.7 billion from Broadcom to fund OpenAI chips, boosting both tech leaders.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ORCL",
+"dir": "pos"
+},
+{
+"sym": "AVGO",
+"dir": "pos"
+}
+]
+},
+"526d31986af5": {
+"relevant": true,
+"why": "U.S. stock index futures advanced as traders looked for buying opportunities in equities.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"0247dd1218ae": {
+"relevant": false
+},
+"7febd355e9db": {
+"relevant": false
+},
+"74f75ce73348": {
+"relevant": false
+},
+"41b50b8c6839": {
+"relevant": false
+},
+"883d921facab": {
+"relevant": false
+},
+"d9e57118f495": {
+"relevant": false
+},
+"62b0868923e4": {
+"relevant": false
+},
+"0af01e328fc4": {
+"relevant": true,
+"why": "Major technology giants are expanding capital expenditures on AI, set to outspend the rest of the S&P 500 combined.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"fad569498a28": {
+"relevant": false
+},
+"0af61fdd1d37": {
+"relevant": true,
+"why": "U.S. stock benchmarks faced pressure following a technology sell-off while investors await the Federal Reserve's meeting minutes.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"954e12d47210": {
+"relevant": false
+},
+"5c820c9f3651": {
+"relevant": true,
+"why": "U.S. stock futures rebounded overnight ahead of Federal Reserve minutes, driving interest in key technology stocks.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AAPL",
+"dir": "pos"
+},
+{
+"sym": "PANW",
+"dir": "pos"
+},
+{
+"sym": "FTNT",
+"dir": "pos"
+}
+]
+},
+"5dac6bc96871": {
+"relevant": false
+},
+"72d86a005b89": {
+"relevant": true,
+"why": "Oil market analysis directly impacts energy sector valuations and inflation expectations in the United States.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"43b15860817d": {
+"relevant": false
+},
+"10e5a3472f8b": {
+"relevant": true,
+"why": "Broader U.S. economic conditions and valuation risks directly influence overall stock market direction and share prices.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"d80fef003500": {
+"relevant": true,
+"why": "Discrepancies in inflation outlooks between consumers and Wall Street affect monetary policy expectations and market sentiment.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"34cdd130c6e6": {
+"relevant": false
+},
+"63b230636fab": {
+"relevant": false
+},
+"e16e8f90f815": {
+"relevant": true,
+"why": "Anticipation of Federal Reserve minutes sets monetary policy expectations that heavily drive U.S. equity markets.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"588617efec99": {
+"relevant": true,
+"why": "Technical chart patterns like death crosses on major U.S. indices can trigger institutional selling and move share prices.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"ff133b18b62c": {
+"relevant": true,
+"why": "A cyberattack on Alphabet's Google and related cybersecurity stock positioning directly affects major U.S. technology equities.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLC",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "GOOGL",
+"dir": "neg"
+},
+{
+"sym": "GOOG",
+"dir": "neg"
+}
+]
+},
+"c979fd2c9380": {
+"relevant": true,
+"why": "Major capital expenditures by Meta Platforms impact its financial outlook and broader communication services valuation.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "META",
+"dir": "pos"
+}
+]
+},
+"8cdd8b833dd4": {
+"relevant": true,
+"why": "Upcoming Federal Reserve minutes are a primary macro catalyst influencing interest rate expectations and U.S. stock prices.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"71592a3b1f0b": {
+"relevant": true,
+"why": "Rising bond yields and artificial intelligence sector concerns directly cause broader U.S. equity market declines.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"280165b5a8c9": {
+"relevant": false
+},
+"2d5230d8dcf6": {
+"relevant": true,
+"why": "Wall Street yield pressure directly spills over into international market sentiment and broader equity pricing.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"b5fc0c179918": {
+"relevant": false
+},
+"d46f34fa4f06": {
+"relevant": true,
+"why": "Box office milestones for the Walt Disney Company directly impact its revenue outlook and share price performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DIS",
+"dir": "pos"
+}
+]
+},
+"af19d704e054": {
+"relevant": true,
+"why": "Historical market breadth signals for the S&P 500 influence investor expectations and near-term equity movements.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"309e5d00000a": {
+"relevant": true,
+"why": "Technical indicator analysis of the S&P 500 dictates trading strategies and can move market sentiment.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"9f66f987eccc": {
+"relevant": false
+},
+"496277f47c19": {
+"relevant": true,
+"why": "International markets tracking Wall Street trends demonstrates how U.S. market direction drives global equity prices.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"a5c187bf97f6": {
+"relevant": false
+},
+"56a1068a4e50": {
+"relevant": false
+},
+"04f1ad4d97cb": {
+"relevant": true,
+"why": "A cyberattack targeting Google causes the S&P 500 and Nasdaq to drop significantly.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+},
+{
+"code": "XLC",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+},
+{
+"sym": "GOOG",
+"dir": "neg"
+},
+{
+"sym": "SBUX",
+"dir": "neg"
+},
+{
+"sym": "COIN",
+"dir": "neg"
+}
+]
+},
+"1a97f50c778f": {
+"relevant": false
+},
+"9a6964e230dd": {
+"relevant": true,
+"why": "Moderna wins a major patent appeal, directly affecting its legal standing and market valuation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLV",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MRNA",
+"dir": "pos"
+}
+]
+},
+"b6a1410485a5": {
+"relevant": false
+},
+"01ad47c64f45": {
+"relevant": false
+},
+"35d3bb571219": {
+"relevant": true,
+"why": "Rising Treasury yields causing S&P 500 futures to slip directly impacts overall market pricing and interest rate sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"cec5aac68a3e": {
+"relevant": false
+},
+"246740775bed": {
+"relevant": false
+},
+"52a36dc8225d": {
+"relevant": false
+},
+"12723cc11bcb": {
+"relevant": true,
+"why": "U.S. stocks fall in response to higher Treasury yields during a trading session.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"7bb4eb5627e2": {
+"relevant": false
+},
+"1c00cfdea330": {
+"relevant": true,
+"why": "Performance tracking of new S&P 500 index members provides direct insight into U.S. large-cap equity market trends.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"5efd1ef09556": {
+"relevant": false
+},
+"f9765e93313d": {
+"relevant": true,
+"why": "Technical sell signals and AI sector pullbacks can trigger broader market corrections on Wall Street.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"85a422a119d9": {
+"relevant": true,
+"why": "Wall Street closes lower due to a pullback in big tech shares, impacting broad market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"5d0111c3b794": {
+"relevant": true,
+"why": "Broader U.S. stock market indices close lower following weakness in large technology stocks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"f6d72d197163": {
+"relevant": true,
+"why": "Rising bond yields and a lower close on Wall Street directly reflect shifting macroeconomic conditions.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"6f40f77a6ef0": {
+"relevant": true,
+"why": "Rising Treasury yields and shifting risk sentiment impact broader U.S. financial markets and asset pricing.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+},
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
 }
 }

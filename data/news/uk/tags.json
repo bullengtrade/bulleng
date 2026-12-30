@@ -84449,5 +84449,578 @@
 "impact": "pos",
 "sectors": [],
 "stocks": []
+},
+"d4bb5a2a2e8d": {
+"relevant": true,
+"why": "The headline discusses the opening direction of the UK's FTSE 100 index, directly impacting market sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"cac733c24566": {
+"relevant": true,
+"why": "UK house price stagnation and inflation linked to geopolitical events directly impact the domestic economy and housing market.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"4f77382ef65a": {
+"relevant": true,
+"why": "FTSE 100 futures movement directly relates to UK market performance and investor expectations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"875135a5a6a3": {
+"relevant": true,
+"why": "Broad macroeconomic assessment of the UK economy's resilience affects overall market sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"3554a2b5db4e": {
+"relevant": true,
+"why": "BT's transition of landline users relates to major operational changes for a listed UK telecommunications company.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "TELE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BT-A",
+"dir": "pos"
+}
+]
+},
+"1d70cc9145da": {
+"relevant": true,
+"why": "London market early trading call provides direct outlook on the FTSE 100.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"346d24c64dcd": {
+"relevant": false
+},
+"bd053d14872e": {
+"relevant": true,
+"why": "Macroeconomic analysis of factors underpinning the UK economy directly relates to financial markets.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"416f3f1645a4": {
+"relevant": false
+},
+"384622aa1c44": {
+"relevant": false
+},
+"320969564566": {
+"relevant": false
+},
+"5a068e7fd25e": {
+"relevant": false
+},
+"40c054c30cde": {
+"relevant": false
+},
+"a929d9531339": {
+"relevant": true,
+"why": "Stock picks review and comparison against the FTSE 100 directly concerns UK equity investments.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"98e8f90054f6": {
+"relevant": false
+},
+"c14ec1db7919": {
+"relevant": true,
+"why": "FTSE 100 performance update detailing specific index movements and notable stock price changes for BP and Endeavour Mining.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+},
+{
+"code": "ENER",
+"dir": "pos"
+},
+{
+"code": "BM",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BP",
+"dir": "pos"
+},
+{
+"sym": "EDV",
+"dir": "neg"
+}
+]
+},
+"a78fe7424f54": {
+"relevant": true,
+"why": "Demographic shifts including potential population shrinkage affect long-term UK economic growth and labor markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"0791be98a9cb": {
+"relevant": false
+},
+"57346883ded7": {
+"relevant": false
+},
+"f776119a7e45": {
+"relevant": true,
+"why": "Analysis of rental yields and market shifts specifically concerning LondonMetric Property and the UK real estate sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "RE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LMP",
+"dir": "pos"
+}
+]
+},
+"412667b3b384": {
+"relevant": true,
+"why": "This article analyses Barratt Redrow's housing integration and reservation conversions, directly impacting UK real estate sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "RE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTRW",
+"dir": "pos"
+}
+]
+},
+"4894fd0a264c": {
+"relevant": true,
+"why": "The report evaluates Segro's urban logistics leasing trends and local supply-demand dynamics in the UK market.",
+"impact": "pos",
+"sectors": [
+{
+"code": "RE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SGRO",
+"dir": "pos"
+}
+]
+},
+"5027cbe99d8f": {
+"relevant": false
+},
+"776d1c96202b": {
+"relevant": false
+},
+"94aa84844048": {
+"relevant": true,
+"why": "This headline discusses Diploma's technical distribution demand and product availability on the FTSE 100.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "DPLM",
+"dir": "pos"
+}
+]
+},
+"e768f667bc05": {
+"relevant": true,
+"why": "Bunzl's order volumes and margin resilience are assessed, affecting its valuation on the London market.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BNZL",
+"dir": "pos"
+}
+]
+},
+"45220588eb91": {
+"relevant": true,
+"why": "Experian's credit bureau demand and consumer borrowing trends provide insight into financial sector health.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "EXPN",
+"dir": "pos"
+}
+]
+},
+"b1683c50a5be": {
+"relevant": true,
+"why": "Croda International's speciality chemical demand relies heavily on customer inventory cycle recovery.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CRDA",
+"dir": "pos"
+}
+]
+},
+"2381dbbbfe48": {
+"relevant": false
+},
+"036569a68504": {
+"relevant": true,
+"why": "The FTSE 100 closed higher on Christmas Eve with notable gains for Imperial Brands.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IMB",
+"dir": "pos"
+}
+]
+},
+"c62b805168e4": {
+"relevant": true,
+"why": "London Stock Exchange Group's financial subscriptions buffer transaction service cycles.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LSEG",
+"dir": "pos"
+}
+]
+},
+"757bb35756e3": {
+"relevant": true,
+"why": "Prudential's protection and savings demand in overseas regions dictates its group financial health.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "PRU",
+"dir": "pos"
+}
+]
+},
+"bc06b09dd29c": {
+"relevant": true,
+"why": "M&G's retirement products and asset manager flows directly impact capital allocation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MNG",
+"dir": "pos"
+}
+]
+},
+"d5b29718d15a": {
+"relevant": false
+},
+"e94dd0604ea2": {
+"relevant": true,
+"why": "Computacenter's enterprise technology projects bring procurement timing into session focus.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CCC",
+"dir": "pos"
+}
+]
+},
+"bc7ca36a6c23": {
+"relevant": true,
+"why": "Autotrader Group's dealer subscription retention is evaluated against used-car pricing.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AUTO",
+"dir": "pos"
+}
+]
+},
+"8983856c8c92": {
+"relevant": true,
+"why": "RELX's professional analytics contracts link data quality to customer retention.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "REL",
+"dir": "pos"
+}
+]
+},
+"1d98fb389ca2": {
+"relevant": true,
+"why": "Polar Capital Technology Trust transmits global technology valuations into London trading.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "PCT",
+"dir": "pos"
+}
+]
+},
+"17180a6886fa": {
+"relevant": true,
+"why": "Sage Group's accounting software subscription retention tests recurring revenue health.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SGE",
+"dir": "pos"
+}
+]
+},
+"3356c5569cc8": {
+"relevant": false
+},
+"302b10b7a7bb": {
+"relevant": false
+},
+"e4025d6b7e02": {
+"relevant": true,
+"why": "Experian delivered strong first-half financial results and announced a new share buyback program alongside an increased dividend.",
+"impact": "pos",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "EXPN",
+"dir": "pos"
+}
+]
+},
+"e423dabb90f7": {
+"relevant": true,
+"why": "OSB Group reported nine-month financial performance that met company management expectations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"a74d98f9837b": {
+"relevant": false
+},
+"4056eb0035c1": {
+"relevant": false
+},
+"79330fc9fd48": {
+"relevant": false
+},
+"001c05ab98e4": {
+"relevant": false
+},
+"cf6ffae30e47": {
+"relevant": false
+},
+"25dc77519e06": {
+"relevant": false
+},
+"874b70fec45b": {
+"relevant": false
+},
+"ecbabf2fceba": {
+"relevant": false
+},
+"c4259ccf2389": {
+"relevant": false
+},
+"d1c09b6aa1ad": {
+"relevant": true,
+"why": "Bloomsbury Publishing raised its dividend payout as it anticipates reaching record annual financial performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"5646f99c3c50": {
+"relevant": false
+},
+"503e3b3c962b": {
+"relevant": true,
+"why": "Alfa Financial Software updated its guidance to expect full-year profits slightly ahead of previous market expectations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ce6d4db9be6c": {
+"relevant": true,
+"why": "Foresight Environmental agreed to sell a biogas asset at a price valuation above its current book value.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"604675176833": {
+"relevant": true,
+"why": "The FTSE 100 surrendered early gains as rising benchmark Treasury yields pressured wider equity market sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"23838130bf0b": {
+"relevant": true,
+"why": "The FTSE 100 traded flat while energy shares gained following security incidents targeting oil tankers near Hormuz.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d497e57e12c7": {
+"relevant": true,
+"why": "Strong gains in energy sector shares helped push the FTSE 100 index higher during post-Christmas trading.",
+"impact": "pos",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4a9fffa36497": {
+"relevant": false
 }
 }

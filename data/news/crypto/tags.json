@@ -149782,5 +149782,667 @@
 },
 "fbf7bb0183f9": {
 "relevant": false
+},
+"2a42bb550217": {
+"relevant": true,
+"why": "Bitcoin exchange-traded funds recorded outflows, ending a major inflow streak and impacting sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"b304a8f56304": {
+"relevant": false
+},
+"ba79ae45184b": {
+"relevant": true,
+"why": "South Korea blocking a major crypto exchange takeover impacts market structure and regulatory environment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"0ff21dd72566": {
+"relevant": false
+},
+"cc5fe0d1fce0": {
+"relevant": true,
+"why": "Kazakhstan's energy deals with bitcoin miners directly affect mining economics and supply.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"32ff80540a41": {
+"relevant": false
+},
+"2f4b93e69c52": {
+"relevant": true,
+"why": "Bitcoin price stability alongside strong ETF inflows highlights institutional demand.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5fb6cae3336c": {
+"relevant": true,
+"why": "Rising Treasury yields and ETF outflows pressure bitcoin prices downward.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"8c051e883e6c": {
+"relevant": true,
+"why": "Anticipation of macroeconomic data releases from the Federal Reserve influences crypto market movement.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"9380590909d3": {
+"relevant": true,
+"why": "Comparison of Ethereum staking yields affects capital allocation and network economics.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"8d0ccaebc680": {
+"relevant": true,
+"why": "Regulatory intervention driven by stablecoin monopoly concerns impacts market structure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"bcd954dfd183": {
+"relevant": true,
+"why": "Regulatory blocking of a crypto exchange acquisition affects market operations.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"03294a0d0f3e": {
+"relevant": true,
+"why": "Firms seeking US stablecoin licenses ahead of regulatory deadlines highlight evolving stablecoin compliance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"5403480b0e85": {
+"relevant": true,
+"why": "Traditional banking adoption via issuing a ruble stablecoin on Ethereum boosts blockchain utility.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+},
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"922f35153576": {
+"relevant": true,
+"why": "Large hacker liquidations of TAO tokens create direct sell pressure on the asset.",
+"impact": "neg",
+"sectors": [
+{
+"code": "artificial-intelligence",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "TAO",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"7a0006a216a3": {
+"relevant": false
+},
+"aad126b0180c": {
+"relevant": true,
+"why": "Speculative claims regarding early Bitcoin ledgers link historical coin distributions to Satoshi Nakamoto.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8e924037b9a1": {
+"relevant": false
+},
+"70ac9f2c4abf": {
+"relevant": false
+},
+"ba35541c56b6": {
+"relevant": true,
+"why": "Regulatory and foreign exchange investigations into a major crypto exchange impact regional compliance and sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"c2a2cc56231d": {
+"relevant": true,
+"why": "Analysis of the factors influencing Bitcoin's current price levels directly impacts crypto market sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"a4f69b48b345": {
+"relevant": true,
+"why": "The closure of multiple cryptocurrency ETFs in the US affects institutional access and market liquidity.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+},
+{
+"sym": "SOL",
+"dir": "neg"
+},
+{
+"sym": "DOGE",
+"dir": "neg"
+}
+]
+},
+"88de273f7f19": {
+"relevant": true,
+"why": "VanEck's commentary on potential Bitcoin catalysts discusses factors that could drive future crypto prices.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"c0f730ebaf37": {
+"relevant": true,
+"why": "Market analysis of ongoing bear market trends for major crypto assets influences investor outlook.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "XRP",
+"dir": "neg"
+}
+]
+},
+"686cf155b6f5": {
+"relevant": true,
+"why": "Regulatory antitrust decisions impacting major crypto exchanges directly affect the regional crypto industry.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"06a6d8ed27eb": {
+"relevant": true,
+"why": "New estimates regarding Satoshi Nakamoto's massive Bitcoin holdings concern circulating supply perceptions.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0cd513cd21bc": {
+"relevant": false
+},
+"edaec286fd9f": {
+"relevant": true,
+"why": "New regulatory approaches to blockchain and finance in South Korea impact regional crypto market developments.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"d1d36a6f8c7e": {
+"relevant": true,
+"why": "Regulatory blocks on major corporate crypto acquisitions impact exchange operations and market confidence.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"5d6d54002d89": {
+"relevant": true,
+"why": "Asian trading session wrap up covers short-term price action and market movement for major cryptocurrencies.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"7bb9a3491b80": {
+"relevant": true,
+"why": "Reports on massive crypto theft highlight security challenges and potential regulatory crackdowns on exchanges.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"3c82f945bc0d": {
+"relevant": true,
+"why": "The termination of US crypto ETFs reduces institutional investment vehicles for major digital assets.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "DOGE",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+},
+{
+"sym": "SOL",
+"dir": "neg"
+}
+]
+},
+"c40843b74e77": {
+"relevant": true,
+"why": "Macro market performance and technical encryption concerns directly impact Bitcoin's market valuation.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"36981d69c121": {
+"relevant": true,
+"why": "Month-end market reviews explaining price divergences among digital assets provide relevant crypto market context.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "ZEC",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"33144ebf1ced": {
+"relevant": true,
+"why": "Macroeconomic shifts and specific asset price movements explain short-term fluctuations in crypto markets.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ZEC",
+"dir": "pos"
+}
+]
+},
+"5012a231cf40": {
+"relevant": true,
+"why": "Macroeconomic pressures and market reactions impact Bitcoin and privacy coin valuations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ZEC",
+"dir": "pos"
+}
+]
+},
+"3f13346bbc62": {
+"relevant": true,
+"why": "Technical analysis and price outlooks for leading cryptocurrencies help traders gauge market direction.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "XRP",
+"dir": "pos"
+}
+]
+},
+"b212573c08b6": {
+"relevant": true,
+"why": "Investigations into foundational Bitcoin holdings can influence perceptions of circulating supply and valuation.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"ca8ef850e162": {
+"relevant": true,
+"why": "Regulatory intervention blocking the acquisition of a major crypto exchange impacts industry structure and market access.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"adf4cd2e3b58": {
+"relevant": true,
+"why": "Long-term market adoption forecasts for Bitcoin address potential capital inflows and valuation growth.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8dc3f88437b5": {
+"relevant": true,
+"why": "Regulatory intervention in a major crypto exchange's corporate structure and stablecoin operations impacts market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"dbeef1c1238c": {
+"relevant": true,
+"why": "A significant financial loss due to an exploit at a major exchange directly impacts market confidence and security perceptions.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"f7d41edf5e77": {
+"relevant": true,
+"why": "Regulatory rejection of a merger involving a major exchange highlights risks regarding market dominance and stablecoin oversight.",
+"impact": "neg",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"fb35d1bbad55": {
+"relevant": true,
+"why": "Changes in the Coinbase premium reflect shifting demand patterns among US institutional and retail investors for Bitcoin.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0c22215f2d3f": {
+"relevant": true,
+"why": "Industry outlooks on infrastructure and trust-building are key drivers for long-term crypto market adoption and price stability.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"ddfde38587e0": {
+"relevant": false
+},
+"f7464f87d448": {
+"relevant": true,
+"why": "Analysis of liquidity trends and market participation is critical for understanding Bitcoin's short-term price action.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"3d033d8ed012": {
+"relevant": true,
+"why": "Bitcoin's price performance relative to key psychological support levels is a primary indicator for market sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"6f02406398d0": {
+"relevant": true,
+"why": "Regulatory scrutiny of AI-integrated crypto wallets impacts the development and adoption of automated blockchain agents.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"fffe88dc0309": {
+"relevant": true,
+"why": "Regulatory blocking of exchange-related acquisitions signals a tightening environment for crypto business expansion.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"9f5e21590ee0": {
+"relevant": true,
+"why": "The growth of Bitcoin ETF options and their competitive impact on traditional exchanges highlights institutional market evolution.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"58e006a15c9e": {
+"relevant": true,
+"why": "The launch of a licensed exchange in a new market increases accessibility and liquidity for digital assets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"795dbdbbbe21": {
+"relevant": true,
+"why": "Macroeconomic events like Fed meetings significantly influence crypto market volatility and investor sentiment.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "XRP",
+"dir": "pos"
+},
+{
+"sym": "DOGE",
+"dir": "pos"
+}
+]
+},
+"4180fad31678": {
+"relevant": false
+},
+"fd45f5af0642": {
+"relevant": true,
+"why": "Applications for stablecoin licenses from major financial institutions indicate significant progress in regulatory compliance and adoption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"720665d57e39": {
+"relevant": true,
+"why": "State-level accumulation of Bitcoin through mining operations is a bullish indicator for institutional and sovereign adoption.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a8dadab8f849": {
+"relevant": true,
+"why": "Technical analysis of Bitcoin price resistance levels provides actionable data for market participants.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"7d6f0f57e3af": {
+"relevant": true,
+"why": "Macroeconomic factors and regulatory fears are currently driving market sentiment and price pressure on Bitcoin.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"752c4140ca5d": {
+"relevant": true,
+"why": "Changes in institutional buying behavior and capital allocation strategies for Ethereum impact market liquidity.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"b0c700d7057d": {
+"relevant": true,
+"why": "Analysis of liquidity clusters and price targets helps traders understand potential volatility and support/resistance zones for Bitcoin.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
 }
 }
