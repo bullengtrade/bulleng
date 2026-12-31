@@ -151867,5 +151867,750 @@
 }
 ],
 "stocks": []
+},
+"43bee1647467": {
+"relevant": true,
+"why": "Barron's lists Bitcoin among potential underperforming assets for 2026, influencing market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"010f9f2e9e77": {
+"relevant": false
+},
+"0c5709f4362f": {
+"relevant": true,
+"why": "CryptoQuant projects Bitcoin reaching $99,000 by 2027 based on macroeconomic and technological factors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5da26cebfb21": {
+"relevant": true,
+"why": "New Russian tax legislation mandates crypto exchanges to withhold income tax starting in 2028.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"d8e62958a276": {
+"relevant": true,
+"why": "Russia passes a crypto tax law requiring exchanges to handle tax withholding starting in 2028.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"701ec9d50ae3": {
+"relevant": true,
+"why": "Bitcoin addresses potential quantum computing threats through planned network protocol upgrades.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"2a83f18f9d75": {
+"relevant": true,
+"why": "Ethereum developers remain undecided on technical upgrade plans affecting specific network validators.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"933400995a8a": {
+"relevant": true,
+"why": "Major crypto-related equities show divergent performance trends across the industry.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"873a478a9ff8": {
+"relevant": false
+},
+"81ee13bfca47": {
+"relevant": true,
+"why": "Bitcoin experiences a price retracement following a rally driven by quantum development news.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"b212d6152870": {
+"relevant": true,
+"why": "Crypto exploit losses escalated sharply to a record high of $10 billion in 2026.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"f1588cbcb86f": {
+"relevant": true,
+"why": "Upcoming validator structural changes on Ethereum put over 300,000 ETH at technical risk.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"b2d6a270f16e": {
+"relevant": true,
+"why": "US authorities begin dispersing $475 million in seized cryptocurrency to victims of terrorism.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"e5ad6f59d173": {
+"relevant": true,
+"why": "CryptoQuant forecasts Bitcoin could rally to $99,000 by 2027 depending on macroeconomic conditions.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"c906f7a05514": {
+"relevant": true,
+"why": "Bitcoin continues to pull back after gaining momentum from its quantum upgrade announcements.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"3b3efb58c76e": {
+"relevant": true,
+"why": "Concerns over advanced AI capabilities cracking cryptographic standards weigh on the crypto market.",
+"impact": "neg",
+"sectors": [
+{
+"code": "artificial-intelligence",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"f4e73f284c79": {
+"relevant": true,
+"why": "US government uses $475 million in seized Iranian cryptocurrency for victim compensation payments.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"507739324446": {
+"relevant": true,
+"why": "Ethereum Foundation achieves a technical breakthrough using AI to solve cryptographic benchmark problems.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+},
+{
+"code": "artificial-intelligence",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"215f02b610c6": {
+"relevant": true,
+"why": "Bitcoin surpassing $50,000 boosts corporate treasury value and related equities.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"e947b6f067b5": {
+"relevant": true,
+"why": "Upcoming US stablecoin regulations could impact XRP's integration into Ripple payment products.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "pos"
+}
+]
+},
+"9f121f9b3b1e": {
+"relevant": true,
+"why": "Bitcoin's steep drop threatens the critical $50,000 support level, directly impacting market sentiment and crypto prices.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"489ad1e58c7e": {
+"relevant": true,
+"why": "Ethereum on-chain activity stabilization and profit booking affect ETH price action.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"4ea1269cafe4": {
+"relevant": true,
+"why": "A surge in Bitcoin mining activity highlights network throughput and miner behavior.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"7ca4bc326cfc": {
+"relevant": true,
+"why": "A drop in CME Bitcoin futures open interest reflects shifting derivatives market positioning.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"e5c6cddcf096": {
+"relevant": true,
+"why": "Treasury firms swapping crypto tokens for data centers represents capital outflow from crypto markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"c85754c43d3e": {
+"relevant": true,
+"why": "High Bitcoin miner output indicates notable shifts in network block production rates.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"0dbed8e1ad00": {
+"relevant": false
+},
+"12efbefa33a8": {
+"relevant": true,
+"why": "Record crypto hacks and macroeconomic headwinds weigh heavily on Bitcoin valuation.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"21d3e86c7057": {
+"relevant": false
+},
+"4b175f0372ae": {
+"relevant": true,
+"why": "Bitcoin struggles around the $50,000 mark amid broader stock market declines.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"b0fab10005a5": {
+"relevant": false
+},
+"43ce112c36ea": {
+"relevant": false
+},
+"8a55f91c9406": {
+"relevant": true,
+"why": "Proposed changes to Bitcoin development standards can impact network governance and protocol upgrades.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"e8be8144bc2b": {
+"relevant": true,
+"why": "Discussions on quantum safety and lost Bitcoin touch on core protocol security and tokenomics.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"f471b9e2ee76": {
+"relevant": true,
+"why": "Divergence between rising Bitcoin prices and user adoption metrics questions long-term market health.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"f74139236282": {
+"relevant": true,
+"why": "A massive decline in Ethereum's real-world asset transfer market share signals shifting adoption trends.",
+"impact": "neg",
+"sectors": [
+{
+"code": "real-world-assets-rwa",
+"dir": "neg"
+},
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"aecf4e4048de": {
+"relevant": true,
+"why": "Lido releasing a post-quantum validator tool addresses future cryptographic security for Ethereum.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"9bde4215b8b6": {
+"relevant": true,
+"why": "Visa launching a stablecoin platform expands enterprise blockchain adoption and cross-border rails.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7422a1fc6d7d": {
+"relevant": true,
+"why": "Ethereum losing RWA market share highlights major shifts in protocol-level utility and adoption.",
+"impact": "neg",
+"sectors": [
+{
+"code": "real-world-assets-rwa",
+"dir": "neg"
+},
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"68f0a0acb581": {
+"relevant": true,
+"why": "Significant price declines for XRP and Solana compared to Bitcoin reflect divergence in ETF performance and market strength.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+},
+{
+"sym": "XRP",
+"dir": "neg"
+},
+{
+"sym": "SOL",
+"dir": "neg"
+}
+]
+},
+"7ee90b548b92": {
+"relevant": true,
+"why": "The article discusses tax implications for trading crypto, impacting market sentiment.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"f55b055df20c": {
+"relevant": true,
+"why": "A researcher warns of significant funds at risk in an Ethereum privacy protocol.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"e3d105714892": {
+"relevant": true,
+"why": "MicroStrategy stock gains as existential threats to cryptocurrencies potentially ease.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"ff4924b8ea36": {
+"relevant": true,
+"why": "Speculation on Bitcoin's long-term price level influences market expectations.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5ef3b9fd297f": {
+"relevant": true,
+"why": "A prominent critic dismisses viral recovery expectations for Bitcoin.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"ae6934d5d648": {
+"relevant": true,
+"why": "Lido releases a tool for post-quantum security preparations on Ethereum.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"548b6f1ccc7c": {
+"relevant": true,
+"why": "Bitcoin experiences relief after a difficult period.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"6c0da3a39fa4": {
+"relevant": true,
+"why": "A retrospective review of Bitcoin price predictions evaluates market accuracy.",
+"impact": "mixed",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"1ebc0310f539": {
+"relevant": true,
+"why": "Macroeconomic pressures and bond market drops negatively impact Bitcoin prices.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"24e3bc52b0de": {
+"relevant": true,
+"why": "New Hong Kong crypto tax reporting rules take effect, impacting compliance.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"7f180816f43a": {
+"relevant": true,
+"why": "An opinion piece discusses the maturation and stabilization of the crypto asset class.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"0d22ba7bf081": {
+"relevant": true,
+"why": "MicroStrategy stock surges as Bitcoin rebounds past key price levels.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"9d829eb832e9": {
+"relevant": true,
+"why": "Analyses of AI and quantum fears explain past downward pressure on Bitcoin.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"c920168094d0": {
+"relevant": true,
+"why": "A summary of major US regulatory advancements shapes the crypto compliance landscape.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"8eaf2065dd19": {
+"relevant": true,
+"why": "Reports on massive crypto heists, including exchange losses, highlight security risks.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"6cdfad3437b4": {
+"relevant": true,
+"why": "Regulatory delays in Poland drive crypto firms to relocate to Latvia.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"fed53dd6011c": {
+"relevant": true,
+"why": "Ethereum protocol updates deprecate specific validators as network upgrades proceed.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"f3cd253cd796": {
+"relevant": true,
+"why": "Surging crypto hack losses highlight ongoing security vulnerabilities in the ecosystem.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"fe9f6e868bf0": {
+"relevant": true,
+"why": "New York overhauls stablecoin and listing rules ahead of federal legislation.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7c90d2f28c4b": {
+"relevant": true,
+"why": "Technical analysis of Bitcoin's latest price rally offers insights for investors.",
+"impact": "pos",
+"sectors": [],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
 }
 }
