@@ -152612,5 +152612,559 @@
 "dir": "pos"
 }
 ]
+},
+"3c6a85bc769f": {
+"relevant": true,
+"why": "Brazil introduced a new crypto regulation imposing a 24-hour transfer hold, adding operational friction.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"b68458b701bd": {
+"relevant": false
+},
+"b2bb1a8fb50d": {
+"relevant": true,
+"why": "New crypto tax reporting regulations implemented across Hong Kong, Canada, and Singapore increase compliance burdens.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"251dc082fc2a": {
+"relevant": true,
+"why": "Bitcoin's 44% decline in 2026 highlights crypto winter pressures impacting market trading activity.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"b58478b4557c": {
+"relevant": true,
+"why": "Bitcoin derivative liquidations reaching $20 billion during a deep drawdown signal extreme market volatility.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"1bad7c954287": {
+"relevant": true,
+"why": "Fluctuations in the Coinbase Bitcoin price discount provide insights into changing US institutional spot demand.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"9ed9d8636b87": {
+"relevant": false
+},
+"4d850900b7e7": {
+"relevant": true,
+"why": "A persistent 100-day Bitcoin price discount on Coinbase highlights prolonged weakness in US institutional demand.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"1302148e57e3": {
+"relevant": true,
+"why": "Ghana's mandatory 70% cold storage requirement for crypto custodians aims to enhance custody security standards.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"f979843d12a6": {
+"relevant": false
+},
+"c5a4997f8c43": {
+"relevant": true,
+"why": "Asset manager Strive increased its Bitcoin holdings nearly fivefold in 2026, signaling strong corporate adoption.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"1439d343f139": {
+"relevant": true,
+"why": "Grayscale Ethereum Mini Trust logged $15.1 million in net outflows on December 31, reflecting weak institutional demand.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"009e930dc85f": {
+"relevant": false
+},
+"376c8ff04a96": {
+"relevant": false
+},
+"b09bc928674b": {
+"relevant": true,
+"why": "Brasil Bitcoin went offline following a security breach, raising operational risk concerns despite user safety promises.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"d5d8e12d3642": {
+"relevant": true,
+"why": "Strive expanding its Bitcoin treasury nearly sixfold in 2026 indicates sustained institutional accumulation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"6a8eb4c83128": {
+"relevant": true,
+"why": "Bitcoin closing two consecutive years in the red for the first time marks a historical market contraction.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"fffa0f21770a": {
+"relevant": false
+},
+"5a3551b55181": {
+"relevant": true,
+"why": "A crypto whale opening a $37.7 million long position on Ethereum signals strong bullish sentiment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"63a5ba84abf4": {
+"relevant": false
+},
+"9133de0d5aa9": {
+"relevant": true,
+"why": "Bitcoin experienced a price drop on the first day of the new year.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"c26f4144b93c": {
+"relevant": true,
+"why": "Ark Invest increased its holdings in major crypto-related company stocks, signaling institutional interest.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"394b76f37620": {
+"relevant": false
+},
+"d85715e2dccb": {
+"relevant": false
+},
+"81f26624f3d8": {
+"relevant": false
+},
+"6786e5e6027a": {
+"relevant": false
+},
+"0d5e0c2c3002": {
+"relevant": true,
+"why": "A end-of-year surge in crypto hacking highlights ongoing security risks across digital asset markets.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"e424e3bf6fc8": {
+"relevant": true,
+"why": "Ripple expanded its ecosystem with a banking charter, major corporate deal, and substantial stablecoin growth.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "pos"
+},
+{
+"sym": "RLUSD",
+"dir": "pos"
+}
+]
+},
+"e8d7f0666294": {
+"relevant": false
+},
+"149cb3522795": {
+"relevant": true,
+"why": "Bitcoin closed the year down over 43 percent, completing its first consecutive annual loss despite potential short-covering interest.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"17c01c0f36d5": {
+"relevant": true,
+"why": "Standard Chartered significantly reduced its Bitcoin price forecast following a steep 42 percent annual decline.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"99f467e152b5": {
+"relevant": true,
+"why": "Bitcoin's market capitalization relative to gold dropped below four percent amid persistent market weakness.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"aa803e6f2470": {
+"relevant": true,
+"why": "Bitcoin finished the year recording its second straight annual price loss.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"1618967114cd": {
+"relevant": false
+},
+"b37bb51a6b01": {
+"relevant": false
+},
+"56c16b7e0ca8": {
+"relevant": true,
+"why": "New York regulators eased stablecoin listing restrictions, lowering regulatory barriers for issuers.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"90a6cb87c667": {
+"relevant": false
+},
+"ff8640fcf358": {
+"relevant": true,
+"why": "Zcash achieved its highest daily closing price relative to Bitcoin since 2018.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ZEC",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"5b1022a08d57": {
+"relevant": false
+},
+"e1d9e104eb4d": {
+"relevant": false
+},
+"c496baef9f0d": {
+"relevant": false
+},
+"95e42b8e2539": {
+"relevant": true,
+"why": "High Bitcoin realized volatility indicates shifting market conditions that could impact investor sentiment and price action.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"558f6dfab57a": {
+"relevant": false
+},
+"67d2058e8194": {
+"relevant": false
+},
+"bdc5aef8fa2b": {
+"relevant": true,
+"why": "Ethereum validator credential updates affect network upgrades and staking mechanics, directly impacting ETH holders.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"14e69e073910": {
+"relevant": true,
+"why": "New white-label stablecoin payment offerings for banks expand stablecoin adoption in traditional financial systems.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"500417a5ce8d": {
+"relevant": true,
+"why": "Integrating stablecoin commerce into major wallets drives real-world utility and adoption for digital assets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+},
+{
+"code": "exchange-based-tokens",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BNB",
+"dir": "pos"
+}
+]
+},
+"d9cc01bf11a9": {
+"relevant": false
+},
+"ebfcad5106d4": {
+"relevant": true,
+"why": "Discussions on upgrading Bitcoin's security parameters address foundational blockchain development and protocol robustness.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"8e1095231725": {
+"relevant": true,
+"why": "A significant decline in crypto venture capital funding reflects broader macroeconomic constraints on crypto startup liquidity.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"45bd59481482": {
+"relevant": true,
+"why": "New state-level crypto regulations and scam prevention laws directly impact local market operations and compliance.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"7c794ffbd8d4": {
+"relevant": true,
+"why": "Venture capital funding metrics highlight capital availability trends within the broader crypto ecosystem.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"cf58613c51ae": {
+"relevant": false
+},
+"ad73cbc3bead": {
+"relevant": true,
+"why": "Market price drops below key psychological thresholds directly influence near-term crypto trading sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"90220107986c": {
+"relevant": true,
+"why": "Bitcoin's price dipping below $50,000 indicates negative market momentum affecting crypto valuations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"fc08140cc7b7": {
+"relevant": false
+},
+"9c51497eae07": {
+"relevant": false
+},
+"a4d9d9680471": {
+"relevant": false
+},
+"c3cd1f4e5d96": {
+"relevant": false
+},
+"342bc2d8e018": {
+"relevant": false
 }
 }

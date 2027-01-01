@@ -86315,5 +86315,670 @@
 },
 "ba9b70ea6ed7": {
 "relevant": false
+},
+"6a5fa8d8e06d": {
+"relevant": false
+},
+"73d63e132bcb": {
+"relevant": false
+},
+"6e8f6dc5f0d9": {
+"relevant": false
+},
+"6eaa9d972f3c": {
+"relevant": false
+},
+"f1b3026bd8a4": {
+"relevant": true,
+"why": "Optimistic economic forecasts for the UK in 2027 indicate potential recovery and growth for domestic markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"19fefbbcdc1c": {
+"relevant": false
+},
+"4044de46e581": {
+"relevant": false
+},
+"c2d02a819d88": {
+"relevant": false
+},
+"81514c69ce77": {
+"relevant": true,
+"why": "The FTSE 100 index recorded its best winning run since the 1980s despite market volatility.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"693bdfc29273": {
+"relevant": true,
+"why": "The FTSE 100 index closed the year up 10% despite global geopolitical conflicts and elevated interest rates.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"1af261ed620e": {
+"relevant": false
+},
+"149ce7286602": {
+"relevant": false
+},
+"622e57fca9db": {
+"relevant": true,
+"why": "Official figures indicate the UK economy grew by 0.5% over the three months following the Brexit referendum.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"a9594651d9a1": {
+"relevant": true,
+"why": "The FTSE 100 closed 2026 up over 10%, supported by a notable rise in mining firm Antofagasta.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ANTO",
+"dir": "pos"
+}
+]
+},
+"64d69a622a00": {
+"relevant": true,
+"why": "Computacenter shares strengthened on New Year's Eve as investors focused on corporate technology spending.",
+"impact": "pos",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CCC",
+"dir": "pos"
+}
+]
+},
+"4d3160e3aa03": {
+"relevant": true,
+"why": "Autotrader Group shares dipped at year-end as market focus centered on auto dealer listings.",
+"impact": "neg",
+"sectors": [
+{
+"code": "TECH",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "AUTO",
+"dir": "neg"
+}
+]
+},
+"2353975b3187": {
+"relevant": true,
+"why": "Sage Group shares are under observation as investors evaluate demand for business accounting software entering 2027.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SGE",
+"dir": "pos"
+}
+]
+},
+"16448f31382d": {
+"relevant": true,
+"why": "LondonMetric Property shares fell as investors scrutinised commercial real estate valuations, rental income, and balance sheet debt.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RE",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "LMP",
+"dir": "neg"
+}
+]
+},
+"9ef33fd1da90": {
+"relevant": true,
+"why": "Land Securities shares softened at year-end amid ongoing evaluation of property valuations and lease income.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RE",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "LAND",
+"dir": "neg"
+}
+]
+},
+"086a0d1b1132": {
+"relevant": true,
+"why": "SEGRO shares traded down on New Year's Eve as investors weighed industrial property valuations and debt levels.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RE",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "SGRO",
+"dir": "neg"
+}
+]
+},
+"a8c7bac120df": {
+"relevant": true,
+"why": "Balfour Beatty shares eased on the FTSE 100 as year-end trading focused on its major engineering contracts.",
+"impact": "neg",
+"sectors": [
+{
+"code": "INDU",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BBY",
+"dir": "neg"
+}
+]
+},
+"6604687bf36c": {
+"relevant": true,
+"why": "Barratt Redrow's year-end performance was highlighted by housing completions and corporate integration.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTRW",
+"dir": "pos"
+}
+]
+},
+"25c520e6930e": {
+"relevant": true,
+"why": "Spirax Group came under year-end focus regarding its core steam control and thermal systems businesses.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "SPX",
+"dir": "pos"
+}
+]
+},
+"c287273f760a": {
+"relevant": true,
+"why": "Shares of BT Group eased in year-end FTSE 100 trading amidst focus on its broadband fibre and mobile networks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "TELE",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BT-A",
+"dir": "neg"
+}
+]
+},
+"4f524741aec6": {
+"relevant": false
+},
+"fd4d9478ca5d": {
+"relevant": false
+},
+"b9dac5e3dc4b": {
+"relevant": true,
+"why": "Imperial Brands saw its shares firm up during the final shortened trading session of the year.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IMB",
+"dir": "pos"
+}
+]
+},
+"367773862546": {
+"relevant": true,
+"why": "Coca-Cola HBC was highlighted in year-end market commentary focusing on its beverage distribution operations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "CCH",
+"dir": "pos"
+}
+]
+},
+"cf6da58a4c54": {
+"relevant": true,
+"why": "InterContinental Hotels Group featured in year-end market commentary focused on its franchising and management business models.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "IHG",
+"dir": "pos"
+}
+]
+},
+"28e4db018097": {
+"relevant": true,
+"why": "A litigation settlement for Reckitt has reshaped market expectations regarding its capital allocation strategy.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CS",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "RKT",
+"dir": "pos"
+}
+]
+},
+"1be56b274e4b": {
+"relevant": true,
+"why": "Informa shares dipped during year-end trading on the FTSE 100 as investors reviewed its events and publishing operations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "INF",
+"dir": "neg"
+}
+]
+},
+"dba8e59083fd": {
+"relevant": true,
+"why": "WPP shares held steady on New Year's Eve amidst focus on advertising agency and marketing technology trends.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "WPP",
+"dir": "pos"
+}
+]
+},
+"b3959c5106ad": {
+"relevant": true,
+"why": "Vodafone Group's year-end market overview highlighted its telecommunications connectivity business across Europe and Africa.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "TELE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "VOD",
+"dir": "pos"
+}
+]
+},
+"5afbb55cd348": {
+"relevant": true,
+"why": "Airtel Africa's mobile data and financial services operations formed the core of its year-end performance review.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "TELE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AAF",
+"dir": "pos"
+}
+]
+},
+"bbea8df30073": {
+"relevant": true,
+"why": "The FTSE 100 index outperformed Wall Street, heading toward its sixth consecutive annual gain.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"53b85eaf1f27": {
+"relevant": true,
+"why": "Shares of Pearson inched higher on the FTSE 100 as the trading year drew to a close.",
+"impact": "pos",
+"sectors": [
+{
+"code": "CD",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "PSON",
+"dir": "pos"
+}
+]
+},
+"72a745d2cc38": {
+"relevant": true,
+"why": "Experian came under year-end focus regarding its credit information and decision analytics businesses.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "INDU",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "EXPN",
+"dir": "pos"
+}
+]
+},
+"98955f2201e4": {
+"relevant": true,
+"why": "RELX shares slipped in year-end FTSE 100 trading amidst review of its research information and analytics services.",
+"impact": "neg",
+"sectors": [
+{
+"code": "TECH",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "REL",
+"dir": "neg"
+}
+]
+},
+"ed5e91f6808c": {
+"relevant": true,
+"why": "3i Group was featured in year-end FTSE 100 commentary focusing on its private equity and infrastructure investments.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "III",
+"dir": "pos"
+}
+]
+},
+"61f94fa9f93c": {
+"relevant": true,
+"why": "Halma shares dipped on New Year's Eve as market coverage focused on its safety, healthcare, and environmental technology sectors.",
+"impact": "neg",
+"sectors": [
+{
+"code": "INDU",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "HLMA",
+"dir": "neg"
+}
+]
+},
+"2478da9d5cda": {
+"relevant": true,
+"why": "The FTSE 100 dipped overall despite gains in the basic materials sector.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"85c86a259f53": {
+"relevant": true,
+"why": "Copper tariffs sent mining stocks higher, supporting annual gains for the FTSE 100.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"c80359837123": {
+"relevant": true,
+"why": "The FTSE 100 is set for annual growth as miners surged on copper tariff news.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"28422a9ca780": {
+"relevant": true,
+"why": "Proposed copper tariffs boosted Antofagasta and Glencore, lifting the FTSE 100 toward record levels.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ANTO",
+"dir": "pos"
+},
+{
+"sym": "GLEN",
+"dir": "pos"
+}
+]
+},
+"9075668bf776": {
+"relevant": true,
+"why": "FTSE 100 futures rose slightly while surging oil prices threaten to increase inflationary pressures in the UK.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "ENER",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"afaa253a3f40": {
+"relevant": false
+},
+"f3bd2c8353be": {
+"relevant": true,
+"why": "UK household energy bills are projected to fall by just 1% in spring.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"7addb4560128": {
+"relevant": false
+},
+"ca00bb9564e2": {
+"relevant": false
+},
+"28cfb247d0ba": {
+"relevant": true,
+"why": "The UK housing market remains stagnant, creating challenges for homeowners attempting to sell.",
+"impact": "neg",
+"sectors": [
+{
+"code": "RE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"8f66330e3a9b": {
+"relevant": true,
+"why": "Surging copper prices following US tariff announcements pushed mining stocks higher, leading the FTSE 100.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"4ce842db9af9": {
+"relevant": true,
+"why": "The FTSE 100 opened higher as a rally in copper prices boosted mining companies.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"1691de7efff2": {
+"relevant": true,
+"why": "Copper tariffs announced by Trump sparked a rally in UK mining stocks and the FTSE 100.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0aeb5163df55": {
+"relevant": true,
+"why": "Copper mining shares rallied strongly, driving the FTSE 100 close to record highs.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"14d050330251": {
+"relevant": true,
+"why": "The Bank of England's rate hold has left experts uncertain about future UK mortgage rate trends.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"b6eeb2a535a5": {
+"relevant": false
+},
+"cd1f7ce2e139": {
+"relevant": true,
+"why": "The FTSE 100 opened mixed during the final trading session of 2026.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"97218f9f1afc": {
+"relevant": true,
+"why": "The FTSE 100 is heading for a 10% annual gain, marking six consecutive years of growth.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"864ac82d66a4": {
+"relevant": true,
+"why": "The FTSE 100 is on course for a 10% gain in 2026, outperforming global markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"3c80b53a462f": {
+"relevant": false
 }
 }
