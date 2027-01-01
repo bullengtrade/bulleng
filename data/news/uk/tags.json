@@ -86980,5 +86980,401 @@
 },
 "3c80b53a462f": {
 "relevant": false
+},
+"8d89e851c12a": {
+"relevant": true,
+"why": "The headline reports on the annual performance of the UK's primary stock market index, which is a key indicator for investors.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"20ccdc0bb800": {
+"relevant": true,
+"why": "This provides a market update and outlook for the FTSE 100, which directly influences investor sentiment in the UK.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d3beb478f47f": {
+"relevant": true,
+"why": "AI trends significantly impact the valuation of technology stocks listed on the London Stock Exchange.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d204f57e3a75": {
+"relevant": true,
+"why": "The article discusses the financial outlook and risk factors for a major UK-listed bank.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LLOY",
+"dir": "pos"
+}
+]
+},
+"5e64e8c45f64": {
+"relevant": false
+},
+"78bbc325c0b8": {
+"relevant": false
+},
+"3ecb290af896": {
+"relevant": false
+},
+"997af64383d6": {
+"relevant": false
+},
+"a7cba8af96cb": {
+"relevant": false
+},
+"86f5cc0bf175": {
+"relevant": false
+},
+"245f027e3cc8": {
+"relevant": false
+},
+"96f6c206dd60": {
+"relevant": true,
+"why": "Information on UK savings rates and tax implications directly affects personal finance and market liquidity.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"3d9362928014": {
+"relevant": true,
+"why": "Regulatory developments regarding major infrastructure projects impact the energy sector and government fiscal policy.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ba405e6bfea2": {
+"relevant": true,
+"why": "This summarizes the annual performance of the FTSE 100, providing essential context for UK market participants.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"e8f6400875a6": {
+"relevant": true,
+"why": "Potential take-private deals for London-listed companies are significant events for shareholders and market valuations.",
+"impact": "pos",
+"sectors": [
+{
+"code": "HC",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ab8e80f92b78": {
+"relevant": false
+},
+"23cff02bfedb": {
+"relevant": true,
+"why": "Speculation on FTSE 100 stock performance directly influences investor trading activity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"319a76de59b1": {
+"relevant": true,
+"why": "The yield on government debt is a primary driver for asset allocation and market interest rate expectations.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"680605d271aa": {
+"relevant": true,
+"why": "Employment tribunal rulings regarding worker status have significant regulatory and cost implications for UK businesses.",
+"impact": "neg",
+"sectors": [
+{
+"code": "INDU",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"1d157ada4e12": {
+"relevant": true,
+"why": "This analyzes the factors driving the FTSE 100's recent performance, providing critical market intelligence.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"6d884880cd89": {
+"relevant": true,
+"why": "A significant increase in energy price caps directly impacts UK household disposable income and inflation expectations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"0fde733cd7f5": {
+"relevant": true,
+"why": "Changes to tax and energy costs are key economic factors affecting UK household finances and consumer spending power.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"6ccb182d006e": {
+"relevant": true,
+"why": "The headline discusses the impact of Bank of England interest rate policy on the share price of a major UK bank.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "LLOY",
+"dir": "pos"
+}
+]
+},
+"b34dfc11a381": {
+"relevant": false
+},
+"3e96fd3e69aa": {
+"relevant": false
+},
+"6ba974cb6f62": {
+"relevant": false
+},
+"687fa246adf2": {
+"relevant": false
+},
+"5e327803567b": {
+"relevant": false
+},
+"c044fc0cb2ea": {
+"relevant": false
+},
+"41a5f8e87716": {
+"relevant": false
+},
+"56c50c8bd913": {
+"relevant": true,
+"why": "The extension of the fuel duty cut is a direct government fiscal policy affecting UK inflation and transport costs.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"aa32f35a1ef5": {
+"relevant": false
+},
+"3f846755e372": {
+"relevant": false
+},
+"dee8bf0cd273": {
+"relevant": true,
+"why": "Comprehensive updates on tax and wage changes are fundamental to the UK economic outlook for households.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"1fa337bc1851": {
+"relevant": true,
+"why": "Rising electricity demand in Great Britain has significant implications for national energy infrastructure and utility providers.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"16921562df7d": {
+"relevant": true,
+"why": "The rollout of datacentre infrastructure is critical for the UK's digital economy and long-term industrial growth.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "TECH",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"ee03181a30ef": {
+"relevant": false
+},
+"eccce79bd287": {
+"relevant": true,
+"why": "The pilot of digital gilts involves major UK financial institutions and impacts the evolution of UK capital markets.",
+"impact": "pos",
+"sectors": [
+{
+"code": "FINA",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HSBA",
+"dir": "pos"
+},
+{
+"sym": "LSEG",
+"dir": "pos"
+}
+]
+},
+"07575188a95f": {
+"relevant": true,
+"why": "A significant mining investment in the UK directly impacts the domestic industrial sector and employment.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"69d6da644037": {
+"relevant": true,
+"why": "AstraZeneca is a major UK-listed company whose share price movements are significant for the market.",
+"impact": "pos",
+"sectors": [
+{
+"code": "HC",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AZN",
+"dir": "pos"
+}
+]
+},
+"4bccfe1cb7b3": {
+"relevant": false
+},
+"4245025f8e7d": {
+"relevant": true,
+"why": "Rising copper prices and tariff-related market shifts directly impact the valuation of major UK-listed mining companies.",
+"impact": "pos",
+"sectors": [
+{
+"code": "BM",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AAL",
+"dir": "pos"
+},
+{
+"sym": "ANTO",
+"dir": "pos"
+},
+{
+"sym": "GLEN",
+"dir": "pos"
+},
+{
+"sym": "RIO",
+"dir": "pos"
+}
+]
+},
+"62c677ca6746": {
+"relevant": true,
+"why": "A significant increase in the energy price cap impacts UK household disposable income and utility company operating environments.",
+"impact": "neg",
+"sectors": [
+{
+"code": "UTIL",
+"dir": "pos"
+},
+{
+"code": "CD",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "CNA",
+"dir": "pos"
+},
+{
+"sym": "SSE",
+"dir": "pos"
+}
+]
+},
+"fd1b895d6f71": {
+"relevant": false
+},
+"bab02a773c57": {
+"relevant": false
+},
+"91910aa38eb7": {
+"relevant": false
+},
+"6cd90f917868": {
+"relevant": false
 }
 }

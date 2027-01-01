@@ -107517,5 +107517,473 @@
 "dir": "neg"
 }
 ]
+},
+"585b3c504af1": {
+"relevant": false
+},
+"26f5f75cb10a": {
+"relevant": true,
+"why": "Reports on broad US stock market performance trends for the S&P 500 index.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"8c484eafcacd": {
+"relevant": false
+},
+"04a1c59b9540": {
+"relevant": true,
+"why": "Major US investment banks Goldman Sachs and JPMorgan offer divergent price targets for the benchmark S&P 500.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "GS",
+"dir": "pos"
+},
+{
+"sym": "JPM",
+"dir": "pos"
+}
+]
+},
+"f95bb852c163": {
+"relevant": false
+},
+"cd72167bb28c": {
+"relevant": false
+},
+"b5905ce8e28b": {
+"relevant": false
+},
+"d4c771e301f9": {
+"relevant": false
+},
+"028b4adb277f": {
+"relevant": false
+},
+"61bcc3241df1": {
+"relevant": false
+},
+"ba5f80b8d197": {
+"relevant": true,
+"why": "New state regulatory law takes effect targeting major US tech firms including Google and Meta.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLC",
+"dir": "neg"
+},
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "GOOGL",
+"dir": "neg"
+},
+{
+"sym": "GOOG",
+"dir": "neg"
+},
+{
+"sym": "META",
+"dir": "neg"
+}
+]
+},
+"82942741a2e7": {
+"relevant": false
+},
+"3050e8f2a08b": {
+"relevant": true,
+"why": "Wall Street analyst forecasts predict a bumpy rally for the S&P 500 index.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"6069d28ad8ef": {
+"relevant": true,
+"why": "Reports on major US index movements and a significant stock gain for Freeport-McMoRan.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLB",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "FCX",
+"dir": "pos"
+}
+]
+},
+"9ea41f658e12": {
+"relevant": true,
+"why": "Moderna posted a massive rally leading the S&P 500's annual performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLV",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "MRNA",
+"dir": "pos"
+}
+]
+},
+"421586e7c51a": {
+"relevant": true,
+"why": "Wall Street analysts project substantial 84% upside for ServiceNow shares.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "NOW",
+"dir": "pos"
+}
+]
+},
+"35214670a654": {
+"relevant": true,
+"why": "Highlights top performer Moderna and worst performer Fair Isaac in the S&P 500.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLV",
+"dir": "pos"
+},
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "MRNA",
+"dir": "pos"
+},
+{
+"sym": "FICO",
+"dir": "neg"
+}
+]
+},
+"e93fdd32d484": {
+"relevant": true,
+"why": "Summarizes broad US stock market annual gains despite late-year daily pullbacks.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"4044dff38232": {
+"relevant": false
+},
+"d9a3f7de4942": {
+"relevant": true,
+"why": "Wall Street forecasts outline price target expectations for the US benchmark S&P 500.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"ddc5bc2d2ff5": {
+"relevant": false
+},
+"1383ccf3a1fc": {
+"relevant": true,
+"why": "Historical analysis of Fed interest rate cycles provides context for current market expectations and potential volatility.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"2728fc7354a6": {
+"relevant": true,
+"why": "Discusses Apple's performance relative to the S&P 500 and highlights concerns regarding future margin pressure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "AAPL",
+"dir": "neg"
+}
+]
+},
+"a9236369c9d2": {
+"relevant": false
+},
+"6e47821086d9": {
+"relevant": false
+},
+"f20218145559": {
+"relevant": true,
+"why": "Market reaction to potential Federal Reserve interest rate hikes is a primary driver of U.S. equity prices.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"c8fecd7e3b1d": {
+"relevant": true,
+"why": "Evaluates Apple's long-term stock performance relative to the broader market index.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AAPL",
+"dir": "pos"
+}
+]
+},
+"72f428bca158": {
+"relevant": true,
+"why": "Speculation on market crashes linked to valuations and political composition directly impacts investor sentiment and share prices.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"801d15a73972": {
+"relevant": true,
+"why": "Gold price trends are a significant indicator of market sentiment and macroeconomic health in the U.S.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"e0331058f101": {
+"relevant": true,
+"why": "Analyzes Nvidia's valuation metrics and shifting investor sentiment, which is critical for the tech sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NVDA",
+"dir": "neg"
+}
+]
+},
+"b05ee88b9ac0": {
+"relevant": false
+},
+"8782664e0cae": {
+"relevant": false
+},
+"a23d2426fa0b": {
+"relevant": false
+},
+"259c6022bdc1": {
+"relevant": true,
+"why": "Federal Reserve policy is the primary determinant of U.S. economic conditions and market performance.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"d01c44bbcae3": {
+"relevant": true,
+"why": "Summarizes macroeconomic headwinds including interest rates and AI-related market volatility affecting U.S. stocks.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"82b51d208748": {
+"relevant": true,
+"why": "Analyst sentiment regarding Analog Devices is a key driver for its stock price performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ADI",
+"dir": "pos"
+}
+]
+},
+"9ba6be7d5ebe": {
+"relevant": false
+},
+"3a859dd58539": {
+"relevant": true,
+"why": "Analyst sentiment regarding Prologis is a key driver for its stock price performance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLRE",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "PLD",
+"dir": "pos"
+}
+]
+},
+"19956e4ec3ec": {
+"relevant": false
+},
+"6a4b0f6f7497": {
+"relevant": false
+},
+"e0c984042142": {
+"relevant": false
+},
+"c66bb6c9745f": {
+"relevant": false
+},
+"b2279745d821": {
+"relevant": true,
+"why": "Market outlooks for the S&P 500 directly influence investor sentiment and capital allocation in U.S. markets.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"c97d8ee4ebe6": {
+"relevant": false
+},
+"b11ec8cf1322": {
+"relevant": false
+},
+"145d43a372b8": {
+"relevant": true,
+"why": "Analyst price targets for a major U.S. tech company like AMD can significantly impact its share price.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AMD",
+"dir": "pos"
+}
+]
+},
+"922aeaaaec0a": {
+"relevant": true,
+"why": "Monthly dashboards for the S&P 500 provide data that influences broad market trading strategies.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"3c4a2d1da36e": {
+"relevant": true,
+"why": "Technical analysis of the S&P 500 index is a key factor for institutional and retail market participants.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"5741585734de": {
+"relevant": true,
+"why": "Market analysis of the S&P 500 index is relevant to overall U.S. equity market performance.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"4e2a4dbc85aa": {
+"relevant": false
+},
+"8bcc787f1500": {
+"relevant": true,
+"why": "Executive compensation trends in the financial sector reflect labor market dynamics and corporate governance in Wall Street firms.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8e04b1172c47": {
+"relevant": false
+},
+"036469019e62": {
+"relevant": false
+},
+"7af7c2332022": {
+"relevant": false
+},
+"46231bc5cf11": {
+"relevant": true,
+"why": "A summary of annual market performance provides context for U.S. economic and equity market health.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"b00b7f032681": {
+"relevant": true,
+"why": "Leadership succession issues in the banking sector can affect the stability and performance of regional financial institutions.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLF",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"27d43326249a": {
+"relevant": false
+},
+"52c9920f1082": {
+"relevant": true,
+"why": "Comparative performance analysis of a major U.S. stock against the S&P 500 is relevant for investors.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLK",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "AAPL",
+"dir": "pos"
+}
+]
+},
+"c03e19cd83d5": {
+"relevant": true,
+"why": "Investment analysis of an S&P 500-based ETF is relevant to market participants and capital flows.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"b292e4974aea": {
+"relevant": false
 }
 }

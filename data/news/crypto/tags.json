@@ -153166,5 +153166,682 @@
 },
 "342bc2d8e018": {
 "relevant": false
+},
+"3da92ca50423": {
+"relevant": false
+},
+"b064cd19ea65": {
+"relevant": true,
+"why": "Technical risks regarding validator staking and potential loss of funds are critical for network security and investor confidence.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"654d5921eb5f": {
+"relevant": false
+},
+"78ed9975dca2": {
+"relevant": true,
+"why": "Changes in venture capital and liquid fund trading strategies significantly influence market liquidity and asset valuation.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"ab7370df3cd8": {
+"relevant": false
+},
+"61ae08296629": {
+"relevant": false
+},
+"cec5b22204dc": {
+"relevant": true,
+"why": "Validator migration processes are essential for network upgrades and maintaining Ethereum's operational integrity.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"0353e46d58c2": {
+"relevant": false
+},
+"3dfa5787da86": {
+"relevant": false
+},
+"5abb40e80230": {
+"relevant": false
+},
+"7dbe60628a4c": {
+"relevant": true,
+"why": "Large movements of dormant Bitcoin can signal potential sell pressure and impact market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"14d80ac32863": {
+"relevant": true,
+"why": "Large movements of Satoshi-era Bitcoin often attract market attention and can influence short-term price volatility.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"25018218dbb7": {
+"relevant": true,
+"why": "Large movements of Satoshi-era Bitcoin often attract market attention and can influence short-term price volatility.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"1b979c9bcc32": {
+"relevant": true,
+"why": "DOJ enforcement actions against crypto exchanges and assets highlight regulatory risks and potential liquidity impacts.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "neg"
+}
+]
+},
+"f70a6d306bdf": {
+"relevant": false
+},
+"b4de60bfd59c": {
+"relevant": true,
+"why": "Market red flags regarding specific tokens and exchange activities can negatively impact investor sentiment and liquidity.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-2",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "WLD",
+"dir": "neg"
+},
+{
+"sym": "ARB",
+"dir": "neg"
+}
+]
+},
+"5f474a4231be": {
+"relevant": true,
+"why": "Record ETF outflows indicate significant institutional selling pressure on Bitcoin, directly impacting market price.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"023178145a53": {
+"relevant": true,
+"why": "Regulatory investigations into major exchanges create uncertainty and potential operational risks for the broader crypto market.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"9d75cde35379": {
+"relevant": true,
+"why": "High realized losses and annual price drops reflect significant market bearishness and reduced investor capital.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"b4734a6cd694": {
+"relevant": true,
+"why": "Macroeconomic data releases often drive volatility in crypto options markets and influence short-term price action.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"21f2b0930905": {
+"relevant": true,
+"why": "Large movements of dormant Satoshi-era Bitcoin often signal potential market volatility or selling pressure.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"3c69055b367a": {
+"relevant": true,
+"why": "Changes in Congressional leadership with known anti-crypto stances suggest a more difficult regulatory environment ahead.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"0af0446f0b1b": {
+"relevant": true,
+"why": "A massive increase in Ethereum addresses linked to potential scam activity highlights network integrity concerns.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "neg"
+}
+]
+},
+"bf633347ebd7": {
+"relevant": false
+},
+"eded5fcb56bf": {
+"relevant": false
+},
+"74fc11c4aa40": {
+"relevant": false
+},
+"513ef79376bd": {
+"relevant": false
+},
+"5ee700c40e99": {
+"relevant": true,
+"why": "Bitcoin's price performance at the start of the year and warnings of economic risks impact market sentiment.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"009f11fa7389": {
+"relevant": true,
+"why": "The launch of a new crypto-focused prop trading platform indicates ongoing infrastructure development and market participation.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"ba6fb0064e39": {
+"relevant": true,
+"why": "Significant changes to the NEAR protocol's core functionality could impact developer adoption and network utility.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "NEAR",
+"dir": "neg"
+}
+]
+},
+"be142a6a1605": {
+"relevant": true,
+"why": "Technical analysis regarding Bitcoin's correlation with liquidity signals is a key factor for market participants.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"2e2b8904f65c": {
+"relevant": true,
+"why": "Geopolitical events and ETF flow data are primary drivers for Bitcoin price action and market sentiment.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a340f28706e4": {
+"relevant": true,
+"why": "Retrospective analysis of failed market predictions provides context for current investor sentiment and market maturity.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"dd1810b3ef43": {
+"relevant": true,
+"why": "MicroStrategy's stock performance is highly correlated with Bitcoin's price, making it a key proxy for institutional crypto exposure.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"a6bf939f1ec3": {
+"relevant": true,
+"why": "A major strategic pivot by a prominent Layer 2 project significantly impacts its ecosystem and market valuation.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-2",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "STRK",
+"dir": "pos"
+}
+]
+},
+"849260af1454": {
+"relevant": true,
+"why": "Coinbase's stock performance is a primary indicator of the health and regulatory status of the broader crypto exchange sector.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"48645e522660": {
+"relevant": true,
+"why": "Ethereum's development of post-quantum security measures is a critical technological milestone for long-term network viability.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"235cceeb88eb": {
+"relevant": true,
+"why": "Concerns over quantum computing threats to large Bitcoin holdings represent a systemic risk to the network.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"d9ed793c6c2e": {
+"relevant": true,
+"why": "Increased arbitration and enforcement actions indicate a heightened regulatory focus on the crypto industry for 2027.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"e1f1a5d912f4": {
+"relevant": true,
+"why": "The implementation of stablecoin regulations is a major factor influencing market stability and institutional adoption.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"cbd9aaade6ef": {
+"relevant": true,
+"why": "The launch of a post-quantum testnet is a significant technical development for Ethereum's long-term security and network infrastructure.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"31b90f52b7c5": {
+"relevant": true,
+"why": "Advancements in post-quantum security for Bitcoin are critical for the network's future resilience against emerging computing threats.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"39d340bafacf": {
+"relevant": false
+},
+"0689a76ce577": {
+"relevant": false
+},
+"4cbf989d867b": {
+"relevant": true,
+"why": "MicroStrategy's continued aggressive accumulation of Bitcoin impacts market sentiment and supply dynamics.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"b0352c4f1acf": {
+"relevant": true,
+"why": "Historical performance data for Bitcoin provides context for market sentiment and investor outlook.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"0a7b44eeb6e1": {
+"relevant": true,
+"why": "Updates to Bitcoin Core software improve wallet functionality and security, which is essential for network maintenance.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"9c86b0d14ec2": {
+"relevant": true,
+"why": "Changes in mining difficulty and the influence of AI on mining operations are fundamental to Bitcoin's network health.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"d9c4ad59a3ea": {
+"relevant": true,
+"why": "Regulatory oversight by the Senate Banking Committee directly impacts the operational environment for the crypto industry.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"86b90eb4ff9e": {
+"relevant": false
+},
+"a8d6bda90e2c": {
+"relevant": true,
+"why": "High levels of developer activity indicate strong network health and ongoing innovation for the Bitcoin protocol.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"7d7aff2b018b": {
+"relevant": true,
+"why": "Quantum computing risks are a major topic in crypto security, affecting user confidence and long-term asset safety.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"2af0c4cbb4b4": {
+"relevant": false
+},
+"4a9bc6b70905": {
+"relevant": true,
+"why": "The stability and regulatory scrutiny of stablecoins are critical factors for the broader crypto market's liquidity and adoption.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"a7c967e03ac2": {
+"relevant": true,
+"why": "DOJ enforcement actions regarding stolen crypto assets impact market perception and regulatory compliance for specific tokens.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "neg"
+}
+]
+},
+"a1fb14fbdcb4": {
+"relevant": false
+},
+"84b09e31f355": {
+"relevant": true,
+"why": "Developer engagement is a key metric for assessing the sustainability and growth potential of the Bitcoin ecosystem.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"67166cfd1bdd": {
+"relevant": false
+},
+"16fa8e8b7fac": {
+"relevant": true,
+"why": "Large-scale institutional accumulation strategies by companies like MicroStrategy significantly influence Bitcoin market dynamics.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"df70ef93bd67": {
+"relevant": true,
+"why": "The failure of numerous crypto projects reflects market consolidation and the impact of prolonged bearish conditions.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": []
 }
 }
