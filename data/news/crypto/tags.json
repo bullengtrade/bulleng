@@ -153843,5 +153843,697 @@
 }
 ],
 "stocks": []
+},
+"90ab1ab79e6b": {
+"relevant": true,
+"why": "Binance Wallet suspended its crypto relay services following a security incident, raising security concerns.",
+"impact": "neg",
+"sectors": [
+{
+"code": "exchange-based-tokens",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BNB",
+"dir": "neg"
+}
+]
+},
+"f47a81c6f23a": {
+"relevant": true,
+"why": "Bitdeer sold 280.3 Bitcoin, adding selling pressure to the market while leaving its reserves depleted.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"8c4e69825e07": {
+"relevant": true,
+"why": "High-profile crypto investor Arthur Hayes sold his entire crypto portfolio amid escalating geopolitical conflict.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"e556ea51646b": {
+"relevant": false
+},
+"db203807627a": {
+"relevant": true,
+"why": "Prominent crypto figure Arthur Hayes dumped his portfolio amid geopolitical escalation, signaling negative sentiment.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"a0776f760e0f": {
+"relevant": false
+},
+"f45960ca8525": {
+"relevant": false
+},
+"ba3f18afde4d": {
+"relevant": true,
+"why": "A hack on Alby Hub resulted in stolen Bitcoin and prompted alerts for Lightning node operators.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"de5495d44d58": {
+"relevant": true,
+"why": "Bitcoin dropped sharply following military strikes on Iran as geopolitical tensions escalated.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"62b7b0979134": {
+"relevant": false
+},
+"2653c9910fd0": {
+"relevant": true,
+"why": "Venture capital deals closed for crypto projects Nudge and Koto, indicating ongoing investment in the sector.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"5bca2af83112": {
+"relevant": false
+},
+"ba02837a8434": {
+"relevant": true,
+"why": "Bitcoin dropped below $47,000 in response to military strikes against Iran.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"efe29a05869c": {
+"relevant": true,
+"why": "Weekly recap covers major market events including a $1.66B Mt. Gox move and new US stablecoin rules.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"23c3ff49ec24": {
+"relevant": true,
+"why": "Alby Hub Lightning nodes were drained in a hack, leading to system shutdown and the theft of 4.3 Bitcoin.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"178daaa53105": {
+"relevant": false
+},
+"eb14af1b16af": {
+"relevant": false
+},
+"61a5167c1c37": {
+"relevant": false
+},
+"ead0030ddf57": {
+"relevant": true,
+"why": "Stablecoin supply contracted by $23.7 billion despite surging transfer volume.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"174c622d1fa0": {
+"relevant": false
+},
+"594f518bce19": {
+"relevant": false
+},
+"4621bde5829e": {
+"relevant": true,
+"why": "Failure of crypto-related legislation introduces ongoing regulatory uncertainty in the market.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"362fb32a907a": {
+"relevant": true,
+"why": "Escalating geopolitical conflict triggered a sharp decline in Bitcoin prices.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"015f894746fe": {
+"relevant": true,
+"why": "ENSv2 goes live on Ethereum for domain registrations, marking network infrastructure progress.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"cc3d0fde26c5": {
+"relevant": true,
+"why": "Fresh military strikes on Iran sparked market risk-off sentiment, pushing Bitcoin down 4%.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"e1f1134f22c3": {
+"relevant": true,
+"why": "Ethereum launched its post-quantum testnet with tens of thousands of validators, advancing security.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+}
+]
+},
+"4c60e41ee17c": {
+"relevant": true,
+"why": "El Salvador continues its state-level Bitcoin accumulation strategy.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"2c4bd199e9c8": {
+"relevant": true,
+"why": "Military strikes on Iran drove a sell-off in Bitcoin amidst broader geopolitical tension.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"cb233fb73cdc": {
+"relevant": true,
+"why": "Geopolitical escalation caused Bitcoin's price to sink sharply to $47,000.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"8dc0b962c120": {
+"relevant": true,
+"why": "Relay warns users about compromised or changing deposit addresses, posing operational risks.",
+"impact": "neg",
+"sectors": [
+{
+"code": "decentralized-finance-defi",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"293710f3ed53": {
+"relevant": true,
+"why": "Bitcoin dropped to $47,000 following military strikes in the Middle East.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"a9bba6fc17d2": {
+"relevant": true,
+"why": "Bitcoin Cash dropped amid geopolitical tensions in the Middle East unsettling markets.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BCH",
+"dir": "neg"
+}
+]
+},
+"cfd0efc0f9aa": {
+"relevant": true,
+"why": "Major cryptocurrencies Bitcoin, Ether, and Solana experienced notable price declines.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+},
+{
+"sym": "ETH",
+"dir": "neg"
+},
+{
+"sym": "SOL",
+"dir": "neg"
+}
+]
+},
+"e005cb011084": {
+"relevant": false
+},
+"00f59bba179c": {
+"relevant": true,
+"why": "Relay Protocol restored chain services and bridge support for major ecosystems including Hyperliquid and Bitcoin.",
+"impact": "pos",
+"sectors": [
+{
+"code": "decentralized-finance-defi",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "HYPE",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "pos"
+},
+{
+"sym": "LIT",
+"dir": "pos"
+}
+]
+},
+"593e02261f0d": {
+"relevant": true,
+"why": "The global crypto market capitalization dropped 4% following military strikes on Iran.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"d59751468a59": {
+"relevant": true,
+"why": "Bitcoin plunged to $46.5K as geopolitical conflict escalated in the Middle East.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"f87ac5eb2a4c": {
+"relevant": true,
+"why": "Bitcoin slid amid geopolitical tensions following military strikes on Iran.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"e8972d93a304": {
+"relevant": false
+},
+"b543af9d073e": {
+"relevant": true,
+"why": "XRP's price declined amid a broader market-wide downturn.",
+"impact": "neg",
+"sectors": [],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "neg"
+}
+]
+},
+"aff9589cb565": {
+"relevant": true,
+"why": "Historical market analysis comparing Ethereum and Bitcoin price performance during past market recovery cycles.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "ETH",
+"dir": "pos"
+},
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"5829f81ef9e7": {
+"relevant": false
+},
+"a91038a0648c": {
+"relevant": false
+},
+"159426a7c5d1": {
+"relevant": true,
+"why": "Industry research reports analyze potential timelines for Bitcoin's market price recovery.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"348fe63f3abf": {
+"relevant": true,
+"why": "Geopolitical escalation involving US-Israel strikes on Iran triggered a selloff in Bitcoin.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"94a059e81360": {
+"relevant": true,
+"why": "Bitcoin started the year with price declines due to persistent macroeconomic interest rate pressures.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"527cbc0f4673": {
+"relevant": true,
+"why": "Bitcoin dropped below $50,000 as investors anticipate key US economic data and Federal Reserve policy decisions.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"674e5f2e0582": {
+"relevant": true,
+"why": "South Korea's comprehensive crypto bill faced legislative delays over exchange ownership restrictions and stablecoin regulations.",
+"impact": "neg",
+"sectors": [
+{
+"code": "stablecoins",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"73900ca49a60": {
+"relevant": true,
+"why": "Major crypto legislation in South Korea stalled due to regulatory disagreements on market framework rules.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"f29719692729": {
+"relevant": true,
+"why": "Metaplanet reported purchasing 9,080 Bitcoin in 2026, becoming Japan's largest corporate holder.",
+"impact": "pos",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "pos"
+}
+]
+},
+"f127b42f0a40": {
+"relevant": false
+},
+"70fe7aac4776": {
+"relevant": false
+},
+"e739913e3b1b": {
+"relevant": true,
+"why": "Ripple released 1 billion XRP from escrow, increasing market supply concerns.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "XRP",
+"dir": "neg"
+}
+]
+},
+"9c1a80176bde": {
+"relevant": true,
+"why": "A market outlook report details key regulatory and macroeconomic factors expected to impact crypto prices in January.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"afb1f9f953f6": {
+"relevant": false
+},
+"84983dfc0411": {
+"relevant": true,
+"why": "Bitcoin fell below $47,500 amid rising geopolitical tensions and potential military conflict involving the US and Iran.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"65b3042592fd": {
+"relevant": true,
+"why": "Bitcoin opened the year with losses following severe downturns in the broader cryptocurrency market.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"65f0c1ac4932": {
+"relevant": true,
+"why": "Grayscale issued a cautious market outlook stating that Bitcoin reaching $100,000 in 2027 is improbable.",
+"impact": "neg",
+"sectors": [
+{
+"code": "layer-1",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "BTC",
+"dir": "neg"
+}
+]
+},
+"955564aa881b": {
+"relevant": true,
+"why": "China's updated anti-gambling policy subjects cryptocurrency transfers to heightened oversight by banks and financial regulators.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"312a1a05fe86": {
+"relevant": true,
+"why": "A research report revealed total crypto exploit losses reached $9 billion due to targeted attacks on smaller projects.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
 }
 }

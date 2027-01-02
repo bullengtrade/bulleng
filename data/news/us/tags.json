@@ -107985,5 +107985,340 @@
 },
 "b292e4974aea": {
 "relevant": false
+},
+"da0d197c771d": {
+"relevant": true,
+"why": "US airstrikes and Iranian retaliation raise geopolitical conflict risks, significantly impacting energy markets and broader US equities.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"8c7388de8e81": {
+"relevant": false
+},
+"8aad18d17e2a": {
+"relevant": false
+},
+"6d3b39532e1d": {
+"relevant": false
+},
+"ce992e736049": {
+"relevant": false
+},
+"3457a7e7b764": {
+"relevant": true,
+"why": "Backlash over AI user data handling could lead to regulatory scrutiny and headwinds for major US technology firms.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"3b7941c6548d": {
+"relevant": false
+},
+"f04c231cb6a7": {
+"relevant": false
+},
+"c0039a8f5bb5": {
+"relevant": false
+},
+"c12d57d16815": {
+"relevant": true,
+"why": "High oil prices and elevated mortgage rates directly pressure US consumer spending and the housing sector.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+},
+{
+"code": "XLRE",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"f594e9cadd93": {
+"relevant": false
+},
+"fb5e49317711": {
+"relevant": true,
+"why": "Wall Street analysts remain cautious on Target despite its massive rally, signaling potential valuation or operational concerns.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLP",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "TGT",
+"dir": "neg"
+}
+]
+},
+"61c4a5252435": {
+"relevant": false
+},
+"5e2b7c01ab3e": {
+"relevant": false
+},
+"293b7a891e1e": {
+"relevant": true,
+"why": "New restrictions on institutional single-family home purchases negatively affect institutional real estate investors and single-family rental REITs.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLRE",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "INVH",
+"dir": "neg"
+}
+]
+},
+"fe4ba52e7938": {
+"relevant": false
+},
+"12ca42efb7d1": {
+"relevant": false
+},
+"efa4bc1cef5a": {
+"relevant": false
+},
+"c50877a1e26b": {
+"relevant": false
+},
+"d79e56e983d6": {
+"relevant": false
+},
+"8c37a2fe4a6a": {
+"relevant": true,
+"why": "Potential US auto tariff increases on Canadian trade directly impact US automakers and auto supply chains.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "F",
+"dir": "neg"
+},
+{
+"sym": "GM",
+"dir": "neg"
+}
+]
+},
+"2c0a6712654c": {
+"relevant": false
+},
+"36e3fe7567c6": {
+"relevant": true,
+"why": "Apollo Global Management is issuing a sizable $1.38 billion partner pay and retention plan, affecting company compensation expenses.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": [
+{
+"sym": "APO",
+"dir": "pos"
+}
+]
+},
+"79fa738a13c7": {
+"relevant": true,
+"why": "Remarks by the New York Fed President on regulation and liquidity provision directly influence US financial sector conditions.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLF",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"832e8d7d6045": {
+"relevant": true,
+"why": "Reports on broad S&P 500 performance reflect overall US market trends and investor sentiment.",
+"impact": "pos",
+"sectors": [],
+"stocks": []
+},
+"d7b5c181a145": {
+"relevant": false
+},
+"f926d6da67d3": {
+"relevant": false
+},
+"1914f351cc74": {
+"relevant": false
+},
+"688339017a64": {
+"relevant": false
+},
+"c42dfa4eefe5": {
+"relevant": true,
+"why": "Summarizes broad annual US equity performance and leading market gainers across US exchanges.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"aa71191b3c39": {
+"relevant": true,
+"why": "Reports on full-year performance and monthly declines across the broad S&P 500 US stock index.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"7c9884bb0589": {
+"relevant": false
+},
+"cfd6e5c3471f": {
+"relevant": true,
+"why": "A technical death cross on the S&P 500 combined with threats to the AI boom can pressure US tech equities.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLK",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"3520b6887808": {
+"relevant": false
+},
+"02829009d061": {
+"relevant": false
+},
+"415e7e47b176": {
+"relevant": false
+},
+"2750c0b324c1": {
+"relevant": true,
+"why": "Documents yearly return data for the S&P 500 index reflecting overall health of US equity markets.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"3df59c5dd93b": {
+"relevant": true,
+"why": "Discusses US S&P 500 index futures performance, recent pullbacks, and technical support levels.",
+"impact": "mixed",
+"sectors": [],
+"stocks": []
+},
+"b68d409bc783": {
+"relevant": true,
+"why": "Identifies S&P 500 listed companies falling to new 52-week lows, reflecting negative price action.",
+"impact": "neg",
+"sectors": [],
+"stocks": []
+},
+"698fc80cefa1": {
+"relevant": true,
+"why": "Details significant daily price moves for specific tracked US stocks within the S&P 500 index.",
+"impact": "mixed",
+"sectors": [
+{
+"code": "XLB",
+"dir": "pos"
+},
+{
+"code": "XLP",
+"dir": "pos"
+},
+{
+"code": "XLI",
+"dir": "neg"
+},
+{
+"code": "XLY",
+"dir": "neg"
+}
+],
+"stocks": [
+{
+"sym": "FCX",
+"dir": "pos"
+},
+{
+"sym": "BG",
+"dir": "pos"
+},
+{
+"sym": "CHRW",
+"dir": "pos"
+},
+{
+"sym": "NCLH",
+"dir": "neg"
+},
+{
+"sym": "UAL",
+"dir": "neg"
+}
+]
+},
+"3bd6b254d9b6": {
+"relevant": false
+},
+"942d4d00e10b": {
+"relevant": false
+},
+"490d1a8e8bc5": {
+"relevant": false
+},
+"114e857380a6": {
+"relevant": true,
+"why": "Severe El Ni\u00f1o weather is projected to increase shipping and food costs, creating inflationary pressure on consumer staples.",
+"impact": "neg",
+"sectors": [
+{
+"code": "XLP",
+"dir": "neg"
+},
+{
+"code": "XLI",
+"dir": "neg"
+}
+],
+"stocks": []
+},
+"b657a08e84dd": {
+"relevant": true,
+"why": "Retrospective macroeconomic analysis examining how the global and U.S. economy demonstrated resilience following a severe oil supply shock.",
+"impact": "pos",
+"sectors": [
+{
+"code": "XLE",
+"dir": "pos"
+}
+],
+"stocks": []
+},
+"d2b38008ee8c": {
+"relevant": false
 }
 }
